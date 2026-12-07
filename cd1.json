@@ -1,0 +1,1200 @@
+{
+  "topicId": "cd1",
+  "topicName": "Chủ đề 1: Cơ chế di truyền & Điều hòa biểu hiện gene (Bài 1-2-3-6)",
+  "shortName": "Chủ đề 1",
+  "mc": [
+    {
+      "id": "cd1_d1_mc1",
+      "exam": "Đề 01",
+      "q": "Đơn phân cấu tạo nên phân tử DNA là",
+      "options": [
+        "nucleotide.",
+        "amino acid.",
+        "ribonucleotide.",
+        "glucose."
+      ],
+      "ans": 0,
+      "exp": "DNA được cấu tạo theo nguyên tắc đa phân mà đơn phân là các nucleotide (A, T, G, C)."
+    },
+    {
+      "id": "cd1_d1_mc2",
+      "exam": "Đề 01",
+      "q": "Trong phân tử DNA, giữa các nucleotide trên mỗi mạch liên kết với nhau chủ yếu bằng",
+      "options": [
+        "liên kết phosphodiester.",
+        "liên kết peptide.",
+        "liên kết hydrogen.",
+        "liên kết glycoside."
+      ],
+      "ans": 0,
+      "exp": "Trên mỗi mạch đơn DNA, các nucleotide liên kết với nhau bằng liên kết hóa trị phosphodiester bền vững. Liên kết hydrogen nối giữa 2 mạch bổ sung."
+    },
+    {
+      "id": "cd1_d1_mc3",
+      "exam": "Đề 01",
+      "q": "Đặc điểm nào của DNA giúp phân tử này có khả năng tự nhân đôi chính xác?",
+      "options": [
+        "DNA chỉ gồm một mạch polynucleotide.",
+        "Hai mạch DNA liên kết với nhau theo nguyên tắc bổ sung.",
+        "Các nucleotide trên cùng một mạch liên kết bằng liên kết hydrogen.",
+        "DNA có cấu trúc mạch thẳng."
+      ],
+      "ans": 1,
+      "exp": "Nhờ 2 mạch liên kết theo nguyên tắc bổ sung (A–T, G–C), mỗi mạch đơn tách ra làm khuôn tổng hợp mạch mới giống hệt mạch bổ sung ban đầu."
+    },
+    {
+      "id": "cd1_d1_mc4",
+      "exam": "Đề 01",
+      "q": "Một phân tử DNA có 20% số nucleotide là adenine. Theo nguyên tắc bổ sung, tỉ lệ nucleotide guanine của phân tử DNA này là",
+      "options": [
+        "20%.",
+        "30%.",
+        "40%.",
+        "60%."
+      ],
+      "ans": 1,
+      "exp": "Theo nguyên tắc bổ sung trong DNA mạch kép: %A + %G = 50% → %G = 50% − 20% = 30%."
+    },
+    {
+      "id": "cd1_d1_mc5",
+      "exam": "Đề 01",
+      "q": "Một phân tử DNA có tổng cộng 2400 nucleotide. Trong đó, số nucleotide loại A chiếm 20%. Phân tử DNA nhân đôi liên tiếp 3 lần. Tổng số nucleotide tự do môi trường nội bào cung cấp là",
+      "options": [
+        "16 800.",
+        "18 000.",
+        "19 200.",
+        "21 600."
+      ],
+      "ans": 0,
+      "exp": "Tổng số nucleotide môi trường cung cấp: N<sub>mt</sub> = N × (2<sup>k</sup> − 1) = 2400 × (2<sup>3</sup> − 1) = 2400 × 7 = 16 800."
+    },
+    {
+      "id": "cd1_d1_mc6",
+      "exam": "Đề 01",
+      "q": "Gene là",
+      "options": [
+        "một đoạn DNA mang thông tin mã hóa một sản phẩm nhất định.",
+        "toàn bộ DNA có trong tế bào.",
+        "một phân tử protein trong tế bào.",
+        "một đoạn RNA nằm trong ribosome."
+      ],
+      "ans": 0,
+      "exp": "Gene là một đoạn của phân tử DNA mang thông tin quy định một loại sản phẩm là chuỗi polypeptide hoặc phân tử RNA."
+    },
+    {
+      "id": "cd1_d1_mc7",
+      "exam": "Đề 01",
+      "q": "Trong quá trình phiên mã, enzyme trực tiếp xúc tác tổng hợp RNA là",
+      "options": [
+        "DNA polymerase.",
+        "RNA polymerase.",
+        "DNA ligase.",
+        "helicase."
+      ],
+      "ans": 1,
+      "exp": "Enzyme RNA polymerase trực tiếp tháo xoắn cục bộ DNA và lắp ráp các ribonucleotide tự do tổng hợp mạch RNA theo chiều 5'→3'."
+    },
+    {
+      "id": "cd1_d1_mc8",
+      "exam": "Đề 01",
+      "q": "Loại RNA mang thông tin quy định trình tự amino acid của protein là",
+      "options": [
+        "tRNA.",
+        "rRNA.",
+        "mRNA.",
+        "snRNA."
+      ],
+      "ans": 2,
+      "exp": "mRNA (RNA thông tin) làm khuôn trực tiếp cho quá trình dịch mã tổng hợp chuỗi polypeptide."
+    },
+    {
+      "id": "cd1_d1_mc9",
+      "exam": "Đề 01",
+      "q": "Bộ ba mở đầu phổ biến trên mRNA là",
+      "options": [
+        "UAA.",
+        "UAG.",
+        "AUG.",
+        "UGA."
+      ],
+      "ans": 2,
+      "exp": "5'-AUG-3' là bộ ba mở đầu (mã hóa Met ở sinh vật nhân thực, fMet ở sinh vật nhân sơ). UAA, UAG, UGA là 3 bộ ba kết thúc."
+    },
+    {
+      "id": "cd1_d1_mc10",
+      "exam": "Đề 01",
+      "q": "Một đoạn DNA có trình tự trên mạch khuôn là 3'-TAC GGA CTT-5'. Trình tự mRNA được tổng hợp là",
+      "options": [
+        "5'-AUG CCU GAA-3'.",
+        "5'-UAC GGA CUU-3'.",
+        "3'-AUG CCU GAA-5'.",
+        "5'-ATG CCT GAA-3'."
+      ],
+      "ans": 0,
+      "exp": "Dựa vào mạch khuôn 3'-TAC GGA CTT-5', lấy bổ sung (A–U, T–A, G–C, C–G) ngược chiều thu được mRNA: 5'-AUG CCU GAA-3'."
+    },
+    {
+      "id": "cd1_d1_mc11",
+      "exam": "Đề 01",
+      "q": "Mã di truyền có tính thoái hóa có nghĩa là",
+      "options": [
+        "một codon có thể mã hóa nhiều amino acid.",
+        "nhiều codon khác nhau có thể cùng mã hóa một amino acid.",
+        "tất cả codon đều mã hóa amino acid.",
+        "mã di truyền thay đổi ở mỗi loài."
+      ],
+      "ans": 1,
+      "exp": "Tính thoái hóa: nhiều bộ ba khác nhau cùng xác định một loại amino acid (trừ AUG và UGG)."
+    },
+    {
+      "id": "cd1_d1_mc12",
+      "exam": "Đề 01",
+      "q": "Một mRNA có trình tự 5'-AUG GAA UUU UGA-3'. Số amino acid trong chuỗi polypeptide được tổng hợp từ mRNA này là",
+      "options": [
+        "2.",
+        "3.",
+        "4.",
+        "1."
+      ],
+      "ans": 1,
+      "exp": "mRNA có 4 bộ ba gồm 3 codon mã hóa (AUG, GAA, UUU) và 1 codon kết thúc (UGA) không mã hóa amino acid → chuỗi polypeptide mới tổng hợp có 3 amino acid."
+    },
+    {
+      "id": "cd1_d1_mc13",
+      "exam": "Đề 01",
+      "q": "Một gene có 1200 nucleotide trên cả hai mạch DNA. Nếu gene này được phiên mã tạo mRNA có chiều dài tương ứng với một mạch của gene thì số nucleotide của mRNA là",
+      "options": [
+        "300.",
+        "600.",
+        "1200.",
+        "2400."
+      ],
+      "ans": 1,
+      "exp": "mRNA là mạch đơn được tổng hợp dựa trên 1 mạch khuôn của gene → số ribonucleotide = N / 2 = 1200 / 2 = 600."
+    },
+    {
+      "id": "cd1_d1_mc14",
+      "exam": "Đề 01",
+      "q": "Một gene bình thường có đoạn mã hóa trên mRNA: 5'-AUG AAA GGA UAC UGA-3'. Một đột biến thay nucleotide thứ 7 của mRNA từ G thành U. Sản phẩm dịch mã thay đổi như thế nào?",
+      "options": [
+        "Không thay đổi amino acid vì mã di truyền thoái hóa.",
+        "Chuỗi polypeptide ngắn hơn do xuất hiện codon kết thúc sớm.",
+        "Chuỗi polypeptide dài hơn do mất codon kết thúc.",
+        "Protein vẫn giống hệt vì đột biến nằm ở intron."
+      ],
+      "ans": 1,
+      "exp": "Nucleotide thứ 7 là chữ G đầu của bộ ba thứ 3 (GGA) bị thay thành U → tạo thành 5'-UGA-3' (codon kết thúc sớm) nên chuỗi polypeptide bị ngắn đi."
+    },
+    {
+      "id": "cd1_d1_mc15",
+      "exam": "Đề 01",
+      "q": "Điều hòa biểu hiện gene là",
+      "options": [
+        "điều khiển mức độ hoạt động của gene tạo ra sản phẩm phù hợp với nhu cầu của tế bào.",
+        "quá trình nhân đôi toàn bộ hệ gene.",
+        "quá trình biến đổi DNA thành RNA.",
+        "quá trình phân chia tế bào."
+      ],
+      "ans": 0,
+      "exp": "Điều hòa biểu hiện gene giúp kiểm soát lượng sản phẩm (mRNA, protein) của gene tạo ra đúng lúc, đúng lượng theo nhu cầu tế bào."
+    },
+    {
+      "id": "cd1_d1_mc16",
+      "exam": "Đề 01",
+      "q": "Ở sinh vật nhân sơ, điều hòa biểu hiện gene có ý nghĩa chủ yếu là",
+      "options": [
+        "giúp tế bào sử dụng năng lượng và nguyên liệu một cách tiết kiệm, phù hợp với môi trường.",
+        "làm tăng số lượng nhiễm sắc thể có trong tế bào.",
+        "ngăn cản hoàn toàn quá trình phiên mã.",
+        "làm cho tất cả gene hoạt động đồng thời."
+      ],
+      "ans": 0,
+      "exp": "Sinh vật nhân sơ thích nghi nhanh với biến đổi môi trường bằng cách chỉ tổng hợp enzyme khi cần thiết, tránh lãng phí vật chất và năng lượng."
+    },
+    {
+      "id": "cd1_d1_mc17",
+      "exam": "Đề 01",
+      "q": "Trong operon Lac, khi môi trường không có lactose, protein ức chế có thể gắn vào vùng vận hành. Hậu quả trực tiếp là",
+      "options": [
+        "RNA polymerase không thể thực hiện phiên mã hiệu quả các gene cấu trúc.",
+        "các gene cấu trúc được phiên mã mạnh hơn so với khi môi trường có lactose.",
+        "lactose được phân giải nhanh hơn.",
+        "protein ức chế bị phân giải ngay lập tức."
+      ],
+      "ans": 0,
+      "exp": "Protein ức chế bám vào vùng vận hành (O) sẽ chắn đường trượt của RNA polymerase nên các gene cấu trúc (lacZ, lacY, lacA) không được phiên mã."
+    },
+    {
+      "id": "cd1_d1_mc18",
+      "exam": "Đề 01",
+      "q": "Trong thực hành tách chiết DNA từ tế bào, chất tẩy rửa được sử dụng chủ yếu nhằm",
+      "options": [
+        "phá vỡ màng tế bào và màng nhân.",
+        "làm DNA nhân đôi.",
+        "tổng hợp protein.",
+        "làm tăng hoạt tính của ribosome."
+      ],
+      "ans": 0,
+      "exp": "Chất tẩy rửa hòa tan lớp phospholipid kép của màng sinh chất và màng nhân giúp giải phóng DNA ra dịch chiết."
+    },
+    {
+      "id": "cd1_d2_mc1",
+      "exam": "Đề 02",
+      "q": "Các nucleotide có khả năng liên kết theo nguyên tắc nào?",
+      "options": [
+        "Nguyên tắc bù trừ.",
+        "Nguyên tắc bổ sung.",
+        "Nguyên tắc loại trừ.",
+        "Nguyên tắc cộng hưởng."
+      ],
+      "ans": 1,
+      "exp": "Giữa hai mạch DNA, các nucleotide liên kết theo nguyên tắc bổ sung: A liên kết T bằng 2 liên kết hydrogen, G liên kết C bằng 3 liên kết hydrogen."
+    },
+    {
+      "id": "cd1_d2_mc2",
+      "exam": "Đề 02",
+      "q": "Để tách chiết được DNA ra khỏi tế bào, cần phá vỡ mô để tách rời các tế bào và phá hủy thành tế bào bằng cách",
+      "options": [
+        "dùng ethanol 70%.",
+        "nghiền mẫu vật.",
+        "lọc lấy dịch trong.",
+        "dùng nước ép dứa tươi."
+      ],
+      "ans": 1,
+      "exp": "Nghiền cơ học mẫu vật giúp phá vỡ mô, tách rời tế bào và phá hủy thành tế bào (đặc biệt ở tế bào thực vật)."
+    },
+    {
+      "id": "cd1_d2_mc3",
+      "exam": "Đề 02",
+      "q": "Kết quả của quá trình tái bản DNA là",
+      "options": [
+        "phân tử DNA con được đổi mới so với DNA mẹ.",
+        "phân tử DNA con giống hệt DNA mẹ.",
+        "phân tử DNA con dài hơn DNA mẹ.",
+        "phân tử DNA con ngắn hơn DNA mẹ."
+      ],
+      "ans": 1,
+      "exp": "Sau tái bản (không đột biến), từ 1 DNA mẹ tạo ra 2 DNA con giống hệt nhau và giống hệt DNA mẹ."
+    },
+    {
+      "id": "cd1_d2_mc4",
+      "exam": "Đề 02",
+      "q": "Các mạch đơn mới được tổng hợp trong quá trình tái bản của phân tử DNA hình thành",
+      "options": [
+        "cùng chiều tháo xoắn của DNA.",
+        "cùng chiều với mạch khuôn.",
+        "theo chiều 3' đến 5'.",
+        "theo chiều 5' đến 3'."
+      ],
+      "ans": 3,
+      "exp": "Cẩn thận bẫy! DNA polymerase chỉ bổ sung nucleotide vào đầu 3'-OH tự do nên mọi mạch đơn mới luôn được tổng hợp theo chiều 5'→3'."
+    },
+    {
+      "id": "cd1_d2_mc5",
+      "exam": "Đề 02",
+      "q": "Khi DNA tự tái bản, đoạn Okazaki là",
+      "options": [
+        "các đoạn exon của gene không phân mảnh.",
+        "các đoạn intron của gene phân mảnh.",
+        "đoạn polynucleotide sinh từ mạch 5' - 3' của gene.",
+        "đoạn polynucleotide sinh từ mạch 3' - 5' của gene."
+      ],
+      "ans": 2,
+      "exp": "Tính theo chiều tháo xoắn, trên mạch khuôn có chiều 5'→3', mạch mới phải tổng hợp gián đoạn ngược chiều tháo xoắn tạo thành các đoạn Okazaki."
+    },
+    {
+      "id": "cd1_d2_mc6",
+      "exam": "Đề 02",
+      "q": "Một mạch đơn của phân tử DNA có trình tự các nucleotide như sau: ...ATGCATGGCCGC.... Trong quá trình tái bản DNA mới được hình thành từ đoạn mạch này sẽ có trình tự",
+      "options": [
+        "...TACGTACCGGCG...",
+        "...ATGCATGGCCGC...",
+        "...UACGUACCGGCG...",
+        "...ATGCGTACCGGCT..."
+      ],
+      "ans": 0,
+      "exp": "Lấy bổ sung DNA (A–T, T–A, G–C, C–G): ATGCATGGCCGC → TACGTACCGGCG."
+    },
+    {
+      "id": "cd1_d2_mc7",
+      "exam": "Đề 02",
+      "q": "Người ta sử dụng một chuỗi polynucleotide có (T+C)/(A+G) = 0,25 làm khuôn để tổng hợp nhân tạo một chuỗi polynucleotide bổ sung có chiều dài bằng chiều dài của chuỗi khuôn đó. Tính theo lí thuyết, tỉ lệ các loại nucleotide tự do cần cung cấp cho quá trình tổng hợp này là",
+      "options": [
+        "A+G=80%; T+C=20%.",
+        "A+G=20%; T+C=80%.",
+        "A+G=25%; T+C=75%.",
+        "A+G=75%; T+C=25%."
+      ],
+      "ans": 1,
+      "exp": "Trên mạch khuôn: (T<sub>1</sub>+C<sub>1</sub>)/(A<sub>1</sub>+G<sub>1</sub>) = 1/4 → T<sub>1</sub>+C<sub>1</sub> = 20%, A<sub>1</sub>+G<sub>1</sub> = 80%. Mạch mới bổ sung cần: A<sub>2</sub>+G<sub>2</sub> = T<sub>1</sub>+C<sub>1</sub> = 20% và T<sub>2</sub>+C<sub>2</sub> = A<sub>1</sub>+G<sub>1</sub> = 80%."
+    },
+    {
+      "id": "cd1_d2_mc8",
+      "exam": "Đề 02",
+      "q": "Mã di truyền có tính đặc hiệu, có nghĩa là",
+      "options": [
+        "mã mở đầu là AUG, mã kết thúc là UAA, UAG, UGA.",
+        "nhiều bộ ba cùng xác định một amino acid.",
+        "một bộ ba mã hóa chỉ mã hóa cho một loại amino acid.",
+        "tất cả các loài đều dùng chung một bộ mã di truyền."
+      ],
+      "ans": 2,
+      "exp": "Tính đặc hiệu: một bộ ba chỉ mã hóa cho duy nhất một loại amino acid."
+    },
+    {
+      "id": "cd1_d2_mc9",
+      "exam": "Đề 02",
+      "q": "Loại nucleic acid nào sau đây là thành phần cấu tạo của ribosome?",
+      "options": [
+        "rRNA.",
+        "mRNA.",
+        "tRNA.",
+        "DNA."
+      ],
+      "ans": 0,
+      "exp": "Ribosome được cấu tạo từ rRNA (RNA ribosome) kết hợp với các phân tử protein."
+    },
+    {
+      "id": "cd1_d2_mc10",
+      "exam": "Đề 02",
+      "q": "Amino acid methionine được mã hóa bởi mã bộ ba",
+      "options": [
+        "AUU.",
+        "AUC.",
+        "AUG.",
+        "AUA."
+      ],
+      "ans": 2,
+      "exp": "AUG là codon mở đầu duy nhất mã hóa cho amino acid methionine ở sinh vật nhân thực."
+    },
+    {
+      "id": "cd1_d2_mc11",
+      "exam": "Đề 02",
+      "q": "Trong hình mô tả cơ chế phiên mã (một đoạn DNA tách mạch ở giữa và tổng hợp một mạch đơn mới có đầu tự do 5' hướng ra ngoài), cấu trúc X trượt trên mạch khuôn DNA là",
+      "options": [
+        "RNA polymerase.",
+        "DNA polymerase.",
+        "DNA ligase.",
+        "Ribosome."
+      ],
+      "ans": 0,
+      "exp": "Chỉ có 1 mạch đơn mới (mRNA) được tổng hợp từ bóng tách mạch DNA → đây là quá trình phiên mã, do enzyme RNA polymerase xúc tác."
+    },
+    {
+      "id": "cd1_d2_mc12",
+      "exam": "Đề 02",
+      "q": "Quá trình nào sau đây có giai đoạn hoạt hóa amino acid?",
+      "options": [
+        "Phiên mã tổng hợp mRNA.",
+        "Dịch mã.",
+        "Phiên mã tổng hợp tRNA.",
+        "Tái bản DNA."
+      ],
+      "ans": 1,
+      "exp": "Giai đoạn đầu của quá trình dịch mã là hoạt hóa amino acid và gắn amino acid vào tRNA tương ứng (nhờ năng lượng ATP)."
+    },
+    {
+      "id": "cd1_d2_mc13",
+      "exam": "Đề 02",
+      "q": "Dựa vào chức năng, gene được chia thành hai loại gồm",
+      "options": [
+        "gene cấu trúc và gene phân mảnh.",
+        "gene điều hòa và gene cấu trúc.",
+        "gene điều hòa và gene không phân mảnh.",
+        "gene phân mảnh và gene không phân mảnh."
+      ],
+      "ans": 1,
+      "exp": "Dựa vào chức năng: gene cấu trúc và gene điều hòa. (Dựa vào cấu trúc vùng mã hóa mới chia thành phân mảnh và không phân mảnh)."
+    },
+    {
+      "id": "cd1_d2_mc14",
+      "exam": "Đề 02",
+      "q": "Trong quá trình dịch mã, phân tử nào sau đây đóng vai trò như \"người phiên dịch\"?",
+      "options": [
+        "DNA.",
+        "tRNA.",
+        "rRNA.",
+        "mRNA."
+      ],
+      "ans": 1,
+      "exp": "tRNA mang anticodon đọc mã codon trên mRNA và mang đúng amino acid tương ứng tới ribosome nên được ví như \"người phiên dịch\"."
+    },
+    {
+      "id": "cd1_d2_mc15",
+      "exam": "Đề 02",
+      "q": "Triplet 3'CAT5' mã hóa amino acid valine, tRNA vận chuyển amino acid này có anticodon là",
+      "options": [
+        "3'GUA5'.",
+        "3'CAU5'.",
+        "5'CAU3'.",
+        "3'AUG5'."
+      ],
+      "ans": 1,
+      "exp": "Triplet mạch khuôn DNA 3'-CAT-5' → codon mRNA 5'-GUA-3' → anticodon tRNA bổ sung đối song là 3'-CAU-5'."
+    },
+    {
+      "id": "cd1_d2_mc16",
+      "exam": "Đề 02",
+      "q": "Thí nghiệm phát hiện operon lac ở vi khuẩn E. coli, Monod và Jacob đã sử dụng môi trường nào sau đây để nuôi cấy vi khuẩn E. coli trong lô thí nghiệm?",
+      "options": [
+        "Môi trường không có lactose và có các amino acid đánh dấu phóng xạ.",
+        "Môi trường có lactose và không có các amino acid đánh dấu phóng xạ.",
+        "Môi trường có lactose và có các amino acid đánh dấu phóng xạ.",
+        "Môi trường không có lactose và không có các amino acid đánh dấu phóng xạ."
+      ],
+      "ans": 2,
+      "exp": "Lô thí nghiệm nuôi E. coli trong môi trường có lactose (chất cảm ứng) và có amino acid đánh dấu phóng xạ để theo dõi sự tổng hợp các enzyme phân giải lactose."
+    },
+    {
+      "id": "cd1_d2_mc17",
+      "exam": "Đề 02",
+      "q": "Theo mô hình của Jacob và Monod, thành phần nào sau đây không nằm trong cấu trúc của operon lac ở vi khuẩn E. coli?",
+      "options": [
+        "Gene cấu trúc lacY.",
+        "Gene cấu trúc lacZ.",
+        "Gene điều hòa lacI.",
+        "Gene cấu trúc lacA."
+      ],
+      "ans": 2,
+      "exp": "Operon lac gồm vùng khởi động (P), vùng vận hành (O) và nhóm gene cấu trúc (lacZ, lacY, lacA). Gene điều hòa lacI nằm ngoài operon."
+    },
+    {
+      "id": "cd1_d2_mc18",
+      "exam": "Đề 02",
+      "q": "Trong cơ chế điều hòa hoạt động của operon lac ở vi khuẩn E. coli, đột biến xảy ra tại vị trí nào sau đây của operon thì quá trình phiên mã của các gene lacZ, lacY, lacA có thể không diễn ra ngay cả khi môi trường có lactose?",
+      "options": [
+        "Gene cấu trúc lacZ.",
+        "Trình tự P (promoter).",
+        "Gene cấu trúc lacY.",
+        "Gene cấu trúc lacA."
+      ],
+      "ans": 1,
+      "exp": "Vùng khởi động P (promoter) là nơi RNA polymerase bám vào để khởi đầu phiên mã cả cụm gene Z, Y, A. Nếu P bị đột biến mất chức năng, RNA polymerase không bám được dù có lactose."
+    },
+    {
+      "id": "cd1_d3_mc1",
+      "exam": "Đề 03",
+      "q": "Đâu không phải là chức năng của DNA?",
+      "options": [
+        "Mang thông tin di truyền.",
+        "Truyền thông tin di truyền.",
+        "Tạo biến dị.",
+        "Enzyme."
+      ],
+      "ans": 3,
+      "exp": "DNA có chức năng mang, bảo quản, truyền đạt thông tin di truyền và tạo biến dị. Xúc tác sinh học (enzyme) chủ yếu do protein đảm nhận."
+    },
+    {
+      "id": "cd1_d3_mc2",
+      "exam": "Đề 03",
+      "q": "Vai trò của cồn lạnh (ethanol hoặc isopropyl alcohol) được nhỏ vào ống nghiệm trong quá trình tách chiết DNA là",
+      "options": [
+        "Hòa tan DNA.",
+        "Phân giải protein trong tế bào.",
+        "Làm DNA kết tủa và nổi lên trên lớp cồn.",
+        "Tăng độ pH cho dịch chiết."
+      ],
+      "ans": 2,
+      "exp": "DNA không tan trong cồn lạnh nên sẽ kết tủa thành các sợi trắng đục nổi lên ở lớp cồn."
+    },
+    {
+      "id": "cd1_d3_mc3",
+      "exam": "Đề 03",
+      "q": "Enzyme nào dưới đây có vai trò nối các đoạn Okazaki trong quá trình tái bản?",
+      "options": [
+        "DNA polymerase.",
+        "DNA ligase.",
+        "Primase.",
+        "RNA polymerase."
+      ],
+      "ans": 1,
+      "exp": "Enzyme nối DNA ligase xúc tác hình thành liên kết phosphodiester để nối liền các đoạn Okazaki thành mạch DNA hoàn chỉnh."
+    },
+    {
+      "id": "cd1_d3_mc4",
+      "exam": "Đề 03",
+      "q": "Cơ chế tái bản DNA diễn ra theo trình tự",
+      "options": [
+        "tổng hợp mạch DNA - tháo xoắn phân tử DNA - tạo thành phân tử DNA.",
+        "tạo thành phân tử DNA - tháo xoắn phân tử DNA - tổng hợp mạch DNA.",
+        "tháo xoắn phân tử DNA - tạo thành phân tử DNA - tổng hợp mạch DNA.",
+        "tháo xoắn phân tử DNA - tổng hợp mạch DNA - tạo thành phân tử DNA."
+      ],
+      "ans": 3,
+      "exp": "Trình tự chuẩn gồm 3 bước: (1) Tháo xoắn tách 2 mạch DNA → (2) Tổng hợp các mạch DNA mới → (3) Hai phân tử DNA con được tạo thành."
+    },
+    {
+      "id": "cd1_d3_mc5",
+      "exam": "Đề 03",
+      "q": "Loại nucleotide nào sau đây không phải là đơn phân cấu tạo nên phân tử DNA?",
+      "options": [
+        "Adenine (A).",
+        "Thymine (T).",
+        "Uracil (U).",
+        "Cytosine (C)."
+      ],
+      "ans": 2,
+      "exp": "DNA gồm 4 loại đơn phân A, T, G, C; Uracil (U) chỉ có ở RNA."
+    },
+    {
+      "id": "cd1_d3_mc6",
+      "exam": "Đề 03",
+      "q": "Các đoạn polynucleotide mới được tổng hợp trong quá trình nhân đôi của phân tử DNA hình thành theo chiều",
+      "options": [
+        "Cùng chiều với chiều tháo xoắn của DNA.",
+        "Cùng chiều với mạch khuôn.",
+        "5' đến 3'.",
+        "3' đến 5'."
+      ],
+      "ans": 2,
+      "exp": "Enzyme DNA polymerase chỉ có thể gắn thêm nucleotide mới vào đầu 3'-OH nên mạch mới luôn kéo dài theo chiều 5'→3'."
+    },
+    {
+      "id": "cd1_d3_mc7",
+      "exam": "Đề 03",
+      "q": "Xét một chạc chữ Y đang tháo xoắn từ phải sang trái (mạch khuôn trên có đầu trái 3' – đầu phải 5'; mạch khuôn dưới có đầu trái 5' – đầu phải 3'). Sơ đồ nào mô tả đúng giai đoạn kéo dài mạch polynucleotide mới? (I: trên liền ra phải, dưới đứt vào trái; II: trên liền vào trái, dưới đứt ra phải; III: trên đứt vào trái, dưới liền ra phải; IV: trên đứt ra phải, dưới liền vào trái)",
+      "options": [
+        "Sơ đồ IV.",
+        "Sơ đồ I.",
+        "Sơ đồ III.",
+        "Sơ đồ II."
+      ],
+      "ans": 3,
+      "exp": "Mạch mới luôn tổng hợp 5'→3' ngược chiều mạch khuôn: trên mạch khuôn 3'→5' (từ phải sang trái) mạch mới tổng hợp liên tục hướng vào trong chạc (vào trái); trên mạch khuôn dưới 5'→3' mạch mới tổng hợp gián đoạn hướng ra ngoài (ra phải) → Sơ đồ II đúng."
+    },
+    {
+      "id": "cd1_d3_mc8",
+      "exam": "Đề 03",
+      "q": "Chức năng của tRNA là",
+      "options": [
+        "cấu tạo ribosome.",
+        "vận chuyển amino acid.",
+        "truyền thông tin di truyền.",
+        "lưu giữ thông tin di truyền."
+      ],
+      "ans": 1,
+      "exp": "tRNA (RNA vận chuyển) mang amino acid tới ribosome và khớp anticodon với codon trên mRNA."
+    },
+    {
+      "id": "cd1_d3_mc9",
+      "exam": "Đề 03",
+      "q": "Mỗi gene mã hóa protein điển hình gồm 3 vùng trình tự nucleotide. Vùng điều hòa nằm ở ...(1)... của mạch mã gốc, có chức năng khởi động và điều hòa ...(2)... Các từ/cụm từ cần điền vào vị trí (1), (2) lần lượt là",
+      "options": [
+        "1 - đầu 3'; 2 - phiên mã.",
+        "1 - đầu 3'; 2 - dịch mã.",
+        "1 - đầu 5'; 2 - phiên mã.",
+        "1 - đầu 5'; 2 - dịch mã."
+      ],
+      "ans": 0,
+      "exp": "Vùng điều hòa nằm ở đầu 3' của mạch mã gốc (tương ứng đầu 5' mạch bổ sung), chứa trình tự khởi động và điều hòa quá trình phiên mã."
+    },
+    {
+      "id": "cd1_d3_mc10",
+      "exam": "Đề 03",
+      "q": "Trong thí nghiệm tách chiết DNA, mục đích của việc cho dung dịch nước rửa chén (hoặc chất tẩy rửa) vào mẫu vật là gì?",
+      "options": [
+        "Làm kết tủa DNA.",
+        "Phân giải màng tế bào và màng nhân để giải phóng DNA.",
+        "Loại bỏ các protein bám quanh DNA.",
+        "Giúp DNA nổi lên mặt nước."
+      ],
+      "ans": 1,
+      "exp": "Chất tẩy rửa làm tan lớp lipid của màng sinh chất và màng nhân, giải phóng DNA khỏi nhân tế bào."
+    },
+    {
+      "id": "cd1_d3_mc11",
+      "exam": "Đề 03",
+      "q": "Gene ở sinh vật nhân thực là",
+      "options": [
+        "Phần lớn là gene phân mảnh.",
+        "Phần lớn là gene không phân mảnh.",
+        "Vừa là gene phân mảnh vừa là gene không phân mảnh.",
+        "Gene không phân mảnh."
+      ],
+      "ans": 0,
+      "exp": "Phần lớn gene cấu trúc ở sinh vật nhân thực có vùng mã hóa không liên tục (xen kẽ exon và intron), gọi là gene phân mảnh."
+    },
+    {
+      "id": "cd1_d3_mc12",
+      "exam": "Đề 03",
+      "q": "Loại RNA nào sau đây mang bộ ba đối mã?",
+      "options": [
+        "mRNA.",
+        "tRNA.",
+        "rRNA.",
+        "tRNA và mRNA."
+      ],
+      "ans": 1,
+      "exp": "tRNA mang bộ ba đối mã (anticodon); mRNA mang bộ ba mã sao (codon)."
+    },
+    {
+      "id": "cd1_d3_mc13",
+      "exam": "Đề 03",
+      "q": "Bộ ba đối mã (anticodon) của tRNA vận chuyển amino acid methionine ở sinh vật nhân thực là",
+      "options": [
+        "3'AUG5'.",
+        "5'CAU3'.",
+        "3'CAU5'.",
+        "5'AUG3'."
+      ],
+      "ans": 2,
+      "exp": "Codon mở đầu trên mRNA là 5'-AUG-3' bắt cặp đối song với anticodon trên tRNA là 3'-CAU-5'."
+    },
+    {
+      "id": "cd1_d3_mc14",
+      "exam": "Đề 03",
+      "q": "Nếu trình tự các nucleotide trong một đoạn mạch gốc của gene cấu trúc là 3'...TCAGCGCCA...5'. Thì trình tự các ribonucleotide trên mRNA được tổng hợp từ đoạn gene trên sẽ là",
+      "options": [
+        "3'...AGUCGCGGU...5'.",
+        "5'...AGUCGCGGU...3'.",
+        "3'...UCAGCGCCU...5'.",
+        "5'...UCAGCGCCU...3'."
+      ],
+      "ans": 1,
+      "exp": "Mạch khuôn 3'-TCAGCGCCA-5' phiên mã theo nguyên tắc bổ sung (A–U, T–A, G–C, C–G) tạo mRNA 5'-AGUCGCGGU-3'."
+    },
+    {
+      "id": "cd1_d3_mc15",
+      "exam": "Đề 03",
+      "q": "Các bộ ba kết thúc nằm trên mRNA có thể là",
+      "options": [
+        "3'GAU5'; 3'AAU5'; 3'AUG5'.",
+        "3'UAG5'; 3'UAA5'; 3'AGU5'.",
+        "3'UAG5'; 3'UAA5'; 3'UGA5'.",
+        "3'GAU5'; 3'AAU5'; 3'AGU5'."
+      ],
+      "ans": 3,
+      "exp": "Bẫy đảo chiều 3'→5'! Theo chiều chuẩn 5'→3' là 5'-UAG-3', 5'-UAA-3', 5'-UGA-3'. Viết ngược theo chiều 3'→5' là 3'-GAU-5', 3'-AAU-5', 3'-AGU-5'."
+    },
+    {
+      "id": "cd1_d3_mc16",
+      "exam": "Đề 03",
+      "q": "Điều hòa hoạt động gene của sinh vật nhân sơ chủ yếu xảy ra ở giai đoạn",
+      "options": [
+        "phiên mã.",
+        "dịch mã.",
+        "sau dịch mã.",
+        "sau phiên mã."
+      ],
+      "ans": 0,
+      "exp": "Ở sinh vật nhân sơ, điều hòa biểu hiện gene diễn ra chủ yếu ở mức độ phiên mã (như mô hình operon lac)."
+    },
+    {
+      "id": "cd1_d3_mc17",
+      "exam": "Đề 03",
+      "q": "Trong cấu trúc của một operon Lac, nằm ngay trước vùng mã hóa các gene cấu trúc là",
+      "options": [
+        "vùng điều hòa.",
+        "vùng vận hành.",
+        "vùng khởi động.",
+        "gene điều hòa."
+      ],
+      "ans": 1,
+      "exp": "Trật tự trên DNA của operon lac: Vùng khởi động (P) → Vùng vận hành (O) → Nhóm gene cấu trúc (Z, Y, A). Do đó nằm ngay trước các gene cấu trúc là vùng vận hành (O)."
+    },
+    {
+      "id": "cd1_d3_mc18",
+      "exam": "Đề 03",
+      "q": "Operon Lac của vi khuẩn E. coli gồm có các thành phần theo trật tự",
+      "options": [
+        "vùng khởi động – vùng vận hành – nhóm gene cấu trúc.",
+        "gene điều hòa – vùng vận hành – vùng khởi động – nhóm gene cấu trúc.",
+        "gene điều hòa – vùng khởi động – vùng vận hành – nhóm gene cấu trúc.",
+        "vùng khởi động – gene điều hòa – vùng vận hành – nhóm gene cấu trúc."
+      ],
+      "ans": 0,
+      "exp": "Operon lac gồm 3 thành phần theo thứ tự: Vùng khởi động (P) – Vùng vận hành (O) – Nhóm gene cấu trúc (lacZ, lacY, lacA). Gene điều hòa nằm ngoài operon."
+    }
+  ],
+  "tf": [
+    {
+      "id": "cd1_d1_tf1",
+      "exam": "Đề 01",
+      "q": "Một học sinh nghiên cứu cơ chế tái bản DNA và đưa ra các nhận định sau, mỗi nhận định là Đúng hay Sai?",
+      "statements": [
+        {
+          "text": "DNA có cấu trúc hai mạch polynucleotide xoắn kép.",
+          "ans": true,
+          "exp": "Đúng. Cấu trúc đặc trưng của DNA là xoắn kép gồm 2 mạch polynucleotide chạy song song ngược chiều."
+        },
+        {
+          "text": "Trong tái bản DNA, các nucleotide mới được liên kết với nhau theo nguyên tắc bổ sung với mạch khuôn.",
+          "ans": true,
+          "exp": "Đúng. Các nucleotide tự do bắt cặp bổ sung A–T, G–C với mạch khuôn."
+        },
+        {
+          "text": "Nguyên tắc bán bảo toàn là nguyên tắc duy nhất khi DNA nhân đôi.",
+          "ans": false,
+          "exp": "Sai. Quá trình tái bản DNA tuân theo đồng thời 2 nguyên tắc: nguyên tắc bổ sung và nguyên tắc bán bảo toàn."
+        },
+        {
+          "text": "Sau một lần tái bản, từ một phân tử DNA ban đầu tạo ra hai phân tử DNA con, mỗi DNA con gồm hai mạch hoàn toàn mới.",
+          "ans": false,
+          "exp": "Sai. Theo nguyên tắc bán bảo toàn, mỗi phân tử DNA con gồm 1 mạch cũ của DNA mẹ và 1 mạch mới tổng hợp."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d1_tf2",
+      "exam": "Đề 01",
+      "q": "Khi nói về quá trình truyền đạt thông tin di truyền, mỗi nhận định sau đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Phiên mã là quá trình tổng hợp RNA dựa trên khuôn DNA.",
+          "ans": true,
+          "exp": "Đúng theo định nghĩa phiên mã."
+        },
+        {
+          "text": "Dịch mã là quá trình tổng hợp polypeptide dựa trên trình tự codon của mRNA.",
+          "ans": true,
+          "exp": "Đúng theo định nghĩa dịch mã."
+        },
+        {
+          "text": "tRNA có chức năng vận chuyển amino acid và nhận biết codon trên mRNA thông qua anticodon.",
+          "ans": true,
+          "exp": "Đúng. Đầu 3' gắn amino acid, thùy giữa mang anticodon khớp bổ sung với codon trên mRNA."
+        },
+        {
+          "text": "Mọi codon trên mRNA đều mã hóa một amino acid.",
+          "ans": false,
+          "exp": "Sai. Có 3 codon kết thúc (5'-UAA-3', 5'-UAG-3', 5'-UGA-3') không mã hóa amino acid nào."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d1_tf3",
+      "exam": "Đề 01",
+      "q": "Một đoạn mRNA có trình tự: 5'-AUG UUU GGC UAA-3'. Các nhận định sau là đúng hay sai?",
+      "statements": [
+        {
+          "text": "AUG là codon mở đầu.",
+          "ans": true,
+          "exp": "Đúng. 5'-AUG-3' là codon mở đầu quá trình dịch mã."
+        },
+        {
+          "text": "UUU và GGC đều là codon mã hóa amino acid.",
+          "ans": true,
+          "exp": "Đúng. UUU mã hóa Phe, GGC mã hóa Gly."
+        },
+        {
+          "text": "UAA là codon kết thúc.",
+          "ans": true,
+          "exp": "Đúng. UAA là tín hiệu kết thúc dịch mã."
+        },
+        {
+          "text": "Đoạn mRNA trên quy định một chuỗi polypeptide gồm 4 amino acid.",
+          "ans": false,
+          "exp": "Sai. Codon UAA không mã hóa amino acid nên chuỗi polypeptide chỉ gồm 3 amino acid (hoặc 2 nếu cắt Met mở đầu)."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d1_tf4",
+      "exam": "Đề 01",
+      "q": "Khi nói về điều hòa biểu hiện gene ở sinh vật nhân sơ, các nhận định sau là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Điều hòa biểu hiện gene giúp tế bào thích nghi với điều kiện môi trường.",
+          "ans": true,
+          "exp": "Đúng. Giúp tế bào phản ứng linh hoạt với sự thay đổi dinh dưỡng, môi trường."
+        },
+        {
+          "text": "Operon là một đơn vị điều hòa gene điển hình ở sinh vật nhân sơ.",
+          "ans": true,
+          "exp": "Đúng. Các gene cấu trúc liên quan về chức năng thường xếp cụm trong một operon."
+        },
+        {
+          "text": "Khi gene cấu trúc không cần hoạt động, tế bào luôn phải phiên mã chúng với tốc độ cao.",
+          "ans": false,
+          "exp": "Sai. Khi không cần thiết, tế bào sẽ ức chế phiên mã để tiết kiệm năng lượng và nguyên liệu."
+        },
+        {
+          "text": "Trong operon Lac, sự có mặt của lactose có thể làm thay đổi trạng thái hoạt động của operon.",
+          "ans": true,
+          "exp": "Đúng. Lactose đóng vai trò chất cảm ứng bất hoạt protein ức chế, chuyển operon từ trạng thái đóng sang mở."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d2_tf1",
+      "exam": "Đề 02",
+      "q": "Nuôi vi khuẩn E. coli ban đầu trong môi trường chứa đồng vị phóng xạ <sup>15</sup>N (tạo băng nặng C), sau đó chuyển sang môi trường chỉ chứa <sup>14</sup>N (băng trung gian B chứa <sup>14</sup>N–<sup>15</sup>N, băng nhẹ A chỉ chứa <sup>14</sup>N). Biết mỗi vi khuẩn nhân đôi sau mỗi 20 phút. Sau 20 phút và 40 phút rút mẫu ly tâm kiểm tra tỷ trọng DNA. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Thí nghiệm này được thiết kế để chứng minh nguyên tắc bổ sung của quá trình nhân đôi DNA.",
+          "ans": false,
+          "exp": "Sai. Thí nghiệm kinh điển của Meselson & Stahl nhằm chứng minh nguyên tắc bán bảo toàn."
+        },
+        {
+          "text": "Tại thời điểm 40 phút, số phân tử DNA ở băng C bằng số phân tử DNA ở băng B.",
+          "ans": false,
+          "exp": "Sai. Sau 40 phút (2 lần nhân đôi), không còn băng nặng C (0%); có 50% băng trung gian B và 50% băng nhẹ A (tức là băng A = băng B)."
+        },
+        {
+          "text": "Sau 20 phút nuôi cấy, vi khuẩn trong bình nuôi cấy chỉ có DNA gồm các mạch chứa <sup>14</sup>N.",
+          "ans": false,
+          "exp": "Sai. Sau 20 phút (1 lần nhân đôi), 100% DNA là DNA lai (1 mạch <sup>15</sup>N và 1 mạch <sup>14</sup>N) nằm ở băng B."
+        },
+        {
+          "text": "Nếu tiếp tục nuôi vi khuẩn E. coli trong môi trường chứa <sup>14</sup>N và lấy mẫu ở thời điểm 80 phút thì số lượng phân tử DNA ở băng B không thay đổi so với thời điểm 40 phút.",
+          "ans": true,
+          "exp": "Đúng. Từ mỗi DNA mẹ chứa <sup>15</sup>N ban đầu luôn chỉ tạo ra đúng 2 phân tử DNA lai (ở băng B) ở mọi thế hệ từ lần nhân đôi thứ 1 trở đi."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d2_tf2",
+      "exam": "Đề 02",
+      "q": "Quan sát mô hình phiên mã ở đó RNA polymerase tổng hợp đoạn mRNA sơ khai (đầu E tự do nhô ra trước, đầu F đang tiếp tục tổng hợp) gồm các đoạn Exon xen kẽ Intron, sau đó cắt bỏ Intron tạo mRNA trưởng thành. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Hình ảnh trên mô tả cơ chế phiên mã của sinh vật nhân thực.",
+          "ans": true,
+          "exp": "Đúng. Có giai đoạn hoàn thiện mRNA bằng cách cắt bỏ intron và nối các exon — đặc trưng của sinh vật nhân thực."
+        },
+        {
+          "text": "Cơ chế này có sự tham gia của enzyme DNA polymerase.",
+          "ans": false,
+          "exp": "Sai. Enzyme tham gia phiên mã là RNA polymerase."
+        },
+        {
+          "text": "Phân tử đang được tổng hợp có chiều từ E (5') → F (3').",
+          "ans": true,
+          "exp": "Đúng. mRNA luôn được tổng hợp theo chiều 5'→3' nên đầu E được tạo trước là đầu 5', đầu F đang kéo dài là đầu 3'."
+        },
+        {
+          "text": "Quá trình này chỉ tạo ra được 1 loại mRNA trưởng thành.",
+          "ans": false,
+          "exp": "Sai. Nhờ cơ chế cắt nối exon luân phiên (alternative splicing), từ một mRNA sơ khai có thể tạo ra nhiều loại mRNA trưởng thành khác nhau."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d2_tf3",
+      "exam": "Đề 02",
+      "q": "Sơ đồ một tế bào cho thấy: trong nhân tế bào (C) có DNA mạch kép (A) phiên mã tạo phân tử mạch đơn (B) đi qua lỗ màng nhân ra tế bào chất; ngoài tế bào chất các đơn phân (D) được phân tử mang (E) vận chuyển tới cấu trúc (G) để lắp ráp thành chuỗi (F). Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "C là nhân tế bào, B là mRNA, G là nơi tổng hợp protein.",
+          "ans": true,
+          "exp": "Đúng. C là nhân có màng nhân bao bọc, B là mRNA ra tế bào chất, G là ribosome (nơi tổng hợp protein)."
+        },
+        {
+          "text": "Đây là tế bào nhân thực, A là phân tử DNA, E là rRNA.",
+          "ans": false,
+          "exp": "Sai. E là tRNA làm nhiệm vụ vận chuyển amino acid D đến ribosome, không phải rRNA."
+        },
+        {
+          "text": "D là các amino acid và là đơn phân cấu tạo nên các thành phần của F.",
+          "ans": true,
+          "exp": "Đúng. D là amino acid tự do lắp ráp tạo chuỗi polypeptide F."
+        },
+        {
+          "text": "Thông qua cơ chế di truyền này mà thông tin di truyền được truyền đạt qua các thế hệ tế bào.",
+          "ans": false,
+          "exp": "Sai. Phiên mã và dịch mã truyền đạt thông tin di truyền từ gene ra tính trạng; còn truyền đạt qua các thế hệ tế bào là nhờ quá trình tái bản DNA."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d2_tf4",
+      "exam": "Đề 02",
+      "q": "Mỗi nhận định sau là đúng hay sai khi nói về operon lac ở vi khuẩn E. coli?",
+      "statements": [
+        {
+          "text": "Gene điều hòa lacI không nằm trong thành phần của operon lac.",
+          "ans": true,
+          "exp": "Đúng. Operon lac chỉ gồm P, O và nhóm gene cấu trúc Z, Y, A."
+        },
+        {
+          "text": "Trình tự P (promoter) là nơi protein ức chế có thể liên kết làm ngăn cản sự phiên mã.",
+          "ans": false,
+          "exp": "Sai. Protein ức chế liên kết vào vùng vận hành O (operator); trình tự P là nơi RNA polymerase bám vào."
+        },
+        {
+          "text": "Khi môi trường không có lactose thì gene điều hòa lacI vẫn có thể phiên mã.",
+          "ans": true,
+          "exp": "Đúng. Gene điều hòa lacI phiên mã liên tục cả khi có lẫn khi không có lactose."
+        },
+        {
+          "text": "Khi gene cấu trúc lacA phiên mã 5 lần thì gene cấu trúc lacZ phiên mã 2 lần.",
+          "ans": false,
+          "exp": "Sai. Ba gene lacZ, lacY, lacA nằm chung một operon nên luôn có số lần phiên mã bằng nhau."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d3_tf1",
+      "exam": "Đề 03",
+      "q": "Xét hình mô tả quá trình nhân đôi của 1 chạc ba sao chép đang tháo xoắn từ phải sang trái (mũi tên g chỉ sang trái): mạch khuôn trên (đầu trái a, đầu phải b) tổng hợp liên tục mạch mới e hướng vào chạc; mạch khuôn dưới (đầu trái c, đầu phải d) tổng hợp gián đoạn các đoạn f hướng ra ngoài chạc. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "g là chiều tháo xoắn.",
+          "ans": true,
+          "exp": "Đúng. Mũi tên g hướng về phía hai mạch DNA đang tiếp tục tách xoắn."
+        },
+        {
+          "text": "Cả hai mạch gốc này enzyme DNA polymerase đều tổng hợp mạch DNA mới.",
+          "ans": true,
+          "exp": "Đúng. Cả 2 mạch đơn của DNA mẹ đều được dùng làm khuôn để tổng hợp mạch mới."
+        },
+        {
+          "text": "Mạch e và f được tổng hợp theo chiều 5' - 3'.",
+          "ans": true,
+          "exp": "Đúng. Dù liên tục (e) hay gián đoạn (f), DNA polymerase luôn tổng hợp mạch mới theo chiều 5'→3'."
+        },
+        {
+          "text": "a - đầu 5'; d - đầu 3'.",
+          "ans": false,
+          "exp": "Sai. Mạch mới e đi 5'→3' từ phải sang trái → mạch khuôn trên có đầu b là 3', đầu a là 5'. Mạch khuôn dưới ngược chiều nên đầu c là 3', còn đầu d là đầu 5' (không phải 3')."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d3_tf2",
+      "exam": "Đề 03",
+      "q": "Quan sát sơ đồ mô tả quá trình phiên mã tạo mRNA sơ khai, sau đó cắt bỏ các đoạn intron và nối các đoạn exon tạo thành mRNA trưởng thành. Mỗi khẳng định sau đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Đây là quá trình phiên mã ở tế bào nhân sơ.",
+          "ans": false,
+          "exp": "Sai. Sự hiện diện của intron và quá trình cắt intron, nối exon là đặc trưng ở tế bào nhân thực."
+        },
+        {
+          "text": "Quá trình này cần nguyên liệu là các amino acid.",
+          "ans": false,
+          "exp": "Sai. Nguyên liệu của quá trình phiên mã là 4 loại ribonucleotide tự do (A, U, G, C)."
+        },
+        {
+          "text": "Quá trình phiên mã này có thể tạo ra nhiều loại phân tử mRNA khác nhau.",
+          "ans": true,
+          "exp": "Đúng. Nhờ sự cắt nối exon luân phiên, từ cùng một mRNA sơ khai có thể tạo ra nhiều mRNA trưởng thành khác nhau."
+        },
+        {
+          "text": "Phân tử mRNA trưởng thành có chiều dài ngắn hơn chiều dài của mạch khuôn trên gene cấu trúc.",
+          "ans": true,
+          "exp": "Đúng. Vì các đoạn intron không mã hóa đã bị cắt bỏ khỏi mRNA sơ khai."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d3_tf3",
+      "exam": "Đề 03",
+      "q": "Quan sát sơ đồ mô tả quá trình tổng hợp 1 chuỗi polypeptide trong tế bào: tiểu phần lớn ribosome nằm trên được đánh dấu là Cấu trúc A, phân tử mang bộ ba đối mã (anticodon CCG, GGG) là Cấu trúc B, mối nối giữa các amino acid là Liên kết C. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Cấu trúc A là tiểu phần bé ribosome.",
+          "ans": false,
+          "exp": "Sai. Trên hình, Cấu trúc A chỉ vào phần lớn hơn nằm phía trên — tức là tiểu phần lớn của ribosome."
+        },
+        {
+          "text": "Cấu trúc B là tRNA.",
+          "ans": true,
+          "exp": "Đúng. Cấu trúc B có hình dạng thùy đặc trưng, mang anticodon và gắn amino acid."
+        },
+        {
+          "text": "Liên kết C là liên kết peptide.",
+          "ans": true,
+          "exp": "Đúng. Các amino acid trong chuỗi polypeptide liên kết với nhau bằng liên kết peptide."
+        },
+        {
+          "text": "Codon CCG và GGG đều mã hóa cho amino acid proline.",
+          "ans": false,
+          "exp": "Sai. Codon CCG mã hóa Proline, nhưng codon GGG mã hóa Glycine (và trên hình CCG, GGG là anticodon của tRNA)."
+        }
+      ]
+    },
+    {
+      "id": "cd1_d3_tf4",
+      "exam": "Đề 03",
+      "q": "Trong mô hình cấu trúc liên quan đến Operon Lac (đánh số từ trái sang phải: vùng 1 là gene điều hòa lacI tạo mRNA và protein điều hòa; vùng 2 là vùng khởi động P; vùng 3 là vùng vận hành O; vùng 4 là nhóm gene cấu trúc lacZ, lacY, lacA). Các nội dung sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Vùng số (1) là nơi Protein điều hòa có thể liên kết vào để ngăn cản quá trình phiên mã.",
+          "ans": false,
+          "exp": "Sai. Vùng số (1) là gene điều hòa lacI tổng hợp protein điều hòa; nơi protein điều hòa liên kết là vùng vận hành số (3)."
+        },
+        {
+          "text": "Vùng số (3) mang thông tin quy định cấu trúc protein điều hòa.",
+          "ans": false,
+          "exp": "Sai. Vùng số (3) là vùng vận hành O; vùng mang thông tin quy định protein điều hòa là vùng số (1)."
+        },
+        {
+          "text": "Vùng số (2) là nơi enzyme RNA polymerase bám vào và khởi đầu phiên mã.",
+          "ans": true,
+          "exp": "Đúng. Vùng số (2) là vùng khởi động P (promoter)."
+        },
+        {
+          "text": "Vùng số (4) mang thông tin quy định cấu trúc các enzyme tham gia vào các phản ứng phân giải đường lactose.",
+          "ans": true,
+          "exp": "Đúng. Vùng số (4) gồm các gene cấu trúc lacZ, lacY, lacA mã hóa các enzyme chuyển hóa lactose."
+        }
+      ]
+    }
+  ],
+  "sa": [
+    {
+      "id": "cd1_d1_sa1",
+      "exam": "Đề 01",
+      "q": "Một phân tử DNA có 1000 cặp nucleotide, trong đó có 300 cặp G–C. Hỏi phân tử DNA có bao nhiêu nucleotide loại A?",
+      "ans": [
+        "700"
+      ],
+      "exp": "Tổng số cặp nucleotide là A + G = 1000 → số cặp A–T = 1000 − 300 = 700 → A = T = 700 nucleotide."
+    },
+    {
+      "id": "cd1_d1_sa2",
+      "exam": "Đề 01",
+      "q": "Một phân tử DNA nhân đôi liên tiếp 4 lần. Từ một phân tử DNA ban đầu tạo ra bao nhiêu phân tử DNA con?",
+      "ans": [
+        "16"
+      ],
+      "exp": "Số phân tử DNA con tạo thành sau k lần nhân đôi = 2<sup>k</sup> = 2<sup>4</sup> = 16."
+    },
+    {
+      "id": "cd1_d1_sa3",
+      "exam": "Đề 01",
+      "q": "Một mRNA có trình tự 5'-AUG UUU GGA UAA-3'. Chuỗi polypeptide được tổng hợp có bao nhiêu amino acid?",
+      "ans": [
+        "3"
+      ],
+      "exp": "mRNA có 4 bộ ba gồm 3 bộ ba mã hóa (AUG, UUU, GGA) và 1 bộ ba kết thúc (UAA) không mã hóa amino acid → chuỗi polypeptide mới tổng hợp có 3 amino acid."
+    },
+    {
+      "id": "cd1_d1_sa4",
+      "exam": "Đề 01",
+      "q": "Một gene có 900 nucleotide trên một mạch. Nếu gene được phiên mã thì mRNA được tạo ra có bao nhiêu nucleotide?",
+      "ans": [
+        "900"
+      ],
+      "exp": "mRNA được tổng hợp bổ sung trực tiếp trên 1 mạch khuôn của gene (không phân mảnh) nên số ribonucleotide của mRNA bằng số nucleotide trên 1 mạch của gene = 900."
+    },
+    {
+      "id": "cd1_d1_sa5",
+      "exam": "Đề 01",
+      "q": "Một đoạn DNA trên mạch khuôn có trình tự 3'-TAC AAA CCG ATT-5'. Đoạn DNA này có bao nhiêu liên kết hydrogen?",
+      "ans": [
+        "28"
+      ],
+      "exp": "Trên mạch khuôn 3'-TAC AAA CCG ATT-5' có: A + T = 5A + 3T = 8 cặp A–T; G + C = 1G + 3C = 4 cặp G–C. Số liên kết hydrogen H = 2×8 + 3×4 = 16 + 12 = 28."
+    },
+    {
+      "id": "cd1_d1_sa6",
+      "exam": "Đề 01",
+      "q": "Ở operon lac, xét các trường hợp sau: (1) Không có lactose → gene cấu trúc được phiên mã mạnh; (2) Có lactose → chất cảm ứng gắn với protein ức chế; (3) Có lactose → protein ức chế mất khả năng gắn operator; (4) Operon lac giúp vi khuẩn điều chỉnh việc sử dụng lactose theo điều kiện môi trường. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Có 3 nhận định đúng là (2), (3) và (4). Ý (1) sai vì khi không có lactose, protein ức chế gắn vào O ngăn cản phiên mã."
+    },
+    {
+      "id": "cd1_d2_sa1",
+      "exam": "Đề 02",
+      "q": "Một phân tử DNA tự nhân đôi một số lần đã tạo ra 128 phân tử DNA con. Số lần tự nhân đôi của phân tử DNA này là bao nhiêu?",
+      "ans": [
+        "7"
+      ],
+      "exp": "Ta có 2<sup>k</sup> = 128 = 2<sup>7</sup> → số lần tự nhân đôi k = 7."
+    },
+    {
+      "id": "cd1_d2_sa2",
+      "exam": "Đề 02",
+      "q": "Một đoạn gene có trình tự nucleotide trên một chuỗi polynucleotide như sau: 3'–AAC–AAC–CAT–AGT–ATC–5'. Tính số liên kết hydrogene của đoạn gene trên?",
+      "ans": [
+        "35"
+      ],
+      "exp": "Đếm chính xác 15 nucleotide trên mạch đã cho: 7A + 3T = 10 cặp A–T; 1G + 4C = 5 cặp G–C. Vậy số liên kết hydrogen H = 2×10 + 3×5 = 20 + 15 = 35."
+    },
+    {
+      "id": "cd1_d2_sa3",
+      "exam": "Đề 02",
+      "q": "Với 3 loại ribonucleotide là A, U, G có thể tạo ra được bao nhiêu codon mã hóa cho amino acid trong chuỗi polypeptide?",
+      "ans": [
+        "24"
+      ],
+      "exp": "Tổng số bộ ba tạo từ 3 loại A, U, G là 3<sup>3</sup> = 27. Trong đó có 3 bộ ba kết thúc (UAA, UAG, UGA) không mã hóa amino acid → còn 27 − 3 = 24 codon mã hóa."
+    },
+    {
+      "id": "cd1_d2_sa4",
+      "exam": "Đề 02",
+      "q": "Một đoạn mạch khuôn của gene cấu trúc mã hóa cho 4 amino acid có trình tự: 3'...AAT TGA GGA CGA...5'. Biết các codon 5'→3': (1) Leu: UUA, UUG, CUU, CUC; (2) Ser: UCU, UCC, UCA, UCG; (3) Thr: ACU, ACC, ACG, ACA; (4) Ala: GCU, GCC, GCA, GCG; (5) Pro: CCU, CCC, CCA, CCG. Hãy viết liền trình tự các amino acid (theo số) tương ứng.",
+      "ans": [
+        "1354"
+      ],
+      "exp": "Mạch khuôn 3'-AAT TGA GGA CGA-5' → mRNA 5'-UUA ACU CCU GCU-3' → tương ứng: UUA (1-Leu), ACU (3-Thr), CCU (5-Pro), GCU (4-Ala) → 1354."
+    },
+    {
+      "id": "cd1_d2_sa5",
+      "exam": "Đề 02",
+      "q": "Một gene rất ngắn được tổng hợp nhân tạo có trình tự: Mạch 1: 3' TAC ATG ATC AAT TCA ACT AAT TTC TAG GTA CAT 5'; Mạch 2: 5' ATG TAC TAG TTA AGT TGA TTA AAG ATC CAT GTA 3'. Gene này dịch mã trong ống nghiệm cho ra 1 chuỗi polypeptide chỉ gồm 5 amino acid. Mạch số mấy là mạch khuôn?",
+      "ans": [
+        "2"
+      ],
+      "exp": "Nếu Mạch 1 làm khuôn (3'→5'), mRNA là 5'-AUG UAC UAG...-3', gặp ngay mã kết thúc UAG ở bộ ba thứ 3 (chỉ tạo tối đa 2 amino acid → loại). Do đó theo dữ kiện đề bài, mạch làm khuôn là mạch số 2."
+    },
+    {
+      "id": "cd1_d2_sa6",
+      "exam": "Đề 02",
+      "q": "Trong thí nghiệm Monod và Jacob ở môi trường có lactose: Lô đối chứng (không lactose) có cả 3 enzyme rất thấp; Chủng 1 có cả 3 enzyme β-galactosidase, Permease, Transacetylase đều tăng cao ~80%; Chủng 2 thiếu hụt β-galactosidase; Chủng 3 gần như không có β-galactosidase; Chủng 4 không tạo cả 3 enzyme. Chủng đột biến số mấy có operon lac biểu hiện bình thường?",
+      "ans": [
+        "1"
+      ],
+      "exp": "Chủng E. coli số 1 tổng hợp mạnh và đồng đều cả 3 loại enzyme khi môi trường có lactose nên có operon lac biểu hiện bình thường."
+    },
+    {
+      "id": "cd1_d3_sa1",
+      "exam": "Đề 03",
+      "q": "Một mạch của gene có 900 đơn phân, gene này quy định tổng hợp 1 phân tử protein có bao nhiêu amino acid?",
+      "ans": [
+        "298",
+        "299"
+      ],
+      "exp": "Số bộ ba trên mRNA = 900 / 3 = 300. Chuỗi polypeptide sơ khai có 300 − 1 = 299 amino acid; phân tử protein hoàn chỉnh (sau khi cắt bỏ amino acid mở đầu Met) có 300 − 2 = 298 amino acid."
+    },
+    {
+      "id": "cd1_d3_sa2",
+      "exam": "Đề 03",
+      "q": "Một gene cấu trúc dài 0,408 μm (đề in nhầm là 0,408 nm). Gene này có bao nhiêu cặp nucleotide?",
+      "ans": [
+        "1200"
+      ],
+      "exp": "Đổi đơn vị: L = 0,408 μm = 4080 Å. Số cặp nucleotide = L / 3,4 = 4080 / 3,4 = 1200 cặp nucleotide."
+    },
+    {
+      "id": "cd1_d3_sa3",
+      "exam": "Đề 03",
+      "q": "Một phân tử DNA ở vi khuẩn có 10% số nucleotide loại A. DNA này có chiều dài là 5100 Å. Theo lí thuyết, số nucleotide loại G của phân tử này là bao nhiêu?",
+      "ans": [
+        "1200"
+      ],
+      "exp": "Tổng số nucleotide N = (2 × 5100) / 3,4 = 3000. Vì %A = 10% → %G = 50% − 10% = 40% → G = 40% × 3000 = 1200."
+    },
+    {
+      "id": "cd1_d3_sa4",
+      "exam": "Đề 03",
+      "q": "Xét sơ đồ các cơ chế di truyền: Cơ chế 1 (DNA → DNA); Cơ chế 2 (DNA → mRNA); Cơ chế 3 (mRNA → DNA); Cơ chế 4 (mRNA → chuỗi polypeptide). Phiên mã ngược thể hiện ở cơ chế số bao nhiêu?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Phiên mã ngược là quá trình tổng hợp DNA từ khuôn RNA (mRNA → DNA), tương ứng với cơ chế số 3."
+    },
+    {
+      "id": "cd1_d3_sa5",
+      "exam": "Đề 03",
+      "q": "Trong hình mô tả quá trình phiên mã (đánh số: 1 là đầu tự do nhô ra trước của sợi mRNA đang tổng hợp; 2, 3, 4, 5 là các đầu của hai mạch DNA; 6 là enzyme RNA polymerase). Hãy cho biết đầu 5' của phân tử mRNA là số mấy?",
+      "ans": [
+        "1"
+      ],
+      "exp": "mRNA được tổng hợp theo chiều 5'→3', do đó đầu tự do được tổng hợp trước và tách khỏi mạch khuôn DNA (vị trí số 1) chính là đầu 5'."
+    },
+    {
+      "id": "cd1_d3_sa6",
+      "exam": "Đề 03",
+      "q": "Trong cơ chế điều hòa biểu hiện gene của operon lac ở E. coli (vùng 1: gene điều hòa lacI; vùng 2: vùng khởi động P; vùng 3: vùng vận hành O; vùng 4: nhóm gene cấu trúc; số 5: protein ức chế), khi môi trường không có lactose thì protein ức chế sẽ ức chế quá trình phiên mã bằng cách gắn vào vùng số mấy?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Khi không có lactose, protein ức chế gắn vào vùng vận hành O (vùng số 3) ngăn không cho RNA polymerase phiên mã các gene cấu trúc."
+    }
+  ]
+}

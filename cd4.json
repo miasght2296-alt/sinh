@@ -1,0 +1,1212 @@
+{
+  "topicId": "cd4",
+  "topicName": "Chủ đề 4: Di truyền ngoài nhân, Tương tác kiểu gene – môi trường & Di truyền quần thể (Bài 15-16-17-18)",
+  "shortName": "Chủ đề 4",
+  "mc": [
+    {
+      "id": "cd4_d1_mc1",
+      "exam": "Đề 01",
+      "q": "Gene ngoài nhân ở tế bào nhân thực thường được tìm thấy ở",
+      "options": [
+        "ti thể và lục lạp.",
+        "nhân và ribosome.",
+        "bộ máy Golgi và lysosome.",
+        "lưới nội chất và không bào."
+      ],
+      "ans": 0,
+      "exp": "Ở sinh vật nhân thực, DNA ngoài nhân (gene tế bào chất) tồn tại trong ti thể và lục lạp (ở thực vật, tảo)."
+    },
+    {
+      "id": "cd4_d1_mc2",
+      "exam": "Đề 01",
+      "q": "Đặc điểm thường gặp của sự di truyền gene ngoài nhân là",
+      "options": [
+        "luôn tuân theo quy luật phân li của Mendel.",
+        "kết quả phép lai thuận và lai nghịch khác nhau.",
+        "gene luôn nằm trên NST giới tính.",
+        "gene chỉ được truyền từ bố."
+      ],
+      "ans": 1,
+      "exp": "Do hợp tử chủ yếu nhận tế bào chất từ trứng của mẹ nên kết quả lai thuận và lai nghịch khác nhau, đời con mang kiểu hình giống mẹ."
+    },
+    {
+      "id": "cd4_d1_mc3",
+      "exam": "Đề 01",
+      "q": "Một tính trạng ở thực vật do gene trong lục lạp quy định. Khi lai cây mẹ có kiểu hình A với cây bố có kiểu hình B, đời con đều có kiểu hình A. Kết quả này phù hợp nhất với nhận định",
+      "options": [
+        "gene quy định tính trạng nằm trên NST thường.",
+        "gene quy định tính trạng nằm trên NST X.",
+        "tính trạng có khả năng di truyền theo dòng mẹ.",
+        "tính trạng chắc chắn do gene trội trong nhân quy định."
+      ],
+      "ans": 2,
+      "exp": "Gene nằm trong lục lạp được truyền cho đời con qua tế bào chất của noãn (mẹ) → tính trạng di truyền theo dòng mẹ."
+    },
+    {
+      "id": "cd4_d1_mc4",
+      "exam": "Đề 01",
+      "q": "Một bệnh ở người do đột biến gene trong ti thể gây ra. Người mẹ mang gene đột biến, người bố bình thường. Nhận định nào phù hợp nhất?",
+      "options": [
+        "Chỉ con trai nhận gene đột biến.",
+        "Chỉ con gái nhận gene đột biến.",
+        "Con nhận gene đột biến chủ yếu từ bố.",
+        "Cả con trai và con gái đều có thể nhận gene đột biến từ mẹ."
+      ],
+      "ans": 3,
+      "exp": "DNA ti thể di truyền theo dòng mẹ, không phân biệt giới tính con → cả con trai và con gái đều nhận ti thể chứa gene đột biến từ mẹ."
+    },
+    {
+      "id": "cd4_d1_mc5",
+      "exam": "Đề 01",
+      "q": "Một dòng cây có kiểu hình lá xanh được dùng làm mẹ lai với dòng cây lá trắng, F<sub>1</sub> đều lá xanh. Khi đổi vai trò bố mẹ, F<sub>1</sub> đều lá trắng. Hiện tượng có thể khẳng định",
+      "options": [
+        "gene quy định màu lá nằm trong tế bào chất.",
+        "gene quy định màu lá nằm trên NST thường và trội hoàn toàn.",
+        "gene quy định màu lá nằm trên NST giới tính.",
+        "hai dòng cây có số lượng NST khác nhau."
+      ],
+      "ans": 0,
+      "exp": "Phép lai thuận nghịch cho kết quả khác nhau và ở cả hai phép lai, F<sub>1</sub> luôn 100% mang kiểu hình giống mẹ → di truyền ngoài nhân (gene trong tế bào chất)."
+    },
+    {
+      "id": "cd4_d1_mc6",
+      "exam": "Đề 01",
+      "q": "Hiện tượng một kiểu gene có thể biểu hiện thành các kiểu hình khác nhau trong những môi trường khác nhau được gọi là",
+      "options": [
+        "đột biến gene.",
+        "thường biến hay sự mềm dẻo kiểu hình.",
+        "hoán vị gene.",
+        "đột biến NST."
+      ],
+      "ans": 1,
+      "exp": "Thường biến (sự mềm dẻo kiểu hình) là hiện tượng một kiểu gene thay đổi kiểu hình trước các điều kiện môi trường khác nhau."
+    },
+    {
+      "id": "cd4_d1_mc7",
+      "exam": "Đề 01",
+      "q": "Đặc điểm nào sau đây không phải là đặc điểm của thường biến?",
+      "options": [
+        "Có thể xảy ra đồng loạt trong quần thể.",
+        "Thường có tính định hướng trước tác động của môi trường.",
+        "Làm thay đổi trình tự nucleotide của gene.",
+        "Không làm thay đổi kiểu gene."
+      ],
+      "ans": 2,
+      "exp": "Thường biến chỉ thay đổi kiểu hình, không làm biến đổi kiểu gene hay trình tự nucleotide của gene (thay đổi trình tự nucleotide là đột biến gene)."
+    },
+    {
+      "id": "cd4_d1_mc8",
+      "exam": "Đề 01",
+      "q": "Hai cây có cùng kiểu gene được trồng ở hai điều kiện dinh dưỡng khác nhau và cho năng suất khác nhau. Hiện tượng này chứng minh",
+      "options": [
+        "kiểu hình chỉ phụ thuộc kiểu gene.",
+        "môi trường không ảnh hưởng đến kiểu hình.",
+        "kiểu hình là kết quả tương tác giữa kiểu gene và môi trường.",
+        "môi trường làm thay đổi kiểu gene của cây."
+      ],
+      "ans": 2,
+      "exp": "Cùng một kiểu gene nhưng trồng trong hai môi trường dinh dưỡng khác nhau tạo ra năng suất khác nhau chứng minh kiểu hình là kết quả tương tác giữa kiểu gene và môi trường."
+    },
+    {
+      "id": "cd4_d1_mc9",
+      "exam": "Đề 01",
+      "q": "Một giống lúa có cùng kiểu gene nhưng được trồng ở hai ruộng có chế độ dinh dưỡng khác nhau, năng suất lần lượt là 5,5 tấn/ha và 7,0 tấn/ha. Biện pháp nào có thể giúp khai thác tốt nhất tiềm năng năng suất của giống?",
+      "options": [
+        "Tạo đột biến ở tất cả cây lúa.",
+        "Thay đổi kiểu gene của giống bằng cách tăng lượng phân bón.",
+        "Chọn môi trường canh tác phù hợp với mức phản ứng của giống.",
+        "Lai giống với một giống bất kỳ."
+      ],
+      "ans": 2,
+      "exp": "Để phát huy tối đa giới hạn năng suất do kiểu gene quy định, cần áp dụng chế độ chăm sóc và điều kiện canh tác phù hợp với mức phản ứng của giống."
+    },
+    {
+      "id": "cd4_d1_mc10",
+      "exam": "Đề 01",
+      "q": "Trong một thí nghiệm, hai nhóm cây có cùng kiểu gene được trồng ở điều kiện ánh sáng khác nhau. Nhóm I có lá xanh đậm, nhóm II có lá xanh nhạt. Để kiểm tra giả thuyết “sự khác nhau về màu lá là do môi trường”, thiết kế thí nghiệm phù hợp nhất là",
+      "options": [
+        "sử dụng các cây có kiểu gene khác nhau và trồng các cây trong cùng một môi trường.",
+        "sử dụng các cây cùng kiểu gene trong các điều kiện ánh sáng khác nhau và đối chứng.",
+        "chỉ quan sát một cây trong một điều kiện ánh sáng.",
+        "thay đổi đồng thời ánh sáng, nước và dinh dưỡng."
+      ],
+      "ans": 1,
+      "exp": "Để kiểm chứng ảnh hưởng của một nhân tố môi trường (ánh sáng), cần cố định kiểu gene (dùng cây cùng kiểu gene) và các yếu tố khác, chỉ thay đổi điều kiện ánh sáng kết hợp lô đối chứng."
+    },
+    {
+      "id": "cd4_d1_mc11",
+      "exam": "Đề 01",
+      "q": "Vốn gene của quần thể là",
+      "options": [
+        "toàn bộ các allele của tất cả gene trong quần thể tại một thời điểm xác định.",
+        "toàn bộ kiểu hình của quần thể được thống kê trong các điều kiện thí nghiệm khác nhau.",
+        "toàn bộ NST của một cá thể.",
+        "số lượng cá thể trong quần thể."
+      ],
+      "ans": 0,
+      "exp": "Vốn gene là tập hợp tất cả các allele của tất cả các gene có trong quần thể tại một thời điểm xác định."
+    },
+    {
+      "id": "cd4_d1_mc12",
+      "exam": "Đề 01",
+      "q": "Trong quần thể có 1000 cá thể, một locus có hai allele A và a. Nếu có 360 cá thể AA, 480 cá thể Aa và 160 cá thể aa thì tần số allele A là",
+      "options": [
+        "0,40.",
+        "0,60.",
+        "0,36.",
+        "0,48."
+      ],
+      "ans": 1,
+      "exp": "Tỉ lệ kiểu gene: 0,36 AA : 0,48 Aa : 0,16 aa → p(A) = 0,36 + 0,48/2 = 0,60."
+    },
+    {
+      "id": "cd4_d1_mc13",
+      "exam": "Đề 01",
+      "q": "Một quần thể có tần số allele A = 0,7 và a = 0,3. Nếu quần thể đạt trạng thái cân bằng Hardy–Weinberg thì tần số kiểu gene Aa là",
+      "options": [
+        "0,09.",
+        "0,21.",
+        "0,42.",
+        "0,49."
+      ],
+      "ans": 2,
+      "exp": "Ở trạng thái cân bằng Hardy–Weinberg: tần số dị hợp Aa = 2pq = 2 × 0,7 × 0,3 = 0,42."
+    },
+    {
+      "id": "cd4_d1_mc14",
+      "exam": "Đề 01",
+      "q": "Một quần thể có cấu trúc di truyền: 0,36 AA : 0,48 Aa : 0,16 aa. Tần số allele a của quần thể là",
+      "options": [
+        "0,16.",
+        "0,36.",
+        "0,40.",
+        "0,48."
+      ],
+      "ans": 2,
+      "exp": "Tần số allele a: q(a) = 0,16 + 0,48/2 = 0,40."
+    },
+    {
+      "id": "cd4_d1_mc15",
+      "exam": "Đề 01",
+      "q": "Một quần thể có tần số allele A = 0,8. Nếu quần thể cân bằng Hardy–Weinberg thì tỉ lệ cá thể dị hợp Aa là",
+      "options": [
+        "0,32.",
+        "0,16.",
+        "0,64.",
+        "0,04."
+      ],
+      "ans": 0,
+      "exp": "p(A) = 0,8 → q(a) = 0,2 → tần số dị hợp Aa = 2pq = 2 × 0,8 × 0,2 = 0,32."
+    },
+    {
+      "id": "cd4_d1_mc16",
+      "exam": "Đề 01",
+      "q": "Một quần thể có 10 000 cá thể. Một bệnh do allele lặn a quy định. Quần thể đang cân bằng Hardy–Weinberg và có 400 cá thể mắc bệnh. Số cá thể dị hợp dự kiến là",
+      "options": [
+        "1600.",
+        "3200.",
+        "4800.",
+        "6400."
+      ],
+      "ans": 1,
+      "exp": "q<sup>2</sup> = 400 / 10 000 = 0,04 → q = 0,2; p = 0,8 → 2pq = 0,32 → số cá thể Aa = 0,32 × 10 000 = 3200."
+    },
+    {
+      "id": "cd4_d1_mc17",
+      "exam": "Đề 01",
+      "q": "Một quần thể người cân bằng Hardy–Weinberg có 1% người mắc một bệnh do allele lặn trên NST thường quy định. Tần số người không mắc bệnh nhưng mang allele bệnh là",
+      "options": [
+        "9%.",
+        "18%.",
+        "19%.",
+        "81%."
+      ],
+      "ans": 1,
+      "exp": "q<sup>2</sup> = 0,01 → q = 0,1; p = 0,9 → tần số người không mắc bệnh nhưng mang allele bệnh (Aa) = 2pq = 2 × 0,9 × 0,1 = 0,18 = 18%."
+    },
+    {
+      "id": "cd4_d1_mc18",
+      "exam": "Đề 01",
+      "q": "Một quần thể có tần số allele A = 0,6. Sau một thế hệ, tần số allele A vẫn bằng 0,6 nhưng tần số kiểu gene thay đổi đáng kể. Nhận định phù hợp nhất là",
+      "options": [
+        "tần số allele không thể thay đổi nếu tần số kiểu gene thay đổi.",
+        "quần thể chắc chắn đã chịu tác động của đột biến.",
+        "quần thể có thể đã thay đổi chế độ giao phối.",
+        "quần thể chắc chắn đang chịu tác động của chọn lọc tự nhiên."
+      ],
+      "ans": 2,
+      "exp": "Giao phối không ngẫu nhiên (tự thụ phấn, giao phối gần, giao phối có lựa chọn) làm thay đổi tần số kiểu gene mà không làm thay đổi tần số allele."
+    },
+    {
+      "id": "cd4_d2_mc1",
+      "exam": "Đề 02",
+      "q": "Người đầu tiên phát hiện ở cây hoa phấn (Mirabilis jalapa) có sự di truyền tế bào chất đó là",
+      "options": [
+        "Morgan.",
+        "Monod và Jacob.",
+        "Mendel.",
+        "Correns."
+      ],
+      "ans": 3,
+      "exp": "Năm 1909, Carl Correns phát hiện hiện tượng di truyền ngoài nhân (di truyền tế bào chất) qua phép lai thuận nghịch màu lá cây hoa phấn."
+    },
+    {
+      "id": "cd4_d2_mc2",
+      "exam": "Đề 02",
+      "q": "Đâu không phải là đặc điểm di truyền do gene ngoài nhân?",
+      "options": [
+        "Vị trí ở tế bào chất (ti thể, lạp thể).",
+        "Kết quả phép lai thuận nghịch khác nhau.",
+        "Vai trò của giao tử đực và giao tử cái ngang nhau.",
+        "Được di truyền theo dòng mẹ."
+      ],
+      "ans": 2,
+      "exp": "Trong di truyền ngoài nhân, vai trò của giao tử cái (trứng/noãn mang hầu hết tế bào chất) đóng vai trò quyết định, không ngang nhau với giao tử đực."
+    },
+    {
+      "id": "cd4_d2_mc3",
+      "exam": "Đề 02",
+      "q": "Phát biểu nào sau đây về gene ngoài nhân là đúng?",
+      "options": [
+        "Gene ngoài nhân nằm trên phân tử DNA mạch xoắn kép, không đóng vòng.",
+        "Gene ngoài nhân không mã hóa mRNA.",
+        "Gene ngoài nhân mã hóa một số protein màng tế bào.",
+        "Gene ngoài nhân mã hóa một số protein màng ti thể hoặc lục lạp."
+      ],
+      "ans": 3,
+      "exp": "DNA ngoài nhân có dạng mạch kép vòng trần, mã hóa rRNA, tRNA và một số protein màng ti thể hoặc lục lạp tham gia chuỗi chuyền electron."
+    },
+    {
+      "id": "cd4_d2_mc4",
+      "exam": "Đề 02",
+      "q": "Một đột biến điểm trong ti thể gây nên chứng động kinh ở người. Phát biểu nào sau đây là đúng khi nói về đặc điểm di truyền của bệnh trên?",
+      "options": [
+        "Nếu mẹ bình thường, bố bị bệnh thì tất cả con gái của họ đều bị bệnh.",
+        "Nếu mẹ bình thường, bố bị bệnh thì tất cả các con trai của họ đều bị bệnh.",
+        "Bệnh này chỉ gặp ở nữ giới mà không gặp ở nam giới.",
+        "Nếu mẹ bị bệnh, bố không bị bệnh thì các con của họ đều bị bệnh."
+      ],
+      "ans": 3,
+      "exp": "Bệnh do đột biến gene ti thể di truyền theo dòng mẹ: nếu mẹ mang toàn bộ ti thể đột biến gây bệnh thì tất cả các con (cả trai lẫn gái) đều bị bệnh."
+    },
+    {
+      "id": "cd4_d2_mc5",
+      "exam": "Đề 02",
+      "q": "Một trong những đặc điểm di truyền của các gene ngoài nhân ở sinh vật nhân thực là",
+      "options": [
+        "không bị đột biến dưới tác động của các tác nhân gây đột biến.",
+        "không được phân chia đồng đều cho các tế bào con.",
+        "luôn tồn tại thành từng cặp allele.",
+        "chỉ mã hóa cho các protein tham gia cấu trúc nhiễm sắc thể."
+      ],
+      "ans": 1,
+      "exp": "Khi tế bào phân chia, các bào quan ti thể và lục lạp được phân phối ngẫu nhiên, không đồng đều về các tế bào con."
+    },
+    {
+      "id": "cd4_d2_mc6",
+      "exam": "Đề 02",
+      "q": "Khi nói về mối quan hệ giữa kiểu gene, môi trường và kiểu hình, nhận định nào sau đây không đúng?",
+      "options": [
+        "Kiểu gene quy định khả năng phản ứng của cơ thể trước các điều kiện môi trường khác nhau.",
+        "Kiểu hình là kết quả sự tương tác kiểu gene và môi trường.",
+        "Kiểu hình của cơ thể chỉ phụ thuộc vào kiểu gene mà không phụ thuộc vào môi trường.",
+        "Bố mẹ không truyền đạt cho con kiểu hình có sẵn mà di truyền kiểu gene quy định mức phản ứng."
+      ],
+      "ans": 2,
+      "exp": "Kiểu hình luôn là kết quả tương tác giữa kiểu gene và môi trường, không phải chỉ phụ thuộc riêng kiểu gene."
+    },
+    {
+      "id": "cd4_d2_mc7",
+      "exam": "Đề 02",
+      "q": "Giống lúa X khi trồng ở đồng bằng Bắc Bộ cho năng suất 8 tấn/ha, ở vùng Trung Bộ cho năng suất 6 tấn/ha, ở đồng bằng sông Cửu Long cho năng suất 10 tấn/ha. Nhận xét nào sau đây là đúng?",
+      "options": [
+        "Điều kiện khí hậu, thổ nhưỡng,... thay đổi đã làm cho kiểu gene của giống lúa X bị thay đổi theo.",
+        "Giống lúa X có nhiều mức phản ứng khác nhau về tính trạng năng suất.",
+        "Năng suất thu được ở giống lúa X hoàn toàn do môi trường sống quy định.",
+        "Tập hợp tất cả các kiểu hình thu được về năng suất được gọi là mức phản ứng của kiểu gene quy định tính trạng năng suất của giống lúa X."
+      ],
+      "ans": 3,
+      "exp": "Tập hợp tất cả các kiểu hình (năng suất) của cùng một kiểu gene tương ứng với các điều kiện môi trường khác nhau được gọi là mức phản ứng của kiểu gene đó."
+    },
+    {
+      "id": "cd4_d2_mc8",
+      "exam": "Đề 02",
+      "q": "Hiện tượng một kiểu gene nhưng trong các điều kiện môi trường khác nhau biểu hiện các kiểu hình khác nhau được gọi là",
+      "options": [
+        "đột biến.",
+        "mức phản ứng.",
+        "thường biến.",
+        "biến dị tổ hợp."
+      ],
+      "ans": 2,
+      "exp": "Cẩn thận phân biệt: \"hiện tượng một kiểu gene biểu hiện thành các kiểu hình khác nhau...\" là thường biến (sự mềm dẻo kiểu hình); còn \"tập hợp các kiểu hình\" mới là mức phản ứng."
+    },
+    {
+      "id": "cd4_d2_mc9",
+      "exam": "Đề 02",
+      "q": "Trường hợp nào sau đây phản ánh sự tương tác giữa kiểu gene và môi trường?",
+      "options": [
+        "Người mắc bệnh bạch tạng sẽ bị rối loạn quá trình sinh tổng hợp sắc tố melanin nên tóc, mắt và da có màu nhạt.",
+        "Khi có ánh sáng, thực vật tiến hành quang hợp. Khi cường độ ánh sáng tăng thì cường độ quang hợp tăng và đạt cực đại ở điểm bão hòa ánh sáng.",
+        "Bệnh mù màu là tình trạng mắt không có khả năng phân biệt được màu sắc của sự vật.",
+        "Giống thỏ Himalaya nuôi ở nhiệt độ môi trường 25°C có đuôi, tai, đầu các chi và mõm màu đen còn toàn thân có màu trắng. Khi nuôi ở nhiệt độ môi trường 30°C thì có lông hoàn toàn trắng."
+      ],
+      "ans": 3,
+      "exp": "Ở thỏ Himalaya, cùng một kiểu gene nhưng nhiệt độ môi trường (25°C so với 30°C) ảnh hưởng trực tiếp đến hoạt tính enzyme tổng hợp sắc tố melanin làm thay đổi màu lông."
+    },
+    {
+      "id": "cd4_d2_mc10",
+      "exam": "Đề 02",
+      "q": "Những tính trạng có mức phản ứng rộng thường là những tính trạng",
+      "options": [
+        "số lượng.",
+        "chất lượng.",
+        "trội lặn hoàn toàn.",
+        "trội lặn không hoàn toàn."
+      ],
+      "ans": 0,
+      "exp": "Tính trạng số lượng (năng suất, sản lượng sữa, khối lượng...) chịu ảnh hưởng nhiều của môi trường nên có mức phản ứng rộng; tính trạng chất lượng có mức phản ứng hẹp."
+    },
+    {
+      "id": "cd4_d2_mc11",
+      "exam": "Đề 02",
+      "q": "Vốn gene là gì?",
+      "options": [
+        "Toàn bộ các gene có trong các giao tử được tạo thành từ một cá thể.",
+        "Toàn bộ các allele của các gene có trong một cá thể sinh vật.",
+        "Hỗn hợp các allele được tạo thành kết hợp ngẫu nhiên khi thụ tinh.",
+        "Toàn bộ các allele của tất cả các gene có trong các cá thể của một quần thể ở một thời điểm xác định."
+      ],
+      "ans": 3,
+      "exp": "Vốn gene là toàn bộ các allele của tất cả các gene có trong mọi cá thể của một quần thể tại một thời điểm xác định."
+    },
+    {
+      "id": "cd4_d2_mc12",
+      "exam": "Đề 02",
+      "q": "Đặc điểm về cấu trúc di truyền của một quần thể tự phối trong thiên nhiên như thế nào?",
+      "options": [
+        "Có cấu trúc di truyền ổn định.",
+        "Các cá thể trong quần thể có kiểu gene đồng nhất.",
+        "Phần lớn các gene ở trạng thái đồng hợp.",
+        "Quần thể ngày càng thoái hóa."
+      ],
+      "ans": 2,
+      "exp": "Qua nhiều thế hệ tự thụ phấn, tỉ lệ dị hợp giảm dần về 0, tỉ lệ đồng hợp tăng dần → trong tự nhiên, quần thể tự phối gồm chủ yếu các dòng thuần với phần lớn gene ở trạng thái đồng hợp."
+    },
+    {
+      "id": "cd4_d2_mc13",
+      "exam": "Đề 02",
+      "q": "Một gene có hai allele (A và a). Một quần thể ngẫu phối (cân bằng) có tần số allele A là 0,6. Tần số kiểu gene dị hợp tử của quần thể này là bao nhiêu?",
+      "options": [
+        "0,36.",
+        "0,16.",
+        "0,48.",
+        "0,40."
+      ],
+      "ans": 2,
+      "exp": "p(A) = 0,6 → q(a) = 0,4 → tần số kiểu gene dị hợp Aa = 2pq = 2 × 0,6 × 0,4 = 0,48."
+    },
+    {
+      "id": "cd4_d2_mc14",
+      "exam": "Đề 02",
+      "q": "Điều gì sau đây không phải là điều kiện để quần thể duy trì trạng thái cân bằng di truyền của quần thể qua các thế hệ?",
+      "options": [
+        "Không có di cư, nhập cư.",
+        "Quần thể có kích thước lớn.",
+        "Giao phối không ngẫu nhiên.",
+        "Khả năng sống sót và sinh sản của các cá thể tương đương nhau."
+      ],
+      "ans": 2,
+      "exp": "Để nghiệm đúng định luật Hardy–Weinberg, quần thể phải GIAO PHỐI NGẪU NHIÊN (không phải giao phối không ngẫu nhiên)."
+    },
+    {
+      "id": "cd4_d2_mc15",
+      "exam": "Đề 02",
+      "q": "Xét một quần thể có 2 allele (A, a). Quần thể khởi đầu có số cá thể tương ứng với từng loại kiểu gene là: 65AA : 26Aa : 169aa. Tần số tương đối của mỗi allele trong quần thể này là",
+      "options": [
+        "A = 0,25 ; a = 0,75.",
+        "A = 0,50 ; a = 0,50.",
+        "A = 0,30 ; a = 0,70.",
+        "A = 0,35 ; a = 0,65."
+      ],
+      "ans": 2,
+      "exp": "Tổng số cá thể = 65 + 26 + 169 = 260 → 0,25 AA : 0,10 Aa : 0,65 aa → p(A) = 0,25 + 0,10/2 = 0,30; q(a) = 0,70."
+    },
+    {
+      "id": "cd4_d2_mc16",
+      "exam": "Đề 02",
+      "q": "Một quần thể cây hoa mõm sói ngẫu phối có 98 cây hoa đỏ (AA), 84 cây hoa hồng (Aa) và 18 cây hoa trắng (aa). Phát biểu nào sau đây là đúng?",
+      "options": [
+        "Tần số allele quy định hoa trắng là 0,09.",
+        "Quần thể này đang ở trạng thái cân bằng di truyền.",
+        "Tần số kiểu gene dị hợp tử ở quần thể này là 0,32.",
+        "Ở thế hệ tiếp theo, cây hoa màu đỏ của quần thể này chiếm tỉ lệ là 50%."
+      ],
+      "ans": 1,
+      "exp": "Tổng 200 cây → 0,49 AA : 0,42 Aa : 0,09 aa. Có p(A) = 0,7; q(a) = 0,3 thỏa mãn 0,7<sup>2</sup>AA + 2(0,7)(0,3)Aa + 0,3<sup>2</sup>aa = 1 → quần thể đang cân bằng di truyền."
+    },
+    {
+      "id": "cd4_d2_mc17",
+      "exam": "Đề 02",
+      "q": "Xét một quần thể ngẫu phối gồm 2 allele A, a trên nhiễm sắc thể thường. Gọi p, q lần lượt là tần số của allele A, a (p, q > 0; p + q = 1). Theo Hardy – Weinberg thành phần kiểu gene của quần thể đạt trạng thái cân bằng có dạng",
+      "options": [
+        "p<sup>2</sup>AA + 2pqAa + q<sup>2</sup>aa = 1.",
+        "p<sup>2</sup>Aa + 2pqAA + q<sup>2</sup>aa = 1.",
+        "q<sup>2</sup>AA + 2pqAa + q<sup>2</sup>aa = 1.",
+        "p<sup>2</sup>aa + 2pqAa + q<sup>2</sup>AA = 1."
+      ],
+      "ans": 0,
+      "exp": "Công thức chuẩn của trạng thái cân bằng Hardy–Weinberg: p<sup>2</sup>AA + 2pqAa + q<sup>2</sup>aa = 1."
+    },
+    {
+      "id": "cd4_d2_mc18",
+      "exam": "Đề 02",
+      "q": "Một trong những điều kiện quan trọng nhất để quần thể từ chưa cân bằng chuyển thành quần thể cân bằng về thành phần kiểu gene là gì?",
+      "options": [
+        "Cho quần thể sinh sản hữu tính.",
+        "Cho quần thể giao phối tự do.",
+        "Cho quần thể sinh sản sinh dưỡng.",
+        "Cho quần thể tự phối."
+      ],
+      "ans": 1,
+      "exp": "Một quần thể chưa cân bằng (xét 1 gene trên NST thường) chỉ cần qua 1 thế hệ giao phối tự do (ngẫu phối) sẽ đạt trạng thái cân bằng Hardy–Weinberg."
+    },
+    {
+      "id": "cd4_d3_mc1",
+      "exam": "Đề 03",
+      "q": "Correns phát hiện ra hiện tượng di truyền ngoài nhân trên đối tượng nào?",
+      "options": [
+        "Cây đậu Hà Lan.",
+        "Cây thuốc lá.",
+        "Cây hoa phấn.",
+        "Cây cà chua."
+      ],
+      "ans": 2,
+      "exp": "Correns phát hiện di truyền ngoài nhân qua màu sắc lá xanh, trắng, khảm trên cây hoa phấn (Mirabilis jalapa)."
+    },
+    {
+      "id": "cd4_d3_mc2",
+      "exam": "Đề 03",
+      "q": "Ở thực vật, sự di truyền ngoài nhân do gene có ở bào quan nào sau đây?",
+      "options": [
+        "Lưới nội chất.",
+        "Ti thể và lục lạp.",
+        "Ti thể.",
+        "Lục lạp."
+      ],
+      "ans": 1,
+      "exp": "Tế bào thực vật có DNA ngoài nhân nằm ở cả hai bào quan là ti thể và lục lạp."
+    },
+    {
+      "id": "cd4_d3_mc3",
+      "exam": "Đề 03",
+      "q": "Vì sao kiểu hình con lai trong trường hợp di truyền ngoài nhân thường chỉ giống mẹ?",
+      "options": [
+        "Vì con mang gene trên NST của mẹ nhiều hơn của bố.",
+        "Vì khi thụ tinh, giao tử bố chỉ truyền một ít gene trong nhân.",
+        "Vì hợp tử chỉ chứa chủ yếu gene ngoài NST (ti thể, lục lạp) của mẹ.",
+        "Vì trứng có kích thước lớn nên chứa gene trong nhân nhiều hơn."
+      ],
+      "ans": 2,
+      "exp": "Giao tử đực gần như không có tế bào chất, hợp tử nhận chủ yếu tế bào chất (chứa ti thể, lục lạp) từ giao tử cái (mẹ)."
+    },
+    {
+      "id": "cd4_d3_mc4",
+      "exam": "Đề 03",
+      "q": "Kết quả phép lai thuận và phép lai nghịch trong hiện tượng di truyền ngoài nhân không giống nhau là vì",
+      "options": [
+        "đời con chỉ nhận chủ yếu các gene trong tế bào chất của giao tử cái.",
+        "đời con chỉ nhận các gene trong tế bào chất của giao tử đực.",
+        "sự biểu hiện của tính trạng trong mỗi phép lai còn phụ thuộc vào môi trường.",
+        "sự phân chia tế bào chất trong quá trình phân bào diễn ra không đồng đều."
+      ],
+      "ans": 0,
+      "exp": "Khi đổi vai trò bố và mẹ trong phép lai thuận nghịch, nguồn tế bào chất từ giao tử cái thay đổi → kiểu hình đời con thay đổi theo mẹ."
+    },
+    {
+      "id": "cd4_d3_mc5",
+      "exam": "Đề 03",
+      "q": "Ở cây hoa phấn (Mirabilis jalapa), tính trạng màu sắc lá do gene nằm trong tế bào chất quy định. Phép lai nào không thể thu được kiểu hình lá màu trắng?",
+      "options": [
+        "♀ Cây lá xanh × ♂ Cây lá trắng.",
+        "♂ Cây lá xanh × ♀ Cây lá khảm.",
+        "♂ Cây lá trắng × ♀ Cây lá khảm.",
+        "♀ Cây lá khảm × ♂ Cây lá khảm."
+      ],
+      "ans": 0,
+      "exp": "Khi mẹ là cây lá xanh (chỉ có lục lạp bình thường màu xanh), 100% đời con chỉ có lá xanh, không thể tạo lá trắng. Các phép lai có mẹ lá khảm đều có thể sinh cây lá trắng."
+    },
+    {
+      "id": "cd4_d3_mc6",
+      "exam": "Đề 03",
+      "q": "Kiểu hình được hình thành do sự tương tác giữa",
+      "options": [
+        "các gene nằm trên các NST khác nhau.",
+        "các gene cùng nằm trên một NST.",
+        "kiểu gene và môi trường.",
+        "điều kiện môi trường khác nhau."
+      ],
+      "ans": 2,
+      "exp": "Kiểu hình của cơ thể là kết quả sự tương tác giữa kiểu gene và môi trường sống."
+    },
+    {
+      "id": "cd4_d3_mc7",
+      "exam": "Đề 03",
+      "q": "Hoa phù dung (Hibiscus mutabilis) trên cùng một cây vào thời điểm buổi sáng có hoa màu trắng nhưng đầu giờ chiều chuyển sang màu hồng. Đây là hiện tượng",
+      "options": [
+        "thường biến.",
+        "mức phản ứng.",
+        "đột biến.",
+        "biến dị di truyền."
+      ],
+      "ans": 0,
+      "exp": "Sự thay đổi màu hoa trên cùng một cây theo nhiệt độ và ánh sáng trong ngày là thường biến (mềm dẻo kiểu hình)."
+    },
+    {
+      "id": "cd4_d3_mc8",
+      "exam": "Đề 03",
+      "q": "Tương tác giữa kiểu gene và môi trường là",
+      "options": [
+        "ảnh hưởng của một kiểu gene lên sự biểu hiện thành một kiểu hình.",
+        "các gene khác nhau có sự biểu hiện kiểu hình khác nhau.",
+        "ảnh hưởng của các kiểu gene lên sự biểu hiện thành một kiểu hình.",
+        "ảnh hưởng của môi trường lên sự biểu hiện thành một kiểu hình của một kiểu gene."
+      ],
+      "ans": 3,
+      "exp": "Tương tác kiểu gene – môi trường phản ánh sự tác động của các yếu tố môi trường đến quá trình biểu hiện của một kiểu gene thành kiểu hình cụ thể."
+    },
+    {
+      "id": "cd4_d3_mc9",
+      "exam": "Đề 03",
+      "q": "Thí nghiệm ở thỏ Himalaya: cạo phần lông trắng trên lưng thỏ rồi buộc cục nước đá vào, lông mọc lại có màu đen. Nhận định nào sau đây không đúng về thí nghiệm này?",
+      "options": [
+        "Đây là thí nghiệm tìm hiểu ảnh hưởng của nhiệt độ lên màu sắc lông của thỏ Himalaya.",
+        "Các tế bào ở vùng thân có nhiệt độ cao hơn các tế bào ở các đầu mút cơ thể nên các gene quy định tổng hợp sắc tố melanin không được biểu hiện, do đó lông có màu trắng.",
+        "Gene quy định tổng hợp sắc tố melanin biểu hiện ở điều kiện nhiệt độ thấp nên các vùng đầu mút của cơ thể lông có màu đen.",
+        "Nếu buộc cục đá vào vùng tai thì lông thỏ sẽ có màu trắng."
+      ],
+      "ans": 3,
+      "exp": "Buộc đá làm nhiệt độ vùng tai thấp xuống → enzyme tổng hợp sắc tố melanin càng hoạt động mạnh → lông mọc lên ở tai vẫn có màu ĐEN (không phải trắng)."
+    },
+    {
+      "id": "cd4_d3_mc10",
+      "exam": "Đề 03",
+      "q": "Tính chất đặc trưng của thường biến là gì?",
+      "options": [
+        "Di truyền được cho thế hệ sau vì đã thay đổi vật chất di truyền.",
+        "Không di truyền được vì không làm thay đổi cấu trúc của gene.",
+        "Xuất hiện đồng loạt theo một hướng xác định của kiểu gene.",
+        "Luôn có lợi cho sinh vật trong mọi điều kiện môi trường."
+      ],
+      "ans": 1,
+      "exp": "Thường biến không làm biến đổi cấu trúc vật chất di truyền (kiểu gene) nên không di truyền qua sinh sản hữu tính cho thế hệ sau."
+    },
+    {
+      "id": "cd4_d3_mc11",
+      "exam": "Đề 03",
+      "q": "Tần số của một loại kiểu gene nào đó trong quần thể được tính bằng tỉ số giữa",
+      "options": [
+        "số lượng allele đó trên tổng số allele của quần thể.",
+        "số cá thể có kiểu gene đó trên tổng số allele của quần thể.",
+        "số cá thể có cùng kiểu gene đó trên tổng số cá thể của quần thể.",
+        "số lượng allele đó trên tổng số cá thể của quần thể."
+      ],
+      "ans": 2,
+      "exp": "Tần số kiểu gene = (Số cá thể mang kiểu gene đó) / (Tổng số cá thể của quần thể)."
+    },
+    {
+      "id": "cd4_d3_mc12",
+      "exam": "Đề 03",
+      "q": "Tập hợp sinh vật nào dưới đây được xem là một quần thể giao phối?",
+      "options": [
+        "Những con Voọc mông trắng Cúc Phương (Ninh Bình).",
+        "Những con gà trống và gà mái nhốt ở một góc chợ.",
+        "Những con ong thợ lấy mật ở một vườn hoa.",
+        "Những con cá sống trong cùng một cái hồ."
+      ],
+      "ans": 0,
+      "exp": "Voọc mông trắng ở rừng Cúc Phương là tập hợp cá thể cùng loài, cùng sinh sống lâu dài trong một sinh cảnh xác định và giao phối sinh sản tạo thế hệ mới. (Gà ở chợ mới gom tạm; ong thợ vô sinh; cá trong hồ gồm nhiều loài)."
+    },
+    {
+      "id": "cd4_d3_mc13",
+      "exam": "Đề 03",
+      "q": "Ở quần thể tự thụ phấn, yếu tố nào sau đây không thay đổi qua các thế hệ?",
+      "options": [
+        "Tần số các allele.",
+        "Tần số kiểu hình.",
+        "Tần số kiểu gene.",
+        "Cấu trúc di truyền."
+      ],
+      "ans": 0,
+      "exp": "Tự thụ phấn làm thay đổi tần số kiểu gene (giảm dị hợp, tăng đồng hợp) và tần số kiểu hình nhưng không làm thay đổi tần số các allele."
+    },
+    {
+      "id": "cd4_d3_mc14",
+      "exam": "Đề 03",
+      "q": "Một quần thể có cấu trúc di truyền 0,04 AA + 0,32 Aa + 0,64 aa = 1. Tần số tương đối của allele A, a lần lượt là",
+      "options": [
+        "0,3 ; 0,7.",
+        "0,8 ; 0,2.",
+        "0,7 ; 0,3.",
+        "0,2 ; 0,8."
+      ],
+      "ans": 3,
+      "exp": "p(A) = 0,04 + 0,32/2 = 0,2; q(a) = 0,64 + 0,32/2 = 0,8."
+    },
+    {
+      "id": "cd4_d3_mc15",
+      "exam": "Đề 03",
+      "q": "Giả sử một quần thể thực vật có thành phần kiểu gene ở thế hệ xuất phát là: 0,25AA : 0,50Aa : 0,25aa. Nếu cho tự thụ phấn nghiêm ngặt thì ở thế hệ F<sub>1</sub> thành phần kiểu gene của quần thể là",
+      "options": [
+        "0,250AA : 0,500Aa : 0,250aa.",
+        "0,375AA : 0,250Aa : 0,375aa.",
+        "0,125AA : 0,750Aa : 0,125aa.",
+        "0,375AA : 0,375Aa : 0,250aa."
+      ],
+      "ans": 1,
+      "exp": "Sau 1 thế hệ tự thụ phấn: Aa = 0,50/2 = 0,250; AA = 0,25 + 0,50/4 = 0,375; aa = 0,25 + 0,50/4 = 0,375."
+    },
+    {
+      "id": "cd4_d3_mc16",
+      "exam": "Đề 03",
+      "q": "Một quần thể thực vật tự thụ phấn, xét 1 gene có 2 allele là A và a. Theo lí thuyết, quần thể có cấu trúc di truyền nào sau đây có tần số các kiểu gene không đổi qua các thế hệ?",
+      "options": [
+        "100% AA.",
+        "25% Aa : 75% aa.",
+        "100% Aa.",
+        "50% AA : 50% Aa."
+      ],
+      "ans": 0,
+      "exp": "Quần thể chỉ gồm các kiểu gene đồng hợp (100% AA) khi tự thụ phấn sẽ giữ nguyên 100% AA qua mọi thế hệ."
+    },
+    {
+      "id": "cd4_d3_mc17",
+      "exam": "Đề 03",
+      "q": "Quần thể nào sau đây ở trạng thái cân bằng di truyền?",
+      "options": [
+        "0,32 AA : 0,64 Aa : 0,04 aa.",
+        "0,04 AA : 0,64 Aa : 0,32 aa.",
+        "0,64 AA : 0,04 Aa : 0,32 aa.",
+        "0,64 AA : 0,32 Aa : 0,04 aa."
+      ],
+      "ans": 3,
+      "exp": "Kiểm tra D: 0,8<sup>2</sup> = 0,64; 2 × 0,8 × 0,2 = 0,32; 0,2<sup>2</sup> = 0,04 (thỏa mãn y = 2√(xz) = 0,32)."
+    },
+    {
+      "id": "cd4_d3_mc18",
+      "exam": "Đề 03",
+      "q": "Ở một loài thực vật, kiểu gene AA quy định hoa đỏ, Aa quy định hoa hồng, aa quy định hoa trắng. Quần thể nào sau đây đạt trạng thái cân bằng di truyền?",
+      "options": [
+        "100% cây hoa hồng.",
+        "50% cây hoa đỏ ; 50% cây hoa trắng.",
+        "75% cây hoa đỏ ; 25% cây hoa trắng.",
+        "16% cây hoa đỏ ; 48% cây hoa hồng ; 36% cây hoa trắng."
+      ],
+      "ans": 3,
+      "exp": "0,16 AA + 0,48 Aa + 0,36 aa = 1 thỏa mãn p = 0,4; q = 0,6 (0,4<sup>2</sup> = 0,16; 2×0,4×0,6 = 0,48; 0,6<sup>2</sup> = 0,36)."
+    }
+  ],
+  "tf": [
+    {
+      "id": "cd4_d1_tf1",
+      "exam": "Đề 01",
+      "q": "Một tính trạng ở thực vật do gene nằm trong lục lạp quy định. Mỗi nhận định sau đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Gene trong lục lạp thuộc hệ gene ngoài nhân.",
+          "ans": true,
+          "exp": "Đúng. Lục lạp và ti thể chứa hệ gene ngoài nhân (tế bào chất)."
+        },
+        {
+          "text": "Lai thuận và lai nghịch có thể cho kết quả khác nhau.",
+          "ans": true,
+          "exp": "Đúng. Đời con luôn biểu hiện kiểu hình giống cây mẹ nên khi đảo vai trò bố mẹ kết quả sẽ khác nhau."
+        },
+        {
+          "text": "Tính trạng do gene ngoài nhân luôn phân li theo tỉ lệ 3 : 1 ở F<sub>2</sub>.",
+          "ans": false,
+          "exp": "Sai. Di truyền ngoài nhân không tuân theo quy luật phân li Mendel (không cho tỉ lệ 3 : 1 cố định)."
+        },
+        {
+          "text": "Gene ngoài nhân có thể được ứng dụng trong nghiên cứu nguồn gốc và nhận dạng dòng mẹ.",
+          "ans": true,
+          "exp": "Đúng. Nhờ đặc tính di truyền theo dòng mẹ và ít tái tổ hợp, DNA ti thể/lục lạp dùng rất hiệu quả để truy vết nguồn gốc dòng mẹ."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d1_tf2",
+      "exam": "Đề 01",
+      "q": "Một quần thể có cấu trúc di truyền: 0,49 AA : 0,42 Aa : 0,09 aa. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Tần số allele A là 0,70.",
+          "ans": true,
+          "exp": "Đúng. p(A) = 0,49 + 0,42/2 = 0,70."
+        },
+        {
+          "text": "Tần số allele a là 0,30.",
+          "ans": true,
+          "exp": "Đúng. q(a) = 0,09 + 0,42/2 = 0,30."
+        },
+        {
+          "text": "Quần thể có cấu trúc phù hợp với trạng thái Hardy–Weinberg.",
+          "ans": true,
+          "exp": "Đúng. Thỏa mãn 0,7<sup>2</sup>AA + 2(0,7)(0,3)Aa + 0,3<sup>2</sup>aa = 0,49AA + 0,42Aa + 0,09aa."
+        },
+        {
+          "text": "Tần số kiểu gene Aa ở trạng thái cân bằng là 0,42.",
+          "ans": true,
+          "exp": "Đúng. 2pq = 2 × 0,7 × 0,3 = 0,42."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d1_tf3",
+      "exam": "Đề 01",
+      "q": "Một quần thể có tần số allele A = 0,8 và a = 0,2, đang cân bằng Hardy–Weinberg. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Tần số AA là 0,64.",
+          "ans": true,
+          "exp": "Đúng. p<sup>2</sup> = 0,8<sup>2</sup> = 0,64."
+        },
+        {
+          "text": "Tần số Aa là 0,32.",
+          "ans": true,
+          "exp": "Đúng. 2pq = 2 × 0,8 × 0,2 = 0,32."
+        },
+        {
+          "text": "Tần số aa là 0,04.",
+          "ans": true,
+          "exp": "Đúng. q<sup>2</sup> = 0,2<sup>2</sup> = 0,04."
+        },
+        {
+          "text": "Nếu quần thể có 5000 cá thể thì số cá thể Aa là 1600.",
+          "ans": true,
+          "exp": "Đúng. 0,32 × 5000 = 1600 cá thể."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d1_tf4",
+      "exam": "Đề 01",
+      "q": "Xét các yếu tố có thể làm thay đổi cấu trúc di truyền của quần thể. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Đột biến có thể tạo allele mới.",
+          "ans": true,
+          "exp": "Đúng. Đột biến là nhân tố duy nhất trực tiếp tạo ra các allele mới trong quần thể."
+        },
+        {
+          "text": "Di – nhập gene có thể làm thay đổi tần số allele.",
+          "ans": true,
+          "exp": "Đúng. Dòng gene mang thêm hoặc làm mất đi các allele khỏi vốn gene quần thể."
+        },
+        {
+          "text": "Giao phối không ngẫu nhiên luôn làm thay đổi tần số allele.",
+          "ans": false,
+          "exp": "Sai. Giao phối không ngẫu nhiên chỉ làm thay đổi tần số kiểu gene (tăng đồng hợp, giảm dị hợp), không làm thay đổi tần số allele."
+        },
+        {
+          "text": "Chọn lọc tự nhiên có thể làm thay đổi tần số allele của quần thể.",
+          "ans": true,
+          "exp": "Đúng. Chọn lọc tự nhiên làm thay đổi tần số allele theo một hướng xác định."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d2_tf1",
+      "exam": "Đề 02",
+      "q": "Ở một loài thực vật, tính trạng màu hoa do 1 gene quy định. Phép lai 1: P: ♀ Hoa đỏ × ♂ Hoa trắng → F<sub>1</sub>: 100% Hoa đỏ. Phép lai 2: P: ♀ Hoa trắng × ♂ Hoa đỏ → F<sub>1</sub>: 100% Hoa trắng. Theo lí thuyết, mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Nếu cho F<sub>1</sub> ở phép lai 1 tự thụ phấn thì F<sub>2</sub> phân li tỉ lệ 3 đỏ : 1 trắng.",
+          "ans": false,
+          "exp": "Sai. Tính trạng di truyền theo dòng mẹ (tế bào chất) nên F<sub>1</sub> hoa đỏ tự thụ phấn cho F<sub>2</sub> 100% hoa đỏ."
+        },
+        {
+          "text": "Tế bào của F<sub>1</sub> phân bào thì gene quy định màu hoa thường phân chia không đồng đều cho tế bào con.",
+          "ans": true,
+          "exp": "Đúng. Các bào quan mang gene ngoài nhân phân chia ngẫu nhiên, không đồng đều về các tế bào con."
+        },
+        {
+          "text": "Nếu cho F<sub>1</sub> ở phép lai 2 tự thụ phấn thì F<sub>2</sub> phân li tỉ lệ 1 đỏ : 1 trắng.",
+          "ans": false,
+          "exp": "Sai. F<sub>1</sub> của phép lai 2 có kiểu hình hoa trắng nên khi tự thụ phấn cho F<sub>2</sub> 100% hoa trắng."
+        },
+        {
+          "text": "Nếu lấy hạt phấn của F<sub>1</sub> ở phép lai 1 thụ phấn cho F<sub>1</sub> của phép lai 2 thì F<sub>2</sub> có 100% cây hoa trắng.",
+          "ans": true,
+          "exp": "Đúng. Cây làm mẹ là F<sub>1</sub> của phép lai 2 (hoa trắng) nên toàn bộ F<sub>2</sub> mang kiểu hình giống mẹ là 100% hoa trắng."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d2_tf2",
+      "exam": "Đề 02",
+      "q": "Xét tỉ lệ kiểu gene quy định màu lông của 2 quần thể cùng loài (A: lông trắng > a: lông đen, nằm trên NST thường): Quần thể I có 9% AA : 42% Aa : 49% aa; Quần thể II có 20% AA : 20% Aa : 60% aa. Mỗi phát biểu sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Cấu trúc di truyền của quần thể I đang ở trạng thái cân bằng.",
+          "ans": true,
+          "exp": "Đúng. QT I có p(A) = 0,3; q(a) = 0,7 thỏa mãn 0,09AA : 0,42Aa : 0,49aa."
+        },
+        {
+          "text": "Tần số allele a của quần thể II là 0,7.",
+          "ans": true,
+          "exp": "Đúng. QT II có q(a) = 0,60 + 0,20/2 = 0,70."
+        },
+        {
+          "text": "Ở quần thể II, số cá thể mang tính trạng trội lớn hơn số cá thể mang tính trạng lặn.",
+          "ans": false,
+          "exp": "Sai. Ở QT II, tỉ lệ kiểu hình trội (AA + Aa) = 40% nhỏ hơn tỉ lệ kiểu hình lặn (aa) = 60%."
+        },
+        {
+          "text": "Nếu ở quần thể I, chỉ các cá thể có cùng màu lông mới giao phối với nhau. Theo lý thuyết, tỉ lệ cá thể lông trắng ở đời con là 36/85.",
+          "ans": true,
+          "exp": "Đúng. Nhóm lông trắng QT I chiếm 0,51 (gồm 3/17 AA : 14/17 Aa → q = 7/17). Giao phối trong nhóm trắng tạo tỉ lệ lông trắng = 0,51 × [1 − (7/17)<sup>2</sup>] = (51/100) × (240/289) = 36/85."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d2_tf3",
+      "exam": "Đề 02",
+      "q": "Khi nói về đặc trưng di truyền của quần thể (vốn gene, tần số allele và tần số kiểu gene), các nội dung dưới đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Tần số tương đối của một allele (tần số allele) được tính bằng tỉ lệ phần trăm số giao tử của allele đó trong quần thể.",
+          "ans": true,
+          "exp": "Đúng. Tỉ lệ số bản sao của allele trên tổng số allele của gene tương ứng với tỉ lệ loại giao tử mang allele đó trong quần thể."
+        },
+        {
+          "text": "Tần số tương đối của một kiểu gene được xác định bằng tỉ số cá thể có kiểu gene đó trên tổng số cá thể có trong quần thể.",
+          "ans": true,
+          "exp": "Đúng theo định nghĩa tần số kiểu gene."
+        },
+        {
+          "text": "Dù quần thể là tự phối hay giao phối ngẫu nhiên, tần số allele luôn thay đổi qua các thế hệ nếu như không có sự tác động của các nhân tố tiến hóa khác.",
+          "ans": false,
+          "exp": "Sai. Nếu không có các nhân tố tiến hóa khác tác động, cả tự phối lẫn ngẫu phối đều giữ nguyên tần số allele qua các thế hệ."
+        },
+        {
+          "text": "Tần số kiểu hình của quần thể sẽ thay đổi nếu như quần thể đó là quần thể giao phối ngẫu nhiên.",
+          "ans": false,
+          "exp": "Sai. Quần thể giao phối ngẫu nhiên khi đã đạt cân bằng (không chịu nhân tố tiến hóa khác) sẽ duy trì ổn định cả tần số kiểu gene lẫn tần số kiểu hình."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d2_tf4",
+      "exam": "Đề 02",
+      "q": "Xét quần thể thực vật có cấu trúc di truyền: xAA + yAa + zaa = 1 (x + y + z = 1). Các phát biểu sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Tần số tương đối của allele A và a lần lượt là x + y/2 và z + y/2.",
+          "ans": true,
+          "exp": "Đúng theo công thức tính tần số allele từ tần số kiểu gene."
+        },
+        {
+          "text": "Sau một thế hệ ngẫu phối quần thể trên sẽ là một quần thể cân bằng nếu như trước đó quần thể chưa cân bằng.",
+          "ans": true,
+          "exp": "Đúng. Với 1 gene có 2 allele nằm trên NST thường, chỉ cần 1 thế hệ ngẫu phối là đạt cân bằng Hardy–Weinberg."
+        },
+        {
+          "text": "Nếu như y = 2xz, quần thể trên sẽ là quần thể cân bằng.",
+          "ans": false,
+          "exp": "Sai công thức! Điều kiện cân bằng đúng là y = 2√(xz) (tức y<sup>2</sup> = 4xz), không phải y = 2xz."
+        },
+        {
+          "text": "Sau một thế hệ tự thụ phấn, kiểu gene đồng hợp trội sẽ có tần số là x + y/2.",
+          "ans": false,
+          "exp": "Sai. Sau 1 thế hệ tự thụ phấn, AA = x + y/4 (còn x + y/2 là giới hạn sau vô số thế hệ tự thụ phấn)."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d3_tf1",
+      "exam": "Đề 03",
+      "q": "Một cặp vợ chồng mong muốn có con nhưng người vợ mắc bệnh di truyền do mang gene ti thể bị đột biến. Họ quyết định sinh con nhờ thụ tinh nhân tạo sau khi chuyển nhân từ tế bào trứng của người mẹ sang tế bào trứng (đã loại bỏ nhân) của người hiến tặng. Những nhận định dưới đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Em bé sinh ra không mang gene đột biến ti thể của người mẹ.",
+          "ans": true,
+          "exp": "Đúng. Tế bào chất chứa ti thể khỏe mạnh được lấy từ trứng của người hiến tặng nên em bé không mang ti thể đột biến của mẹ."
+        },
+        {
+          "text": "Em bé sinh ra vẫn mang gene đột biến ti thể của người mẹ.",
+          "ans": false,
+          "exp": "Sai. Chỉ phần nhân tế bào trứng của người mẹ được chuyển sang trứng đã loại nhân của người hiến tặng."
+        },
+        {
+          "text": "Em bé sinh ra mang đặc điểm di truyền của người hiến tặng tế bào trứng.",
+          "ans": true,
+          "exp": "Đúng. Em bé mang hệ gene ngoài nhân (DNA ti thể) từ người hiến tặng tế bào trứng."
+        },
+        {
+          "text": "Có thể sử dụng phương pháp giải trình tự nucleotide của gene ti thể để xác định quan hệ huyết thống của em bé và bà mẹ.",
+          "ans": false,
+          "exp": "Sai. DNA ti thể của em bé thuộc về người hiến tặng trứng chứ không phải người mẹ sinh học; để kiểm tra huyết thống với mẹ phải xét nghiệm DNA trong nhân."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d3_tf2",
+      "exam": "Đề 03",
+      "q": "Ở một quần thể thực vật ngẫu phối, lưỡng bội, xét một gene có 2 allele trên NST thường (A: hoa đỏ > a: hoa trắng). Quần thể (P) đang cân bằng di truyền và có số cây hoa trắng chiếm tỉ lệ 9%. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Kiểu hình hoa đỏ dị hợp ở P là 42%.",
+          "ans": true,
+          "exp": "Đúng. q<sup>2</sup> = 0,09 → q = 0,3; p = 0,7 → Aa = 2pq = 0,42 = 42%."
+        },
+        {
+          "text": "Tần số allele A ở P là 49%.",
+          "ans": false,
+          "exp": "Sai bẫy! Tần số allele A là 0,7 = 70% (còn 49% là tần số kiểu gene đồng hợp trội AA)."
+        },
+        {
+          "text": "Nếu không chịu tác động của nhân tố tiến hóa thì ở thế hệ thứ 2 tỉ lệ kiểu hình hoa đỏ sẽ là 91%.",
+          "ans": true,
+          "exp": "Đúng. Quần thể đã cân bằng nên tỉ lệ hoa đỏ = 1 − 0,09 = 0,91 = 91% không đổi qua các thế hệ."
+        },
+        {
+          "text": "Tỉ lệ cây hoa đỏ đồng hợp trong tổng số các cây hoa đỏ ở đời P là 49/91.",
+          "ans": true,
+          "exp": "Đúng. Trong số cây hoa đỏ (91%), cây đồng hợp AA (49%) chiếm tỉ lệ 49/91 (= 7/13)."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d3_tf3",
+      "exam": "Đề 03",
+      "q": "Ở một loài thực vật, allele B quy định hoa đỏ trội hoàn toàn so với allele b quy định hoa vàng. Biết 4 quần thể cân bằng di truyền có tần số allele B lần lượt là: Quần thể 1 (0,3); Quần thể 2 (0,5); Quần thể 3 (0,6); Quần thể 4 (0,2). Mỗi phát biểu sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Quần thể 2 có tần số kiểu gene dị hợp cao nhất.",
+          "ans": true,
+          "exp": "Đúng. Khi p = q = 0,5 thì 2pq = 0,50 đạt giá trị cực đại."
+        },
+        {
+          "text": "Tỉ lệ cây hoa đỏ của quần thể 4 là 32%.",
+          "ans": false,
+          "exp": "Sai bẫy! QT 4 có p = 0,2; q = 0,8 → hoa vàng bb = 0,64 → hoa đỏ B_ = 1 − 0,64 = 0,36 = 36% (32% chỉ là tỉ lệ dị hợp Bb)."
+        },
+        {
+          "text": "Cho tất cả các cây ở quần thể 3 giao phấn ngẫu nhiên, tỉ lệ cây hoa vàng ở F<sub>1</sub> là 36%.",
+          "ans": false,
+          "exp": "Sai. QT 3 có p(B) = 0,6 → q(b) = 0,4 → tỉ lệ hoa vàng bb ở F<sub>1</sub> là 0,4<sup>2</sup> = 0,16 = 16%."
+        },
+        {
+          "text": "Cấu trúc di truyền của quần thể 2 là 0,5 dị hợp + 0,25 đồng hợp trội + 0,25 đồng hợp lặn.",
+          "ans": true,
+          "exp": "Đúng. Với p = 0,5 và q = 0,5, cấu trúc cân bằng là 0,25 BB + 0,50 Bb + 0,25 bb."
+        }
+      ]
+    },
+    {
+      "id": "cd4_d3_tf4",
+      "exam": "Đề 03",
+      "q": "Hai quần thể động vật cùng loài (A: lông trắng > a: lông đen, nằm trên NST thường). Quần thể I có 9% AA + 42% Aa + 49% aa. Quần thể II có 20% AA + 50% Aa + 30% aa. Mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        {
+          "text": "Cấu trúc di truyền của quần thể I đang ở trạng thái cân bằng.",
+          "ans": true,
+          "exp": "Đúng. 0,09 = 0,3<sup>2</sup>; 0,42 = 2×0,3×0,7; 0,49 = 0,7<sup>2</sup>."
+        },
+        {
+          "text": "Tần số allele A và a ở cả 2 quần thể I và II lần lượt là 0,3 ; 0,7.",
+          "ans": false,
+          "exp": "Sai. QT I có p = 0,3; q = 0,7 nhưng QT II có p(A) = 0,20 + 0,50/2 = 0,45 và q(a) = 0,55."
+        },
+        {
+          "text": "Cho cả hai quần thể ngẫu phối 2 thế hệ sẽ có 1 quần thể có tần số kiểu gene thay đổi.",
+          "ans": true,
+          "exp": "Đúng. QT I đã cân bằng nên giữ nguyên tần số kiểu gene; QT II chưa cân bằng nên sẽ thay đổi tần số kiểu gene để đạt cân bằng."
+        },
+        {
+          "text": "Khi cho quần thể II tự thụ phấn thì tần số allele không đổi qua các thế hệ.",
+          "ans": true,
+          "exp": "Đúng. Tự thụ phấn không làm thay đổi tần số allele của quần thể."
+        }
+      ]
+    }
+  ],
+  "sa": [
+    {
+      "id": "cd4_d1_sa1",
+      "exam": "Đề 01",
+      "q": "Một tính trạng do gene ngoài nhân quy định. Xét các nhận định: (1) Gene ngoài nhân có thể nằm trong ti thể; (2) Gene ngoài nhân có thể nằm trong lục lạp; (3) Lai thuận và lai nghịch luôn cho kết quả giống nhau; (4) Tính trạng do gene ngoài nhân có thể có kiểu di truyền theo dòng mẹ; (5) Gene ngoài nhân không bao giờ được truyền cho đời con. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Có 3 nhận định đúng là (1), (2), (4). Ý (3) sai vì lai thuận nghịch cho kết quả khác nhau; ý (5) sai vì gene ngoài nhân được truyền qua tế bào chất của giao tử cái."
+    },
+    {
+      "id": "cd4_d1_sa2",
+      "exam": "Đề 01",
+      "q": "Xét một bệnh do gene ti thể gây ra. Người mẹ mắc bệnh, người bố bình thường. Xét các nhận định: (1) Con trai có thể nhận gene đột biến từ mẹ; (2) Con gái có thể nhận gene đột biến từ mẹ; (3) Bố là nguồn chủ yếu truyền DNA ti thể cho con; (4) Kiểu di truyền có thể khác với kiểu di truyền của gene trong nhân; (5) Có thể sử dụng DNA ti thể trong một số nghiên cứu xác định dòng mẹ. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "4"
+      ],
+      "exp": "Có 4 nhận định đúng là (1), (2), (4), (5). Ý (3) sai vì mẹ (trứng) mới là nguồn truyền DNA ti thể cho con."
+    },
+    {
+      "id": "cd4_d1_sa3",
+      "exam": "Đề 01",
+      "q": "Một quần thể động vật, allele A (lông đen) trội hoàn toàn so với a (lông trắng) trên NST thường. P có cấu trúc: 0,25AA + 0,5Aa + 0,25aa = 1. Do tập tính thay đổi, chỉ các cá thể có cùng màu lông mới giao phối với nhau. Xét các kết luận: (I) Ở F<sub>1</sub>, kiểu gene Aa chiếm 1/3; (II) Ở F<sub>1</sub>, lông trắng chiếm 1/3; (III) Ở F<sub>2</sub>, kiểu gene AA chiếm 3/8; (IV) Ở F<sub>2</sub>, lông đen chiếm 5/8. Có bao nhiêu kết luận đúng?",
+      "ans": [
+        "4"
+      ],
+      "exp": "Nhóm đen P (3/4, tỉ lệ nội bộ 1/3 AA : 2/3 Aa → p=2/3, q=1/3) ngẫu phối tạo F<sub>1</sub>: 1/3 AA : 1/3 Aa : 1/12 aa, cộng thêm 1/4 aa từ nhóm trắng → F<sub>1</sub>: 1/3 AA : 1/3 Aa : 1/3 aa (I, II đúng). Lặp lại ở F<sub>1</sub> (nhóm đen 2/3, p=3/4, q=1/4) tạo F<sub>2</sub>: 3/8 AA : 2/8 Aa : 3/8 aa → lông đen = 5/8 (III, IV đúng). Cả 4 kết luận đều đúng."
+    },
+    {
+      "id": "cd4_d1_sa4",
+      "exam": "Đề 01",
+      "q": "Ở 1 loài thực vật, B (hạt vàng) trội hoàn toàn so với b (hạt xanh). Cho 3 quần thể: Quần thể 1: 100% cây hạt vàng; Quần thể 2: 100% cây hạt xanh; Quần thể 3: 25% cây hạt xanh. Quần thể luôn ở trạng thái cân bằng Hardy–Weinberg là quần thể số mấy?",
+      "ans": [
+        "2"
+      ],
+      "exp": "Quần thể 2 gồm 100% cây hạt xanh tức 100% đồng hợp lặn bb (p = 0, q = 1) nên luôn ở trạng thái cân bằng Hardy–Weinberg. Quần thể 1 và 3 có thể chứa tỉ lệ BB : Bb bất kì nên không chắc chắn cân bằng."
+    },
+    {
+      "id": "cd4_d1_sa5",
+      "exam": "Đề 01",
+      "q": "Một quần thể có 10 000 cá thể đang cân bằng Hardy–Weinberg, có 100 cá thể mắc bệnh do allele lặn a quy định. Xét các nhận định: (1) q<sup>2</sup> = 0,01; (2) q = 0,1; (3) p = 0,9; (4) Tần số người dị hợp là 0,18; (5) Có 1800 người mang allele bệnh nhưng không biểu hiện bệnh. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "5"
+      ],
+      "exp": "q<sup>2</sup> = 100/10 000 = 0,01 → q = 0,1; p = 0,9 → 2pq = 0,18 → số người dị hợp = 0,18 × 10 000 = 1800. Cả 5 nhận định đều đúng."
+    },
+    {
+      "id": "cd4_d1_sa6",
+      "exam": "Đề 01",
+      "q": "Một quần thể có tần số allele A = 0,6 và a = 0,4. Xét các nhận định khi quần thể cân bằng Hardy–Weinberg: (1) AA = 36%; (2) Aa = 48%; (3) aa = 16%; (4) Trong 5000 cá thể, số cá thể Aa dự kiến là 2400; (5) Trong 5000 cá thể, số cá thể AA dự kiến là 1800. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "5"
+      ],
+      "exp": "AA = 0,36 (×5000 = 1800); Aa = 0,48 (×5000 = 2400); aa = 0,16. Cả 5 nhận định đều đúng."
+    },
+    {
+      "id": "cd4_d2_sa1",
+      "exam": "Đề 02",
+      "q": "Màu sắc hoa loa kèn do gene nằm trong tế bào chất quy định. Lấy hạt phấn của cây hoa vàng thụ phấn cho cây hoa xanh được F<sub>1</sub>. Cho F<sub>1</sub> tự thụ phấn, tỉ lệ kiểu hình hoa xanh ở đời F<sub>2</sub> là bao nhiêu phần trăm?",
+      "ans": [
+        "100",
+        "100%"
+      ],
+      "exp": "Di truyền tế bào chất theo dòng mẹ: P: ♀ hoa xanh × ♂ hoa vàng → F<sub>1</sub> 100% hoa xanh → F<sub>1</sub> tự thụ phấn → F<sub>2</sub> 100% hoa xanh."
+    },
+    {
+      "id": "cd4_d2_sa2",
+      "exam": "Đề 02",
+      "q": "Ở cây hoa phấn (Mirabilis jalapa), khi lai nhánh mang bầu nhụy màu trắng với mọi hạt phấn đều cho cây con màu trắng; nhánh bầu nhụy màu xanh cho cây con màu xanh; nhánh bầu nhụy đốm cho cả 3 loại. Bốn học sinh đưa ra giả thuyết: (1) Phân li độc lập; (2) Di truyền theo tế bào chất; (3) Tương tác bổ sung; (4) Quy luật phân li của gene đa allele. Giả thuyết của học sinh số mấy là đúng?",
+      "ans": [
+        "2"
+      ],
+      "exp": "Kiểu hình đời con hoàn toàn phụ thuộc vào kiểu hình nhánh mang bầu nhụy (dòng mẹ), không phụ thuộc vào hạt phấn (bố) → di truyền theo tế bào chất (Học sinh số 2)."
+    },
+    {
+      "id": "cd4_d2_sa3",
+      "exam": "Đề 02",
+      "q": "Ở một loài thực vật, 4 quần thể cân bằng di truyền có tần số allele B lần lượt là: Quần thể 1 = 0,3; Quần thể 2 = 0,5; Quần thể 3 = 0,6; Quần thể 4 = 0,2. Hãy viết liền số thứ tự các quần thể theo thứ tự tăng dần tần số kiểu gene dị hợp tử (ví dụ: 1234).",
+      "ans": [
+        "4132"
+      ],
+      "exp": "Tính 2pq: QT 4 = 2(0,2)(0,8) = 0,32; QT 1 = 2(0,3)(0,7) = 0,42; QT 3 = 2(0,6)(0,4) = 0,48; QT 2 = 2(0,5)(0,5) = 0,50. Thứ tự tăng dần là 4 → 1 → 3 → 2 (4132)."
+    },
+    {
+      "id": "cd4_d2_sa4",
+      "exam": "Đề 02",
+      "q": "Một quần thể thực vật lưỡng bội, A (thân cao) trội hoàn toàn so với a (thân thấp). Thế hệ P có cấu trúc: 0,5AA + 0,4Aa + 0,1aa = 1. Khi P tự thụ phấn liên tiếp qua 3 thế hệ, trong tổng số cây thân cao ở F<sub>3</sub>, cây mang kiểu gene dị hợp tử chiếm bao nhiêu phần trăm? (Làm tròn 1 chữ số thập phân)",
+      "ans": [
+        "6,9",
+        "6.9",
+        "6,90",
+        "6.90",
+        "6,9%"
+      ],
+      "exp": "Ở F<sub>3</sub>: Aa = 0,4 / 2<sup>3</sup> = 0,05; AA = 0,5 + 0,4×(1 − 1/8)/2 = 0,675 → Tổng thân cao (A_) = 0,725. Tỉ lệ dị hợp trong số cây thân cao = 0,05 / 0,725 ≈ 0,069 = 6,9%."
+    },
+    {
+      "id": "cd4_d2_sa5",
+      "exam": "Đề 02",
+      "q": "Cho 6 quần thể có cấu trúc di truyền: (1) 0,4AA + 0,4Aa + 0,2aa = 1; (2) 0,01AA + 0,18Aa + 0,81aa = 1; (3) aa = 1; (4) Aa = 1; (5) 0,25AA + 0,5Aa + 0,25aa = 1; (6) 1AA = 1. Có bao nhiêu quần thể đạt trạng thái cân bằng di truyền?",
+      "ans": [
+        "4"
+      ],
+      "exp": "Kiểm tra điều kiện y = 2√(xz): có 4 quần thể cân bằng là (2), (3), (5) và (6)."
+    },
+    {
+      "id": "cd4_d2_sa6",
+      "exam": "Đề 02",
+      "q": "Ở một loài thực vật tự thụ phấn, A (hoa đỏ) trội hoàn toàn so với a (hoa trắng). Ở thế hệ xuất phát (P), số cây có kiểu gene dị hợp tử chiếm tỉ lệ 80%. Không có nhân tố tiến hóa khác tác động. Ở F<sub>3</sub> tỉ lệ cây hoa trắng tăng bao nhiêu phần trăm so với tỉ lệ cây hoa trắng ở (P)?",
+      "ans": [
+        "35",
+        "35%"
+      ],
+      "exp": "Lượng đồng hợp lặn aa tăng thêm sau 3 thế hệ tự thụ phấn = 0,8 × (1 − 1/2<sup>3</sup>) / 2 = 0,8 × 7 / 16 = 0,35 = 35%."
+    },
+    {
+      "id": "cd4_d3_sa1",
+      "exam": "Đề 03",
+      "q": "Cho các bào quan sau: ribosome; không bào; ti thể; lưới nội chất; lục lạp. Trong các bào quan trên, có bao nhiêu bào quan chứa DNA?",
+      "ans": [
+        "2"
+      ],
+      "exp": "Có 2 bào quan chứa DNA là ti thể và lục lạp."
+    },
+    {
+      "id": "cd4_d3_sa2",
+      "exam": "Đề 03",
+      "q": "Lai thuận nghịch hai giống lúa đại mạch có lá màu xanh lục bình thường và lục nhạt (di truyền tế bào chất): phép lai thuận (♀ xanh lục × ♂ lục nhạt) cho đời con xanh lục. Nếu cho cây thu được ở phép lai thuận tự thụ phấn thì đời con có màu xanh lục bình thường chiếm tỉ lệ bao nhiêu phần trăm?",
+      "ans": [
+        "100",
+        "100%"
+      ],
+      "exp": "Cây ở phép lai thuận mang tế bào chất quy định lá xanh lục bình thường → khi tự thụ phấn, 100% đời con vẫn nhận tế bào chất này nên 100% có màu xanh lục bình thường."
+    },
+    {
+      "id": "cd4_d3_sa3",
+      "exam": "Đề 03",
+      "q": "Một quần thể có thành phần kiểu gene là 0,16 AA : 0,48 Aa : 0,36 aa. Tần số allele A của quần thể này là bao nhiêu?",
+      "ans": [
+        "0,4",
+        "0.4",
+        "0,40",
+        "0.40"
+      ],
+      "exp": "p(A) = 0,16 + 0,48 / 2 = 0,16 + 0,24 = 0,4."
+    },
+    {
+      "id": "cd4_d3_sa4",
+      "exam": "Đề 03",
+      "q": "Một quần thể thực vật đang ở trạng thái cân bằng di truyền có tần số kiểu gene aa là 0,16. Theo lý thuyết tần số kiểu gene dị hợp của quần thể này là bao nhiêu?",
+      "ans": [
+        "0,48",
+        "0.48",
+        "48%"
+      ],
+      "exp": "q<sup>2</sup> = 0,16 → q = 0,4 → p = 0,6 → 2pq = 2 × 0,6 × 0,4 = 0,48."
+    },
+    {
+      "id": "cd4_d3_sa5",
+      "exam": "Đề 03",
+      "q": "Một quần thể thực vật (A trội hoàn toàn so với a, nằm trên NST thường) ở thế hệ P có tỉ lệ kiểu gene: 0,25AA : 0,4Aa : 0,35aa. Qua tự thụ phấn (không có nhân tố tiến hóa khác), ở thế hệ thứ bao nhiêu của quần thể thì số cá thể có kiểu hình trội chiếm tỉ lệ 47,5%?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Kiểu hình trội = 47,5% → aa(F<sub>n</sub>) = 52,5% = 0,525. Ta có: 0,35 + 0,4×(1 − 1/2<sup>n</sup>)/2 = 0,525 → 0,2×(1 − 1/2<sup>n</sup>) = 0,175 → 1/2<sup>n</sup> = 1/8 → n = 3 (thế hệ thứ 3)."
+    },
+    {
+      "id": "cd4_d3_sa6",
+      "exam": "Đề 03",
+      "q": "Ở một loài hoa, A (hoa vàng) trội hoàn toàn so với a (hoa trắng) trên NST thường. Ở thế hệ P, số cây hoa vàng thuần chủng bằng số cây hoa trắng và chiếm 30%. Quần thể tự thụ phấn qua 2 thế hệ, tỉ lệ hoa vàng ở F<sub>2</sub> là bao nhiêu phần trăm?",
+      "ans": [
+        "55",
+        "55%"
+      ],
+      "exp": "P: 0,3AA + 0,4Aa + 0,3aa = 1. Sau 2 thế hệ tự thụ phấn: aa(F<sub>2</sub>) = 0,3 + 0,4×(1 − 1/4)/2 = 0,45 (45%) → tỉ lệ hoa vàng (A_) = 100% − 45% = 55%."
+    }
+  ]
+}

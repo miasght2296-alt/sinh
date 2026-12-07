@@ -1,0 +1,1202 @@
+{
+  "topicId": "cd2",
+  "topicName": "Chủ đề 2: Đột biến gene, Công nghệ DNA tái tổ hợp, NST & Đột biến NST (Bài 4-5-7-12-14)",
+  "shortName": "Chủ đề 2",
+  "mc": [
+    {
+      "id": "cd2_d1_mc1",
+      "exam": "Đề 01",
+      "q": "Đột biến gene là",
+      "options": [
+        "sự thay đổi cấu trúc của nhiễm sắc thể.",
+        "sự biến đổi trong cấu trúc của gene, thường liên quan đến một hoặc một số cặp nucleotide.",
+        "sự thay đổi số lượng nhiễm sắc thể.",
+        "sự trao đổi đoạn giữa các nhiễm sắc thể."
+      ],
+      "ans": 1,
+      "exp": "Đột biến gene là những biến đổi trong cấu trúc của gene, liên quan đến một (đột biến điểm) hoặc một số cặp nucleotide."
+    },
+    {
+      "id": "cd2_d1_mc2",
+      "exam": "Đề 01",
+      "q": "Dạng đột biến gene nào sau đây làm tăng một cặp nucleotide trong gene?",
+      "options": [
+        "Mất một cặp nucleotide.",
+        "Thay thế một cặp nucleotide.",
+        "Thêm một cặp nucleotide.",
+        "Đảo vị trí một đoạn DNA."
+      ],
+      "ans": 2,
+      "exp": "Đột biến thêm một cặp nucleotide làm tăng chiều dài và số lượng nucleotide của gene thêm 1 cặp."
+    },
+    {
+      "id": "cd2_d1_mc3",
+      "exam": "Đề 01",
+      "q": "Một gene có trình tự trên một mạch là 5'-ATGCCATG-3'. Sau đột biến gene có trình tự: 3'-GTAGCGTA-5'. Đột biến này thuộc dạng",
+      "options": [
+        "mất cặp nucleotide.",
+        "thêm cặp nucleotide.",
+        "thay thế một cặp nucleotide.",
+        "đảo đoạn."
+      ],
+      "ans": 2,
+      "exp": "Viết ngược mạch ban đầu theo chiều 3'→5' là 3'-GTACCGTA-5'. So với mạch đột biến 3'-GTAGCGTA-5', chiều dài vẫn 8 nucleotide và chỉ có nucleotide thứ 4 (từ đầu 3') đổi từ C thành G → thay thế một cặp nucleotide."
+    },
+    {
+      "id": "cd2_d1_mc4",
+      "exam": "Đề 01",
+      "q": "Một đột biến gene làm mất một cặp nucleotide trong vùng mã hóa của gene thường có thể gây hậu quả nghiêm trọng vì",
+      "options": [
+        "làm thay đổi số lượng gene.",
+        "có thể làm thay đổi khung đọc từ vị trí đột biến.",
+        "luôn tạo ra gene trội.",
+        "luôn làm gene ngừng phiên mã."
+      ],
+      "ans": 1,
+      "exp": "Mất 1 cặp nucleotide gây dịch khung đọc mã di truyền từ vị trí đột biến trở về sau, làm thay đổi hàng loạt bộ ba và amino acid tương ứng."
+    },
+    {
+      "id": "cd2_d1_mc5",
+      "exam": "Đề 01",
+      "q": "Đột biến gene có vai trò quan trọng đối với tiến hóa vì",
+      "options": [
+        "luôn tạo ra kiểu hình có lợi.",
+        "tạo ra các allele mới, cung cấp nguyên liệu sơ cấp cho tiến hóa.",
+        "luôn làm tăng khả năng thích nghi của các cá thể mang gene đột biến.",
+        "làm giảm biến dị di truyền."
+      ],
+      "ans": 1,
+      "exp": "Đột biến gene làm xuất hiện các allele mới, là nguồn nguyên liệu sơ cấp chủ yếu cho quá trình tiến hóa."
+    },
+    {
+      "id": "cd2_d1_mc6",
+      "exam": "Đề 01",
+      "q": "Enzyme cắt DNA tại những vị trí đặc hiệu trong công nghệ DNA tái tổ hợp là",
+      "options": [
+        "DNA polymerase.",
+        "enzyme giới hạn.",
+        "RNA polymerase.",
+        "ligase."
+      ],
+      "ans": 1,
+      "exp": "Enzyme giới hạn (restrictase) nhận biết và cắt DNA tại các trình tự nucleotide đặc hiệu tạo các đầu dính bổ sung."
+    },
+    {
+      "id": "cd2_d1_mc7",
+      "exam": "Đề 01",
+      "q": "Trong công nghệ DNA tái tổ hợp, enzyme DNA ligase có chức năng",
+      "options": [
+        "cắt DNA tại vị trí đặc hiệu.",
+        "tháo xoắn DNA.",
+        "nối các đoạn DNA với nhau.",
+        "tổng hợp RNA."
+      ],
+      "ans": 2,
+      "exp": "DNA ligase xúc tác hình thành liên kết phosphodiester để nối gene cần chuyển vào vector (plasmid) tạo DNA tái tổ hợp."
+    },
+    {
+      "id": "cd2_d1_mc8",
+      "exam": "Đề 01",
+      "q": "Một ứng dụng của công nghệ DNA tái tổ hợp là",
+      "options": [
+        "sản xuất insulin người bằng vi khuẩn biến đổi gene.",
+        "tạo giao tử bằng giảm phân.",
+        "làm tăng số lượng nhiễm sắc thể tự nhiên.",
+        "tạo cừu Dolly."
+      ],
+      "ans": 0,
+      "exp": "Chuyển gene tổng hợp insulin người vào vi khuẩn E. coli để sản xuất lượng lớn insulin là ứng dụng điển hình của công nghệ DNA tái tổ hợp (cừu Dolly là nhân bản vô tính)."
+    },
+    {
+      "id": "cd2_d1_mc9",
+      "exam": "Đề 01",
+      "q": "Nhiễm sắc thể ở sinh vật nhân thực chủ yếu được cấu tạo từ",
+      "options": [
+        "DNA và protein histone.",
+        "RNA và lipid.",
+        "DNA và carbohydrate.",
+        "RNA và protein enzyme."
+      ],
+      "ans": 0,
+      "exp": "NST ở sinh vật nhân thực được cấu tạo chủ yếu từ phân tử DNA mạch kép liên kết với protein (chủ yếu là histone)."
+    },
+    {
+      "id": "cd2_d1_mc10",
+      "exam": "Đề 01",
+      "q": "Đơn vị cấu trúc cơ bản của nhiễm sắc thể ở sinh vật nhân thực là",
+      "options": [
+        "nucleotide.",
+        "nucleosome.",
+        "codon.",
+        "ribosome."
+      ],
+      "ans": 1,
+      "exp": "Mỗi nucleosome gồm 1 lõi 8 phân tử protein histone được quấn quanh bởi một đoạn DNA dài khoảng 146 cặp nucleotide."
+    },
+    {
+      "id": "cd2_d1_mc11",
+      "exam": "Đề 01",
+      "q": "Một nhiễm sắc thể kép gồm",
+      "options": [
+        "hai nhiễm sắc thể tương đồng.",
+        "hai chromatid chị em gắn với nhau tại tâm động.",
+        "hai DNA hoàn toàn không liên quan.",
+        "hai cặp gene tương đồng."
+      ],
+      "ans": 1,
+      "exp": "Sau khi DNA nhân đôi, mỗi NST kép gồm 2 chromatid chị em giống hệt nhau dính với nhau tại tâm động."
+    },
+    {
+      "id": "cd2_d1_mc12",
+      "exam": "Đề 01",
+      "q": "Đột biến cấu trúc nhiễm sắc thể là",
+      "options": [
+        "sự thay đổi số lượng nhiễm sắc thể.",
+        "sự thay đổi trong cấu trúc của nhiễm sắc thể.",
+        "sự thay đổi trình tự nucleotide của một gene.",
+        "sự thay đổi số lượng gene trong toàn bộ hệ gene nhưng không thay đổi NST."
+      ],
+      "ans": 1,
+      "exp": "Đột biến cấu trúc NST là những biến đổi làm thay đổi cấu trúc của NST (gồm mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn)."
+    },
+    {
+      "id": "cd2_d1_mc13",
+      "exam": "Đề 01",
+      "q": "Dạng đột biến cấu trúc nhiễm sắc thể làm mất một đoạn nhiễm sắc thể là",
+      "options": [
+        "đảo đoạn.",
+        "chuyển đoạn.",
+        "mất đoạn.",
+        "lặp đoạn."
+      ],
+      "ans": 2,
+      "exp": "Mất đoạn là dạng đột biến làm một đoạn NST bị đứt và mất đi, làm giảm vật chất di truyền trên NST."
+    },
+    {
+      "id": "cd2_d1_mc14",
+      "exam": "Đề 01",
+      "q": "Một đoạn nhiễm sắc thể bị đứt ra, quay 180° rồi nối lại. Đây là dạng",
+      "options": [
+        "mất đoạn.",
+        "lặp đoạn.",
+        "đảo đoạn.",
+        "chuyển đoạn."
+      ],
+      "ans": 2,
+      "exp": "Đảo đoạn làm thay đổi trình tự phân bố các gene trên NST do một đoạn NST đứt ra, quay ngược 180° rồi gắn lại vị trí cũ."
+    },
+    {
+      "id": "cd2_d1_mc15",
+      "exam": "Đề 01",
+      "q": "Hội chứng Down ở người thường liên quan đến",
+      "options": [
+        "thể một nhiễm sắc thể X.",
+        "thể ba nhiễm sắc thể số 21.",
+        "mất đoạn NST số 5.",
+        "thể ba NST X."
+      ],
+      "ans": 1,
+      "exp": "Người mắc hội chứng Down có 3 chiếc NST số 21 (2n + 1 = 47 NST)."
+    },
+    {
+      "id": "cd2_d1_mc16",
+      "exam": "Đề 01",
+      "q": "Cơ chế chủ yếu dẫn đến thể ba nhiễm là",
+      "options": [
+        "đột biến điểm.",
+        "không phân li nhiễm sắc thể trong phân bào.",
+        "mất đoạn nhiễm sắc thể.",
+        "đảo đoạn nhiễm sắc thể."
+      ],
+      "ans": 1,
+      "exp": "Sự không phân li của 1 cặp NST trong giảm phân tạo giao tử (n + 1); khi thụ tinh với giao tử bình thường (n) tạo hợp tử thể ba (2n + 1)."
+    },
+    {
+      "id": "cd2_d1_mc17",
+      "exam": "Đề 01",
+      "q": "Khi quan sát tiêu bản nhiễm sắc thể, tế bào ở kì giữa nguyên phân thường được lựa chọn vì",
+      "options": [
+        "nhiễm sắc thể đã tháo xoắn hoàn toàn.",
+        "nhiễm sắc thể co xoắn cực đại, dễ quan sát.",
+        "DNA chưa nhân đôi.",
+        "màng nhân còn nguyên vẹn."
+      ],
+      "ans": 1,
+      "exp": "Ở kì giữa nguyên phân, NST kép đóng xoắn cực đại, xếp thành 1 hàng trên mặt phẳng xích đạo nên có hình thái đặc trưng rõ nhất và dễ đếm số lượng."
+    },
+    {
+      "id": "cd2_d1_mc18",
+      "exam": "Đề 01",
+      "q": "Để phát hiện một số dạng đột biến nhiễm sắc thể bằng kính hiển vi, cần quan sát",
+      "options": [
+        "hình thái và số lượng nhiễm sắc thể.",
+        "trình tự amino acid của protein.",
+        "trình tự nucleotide của mRNA.",
+        "số lượng ribosome."
+      ],
+      "ans": 0,
+      "exp": "Kính hiển vi quang học cho phép quan sát trực tiếp hình thái (phát hiện đột biến cấu trúc lớn) và số lượng (phát hiện lệch bội, đa bội) của NST."
+    },
+    {
+      "id": "cd2_d2_mc1",
+      "exam": "Đề 02",
+      "q": "Phát biểu nào sau đây về đột biến gene là không đúng?",
+      "options": [
+        "Đột biến gene là những biến đổi của gene liên quan đến một hoặc một số cặp nucleotide.",
+        "Đột biến gene có thể xuất hiện ở tất cả các gene.",
+        "Đột biến gene có thể làm thay đổi một hoặc một số tính trạng của cơ thể sinh vật.",
+        "Đột biến gene làm thay đổi vị trí của gene trong nhiễm sắc thể."
+      ],
+      "ans": 3,
+      "exp": "Đột biến gene chỉ làm thay đổi trình tự nucleotide bên trong gene, không làm thay đổi vị trí của gene trên NST (đó là vai trò của đột biến cấu trúc NST)."
+    },
+    {
+      "id": "cd2_d2_mc2",
+      "exam": "Đề 02",
+      "q": "Dạng đột biến điểm nào sau đây làm tăng số liên kết hydrogen của gene?",
+      "options": [
+        "Mất một cặp A – T.",
+        "Thêm một cặp G – C.",
+        "Thay thế một cặp A – T bằng một cặp T – A.",
+        "Thay thế một cặp G – C bằng một cặp C – G."
+      ],
+      "ans": 1,
+      "exp": "Thêm 1 cặp G–C làm tăng 3 liên kết hydrogen. Mất cặp A–T làm giảm 2; thay A–T bằng T–A hoặc G–C bằng C–G không đổi số liên kết hydrogen."
+    },
+    {
+      "id": "cd2_d2_mc3",
+      "exam": "Đề 02",
+      "q": "Thể đột biến là",
+      "options": [
+        "cơ thể mang đột biến chưa biểu hiện ra kiểu hình.",
+        "cơ thể mang đột biến đã được biểu hiện ra kiểu hình.",
+        "cơ thể mang biến dị tổ hợp đã được biểu hiện ra kiểu hình.",
+        "cơ thể mang biến dị tổ hợp chưa được biểu hiện ra kiểu hình."
+      ],
+      "ans": 1,
+      "exp": "Thể đột biến là cá thể mang gene đột biến (hoặc đột biến NST) đã biểu hiện ra kiểu hình."
+    },
+    {
+      "id": "cd2_d2_mc4",
+      "exam": "Đề 02",
+      "q": "Đột biến nào khi xảy ra không làm thay đổi số nucleotide nhưng lại làm thay đổi số liên kết hydrogen trong gene?",
+      "options": [
+        "Đột biến thay thế cặp A – T bằng G – C.",
+        "Đột biến mất một cặp nucleotide (mất cặp A – T hoặc G – C).",
+        "Đột biến thay thế cặp G – C bằng C – G.",
+        "Đột biến thêm một cặp nucleotide (thêm cặp A – T hoặc G – C)."
+      ],
+      "ans": 0,
+      "exp": "Thay thế cặp A–T (2 liên kết H) bằng cặp G–C (3 liên kết H) giữ nguyên tổng số nucleotide nhưng làm tăng 1 liên kết hydrogen."
+    },
+    {
+      "id": "cd2_d2_mc5",
+      "exam": "Đề 02",
+      "q": "Đột biến gene thường xảy ra trong giai đoạn nào?",
+      "options": [
+        "Tái bản DNA.",
+        "Phiên mã tổng hợp mRNA.",
+        "Dịch mã tổng hợp protein.",
+        "Biến đổi mRNA sau phiên mã."
+      ],
+      "ans": 0,
+      "exp": "Phần lớn đột biến gene phát sinh do sai sót bắt cặp trong quá trình tái bản (nhân đôi) DNA."
+    },
+    {
+      "id": "cd2_d2_mc6",
+      "exam": "Đề 02",
+      "q": "Quy trình kĩ thuật tạo ra phân tử DNA từ hai nguồn khác nhau (thường từ hai loài) rồi chuyển vào tế bào nhận với mục đích tạo ra được nhiều sản phẩm protein của gene chuyển được gọi là",
+      "options": [
+        "công nghệ DNA tái tổ hợp.",
+        "lai hữu tính.",
+        "nhân bản vô tính.",
+        "công nghệ tế bào."
+      ],
+      "ans": 0,
+      "exp": "Đây là định nghĩa chuẩn của công nghệ DNA tái tổ hợp."
+    },
+    {
+      "id": "cd2_d2_mc7",
+      "exam": "Đề 02",
+      "q": "Giống lúa \"gạo vàng\" được tạo ra do chuyển gene tổng hợp β-carotene là thành tựu của",
+      "options": [
+        "nhân bản vô tính.",
+        "công nghệ tế bào.",
+        "công nghệ gene.",
+        "phương pháp gây đột biến."
+      ],
+      "ans": 2,
+      "exp": "Lúa gạo vàng (Golden Rice) được tạo ra nhờ chuyển gene mã hóa enzyme tổng hợp tiền chất vitamin A (β-carotene) bằng công nghệ gene."
+    },
+    {
+      "id": "cd2_d2_mc8",
+      "exam": "Đề 02",
+      "q": "Trong kĩ thuật chuyển gene vào vi khuẩn E. coli, để nhận biết tế bào chứa DNA tái tổ hợp hay chưa, các nhà khoa học phải chọn thể truyền có",
+      "options": [
+        "gene ngoài nhân.",
+        "gene cần chuyển.",
+        "gene đánh dấu.",
+        "gene điều hòa."
+      ],
+      "ans": 2,
+      "exp": "Gene đánh dấu (thường là gene kháng kháng sinh) giúp phân lập và chọn lọc các dòng tế bào đã nhận được DNA tái tổ hợp."
+    },
+    {
+      "id": "cd2_d2_mc9",
+      "exam": "Đề 02",
+      "q": "Tại kì đầu, sợi nhiễm sắc co xoắn lại dưới tác động của loại protein nào sau đây?",
+      "options": [
+        "Shugoshin.",
+        "Cohesin.",
+        "Condensin.",
+        "Histone."
+      ],
+      "ans": 2,
+      "exp": "Protein condensin có vai trò giúp sợi nhiễm sắc đóng xoắn chặt lại thành cấu trúc NST siêu hiển vi ở kì đầu phân bào (cohesin gắn kết 2 chromatid chị em)."
+    },
+    {
+      "id": "cd2_d2_mc10",
+      "exam": "Đề 02",
+      "q": "Một nhiễm sắc thể là bao nhiêu chuỗi nucleosome?",
+      "options": [
+        "một chuỗi.",
+        "hai chuỗi.",
+        "ba chuỗi.",
+        "bốn chuỗi."
+      ],
+      "ans": 0,
+      "exp": "Mỗi nhiễm sắc thể đơn chỉ chứa 1 phân tử DNA mạch kép quấn quanh các lõi histone tạo thành một chuỗi nucleosome duy nhất."
+    },
+    {
+      "id": "cd2_d2_mc11",
+      "exam": "Đề 02",
+      "q": "Trong các mức cấu trúc siêu hiển vi của nhiễm sắc thể điển hình ở sinh vật nhân thực, sợi cơ bản có đường kính là",
+      "options": [
+        "700 nm.",
+        "300 nm.",
+        "30 nm.",
+        "10 nm."
+      ],
+      "ans": 3,
+      "exp": "Theo SGK Sinh 12 GDPT 2018: sợi cơ bản (chuỗi nucleosome) ~10 nm → sợi nhiễm sắc 30 nm → sợi siêu xoắn 300 nm → chromatid 700 nm."
+    },
+    {
+      "id": "cd2_d2_mc12",
+      "exam": "Đề 02",
+      "q": "Dạng đột biến cấu trúc NST nào sau đây làm tăng hoạt tính của enzyme amylase ở đại mạch?",
+      "options": [
+        "Lặp đoạn.",
+        "Chuyển đoạn.",
+        "Đảo đoạn.",
+        "Mất đoạn."
+      ],
+      "ans": 0,
+      "exp": "Lặp đoạn NST ở lúa đại mạch làm tăng số bản sao gene mã hóa enzyme amylase, tăng hoạt tính enzyme rất có ý nghĩa trong công nghiệp sản xuất bia."
+    },
+    {
+      "id": "cd2_d2_mc13",
+      "exam": "Đề 02",
+      "q": "Dạng đột biến nào sau đây là nguồn nguyên liệu chủ yếu cho tiến hóa (trong các dạng đột biến số lượng NST dưới đây)?",
+      "options": [
+        "Thể khuyết nhiễm.",
+        "Thể ba nhiễm.",
+        "Thể tam bội.",
+        "Thể tứ bội."
+      ],
+      "ans": 3,
+      "exp": "Thể tứ bội (4n, đa bội chẵn) có khả năng giảm phân tạo giao tử hữu thụ và sinh sản hữu tính bình thường, có thể hình thành loài mới nhanh chóng ở thực vật; các thể lệch bội và đa bội lẻ (3n) thường giảm sức sống hoặc bất thụ."
+    },
+    {
+      "id": "cd2_d2_mc14",
+      "exam": "Đề 02",
+      "q": "Nếu kí hiệu bộ nhiễm sắc thể của loài thứ nhất là AA, loài thứ hai là BB, thể song nhị bội là",
+      "options": [
+        "AABB.",
+        "AAAA.",
+        "BBBB.",
+        "AB."
+      ],
+      "ans": 0,
+      "exp": "Lai xa giữa loài AA và loài BB tạo con lai bất thụ AB, sau đó đa bội hóa tạo thể song nhị bội (dị đa bội) hữu thụ có bộ NST là AABB."
+    },
+    {
+      "id": "cd2_d2_mc15",
+      "exam": "Đề 02",
+      "q": "Sơ đồ sau minh họa cho các dạng đột biến cấu trúc nhiễm sắc thể nào? (1) ABCD.EFGH → ABGFE.DCH ; (2) ABCD.EFGH → AD.EFGBCH",
+      "options": [
+        "(1) – đảo đoạn chứa tâm động; (2) – chuyển đoạn trong một nhiễm sắc thể.",
+        "(1) – chuyển đoạn chứa tâm động; (2) – đảo đoạn chứa tâm động.",
+        "(1) – chuyển đoạn không chứa tâm động; (2) – chuyển đoạn trong một nhiễm sắc thể.",
+        "(1) – đảo đoạn chứa tâm động; (2) – đảo đoạn không chứa tâm động."
+      ],
+      "ans": 0,
+      "exp": "Ở (1), đoạn [CD.EFG] quay 180° thành [GFE.DC] có chứa tâm động (dấu chấm). Ở (2), đoạn [BC] tách khỏi vai trái chuyển sang vai phải trên cùng một NST."
+    },
+    {
+      "id": "cd2_d2_mc16",
+      "exam": "Đề 02",
+      "q": "Xét 4 dạng đột biến cấu trúc NST ở thực vật: Dạng 1 (ABCDE.FGH → ADCBE.FGH); Dạng 2 (ABCDE.FGH và MNOPQ.R → MNOCDE.FGH và ABPQ.R); Dạng 3 (ABCDE.FGH → ABCBCDE.FGH); Dạng 4 (ABCDE.FGH → ABCE.FGH). Nhận định nào sau đây không đúng?",
+      "options": [
+        "Dạng 1 không thể làm thay đổi hàm lượng DNA trong nhân tế bào.",
+        "Dạng 2 có thể xảy ra do sự trao đổi đoạn giữa hai NST tương đồng.",
+        "Cả bốn dạng đột biến đều có thể tạo nên nguồn nguyên liệu cho quá trình tiến hóa.",
+        "Dạng 4 có thể dùng để loại khỏi NST những gene không mong muốn ở một số giống cây trồng."
+      ],
+      "ans": 1,
+      "exp": "Dạng 2 là chuyển đoạn tương hỗ giữa hai NST KHÔNG tương đồng (một NST mang gene A–H, một NST mang gene M–R), không phải trao đổi đoạn giữa hai NST tương đồng."
+    },
+    {
+      "id": "cd2_d2_mc17",
+      "exam": "Đề 02",
+      "q": "Quan sát bộ NST trong tế bào sinh dưỡng của một người thấy 22 cặp đều có 2 chiếc bình thường, riêng 1 cặp NST có tới 3 chiếc (tổng cộng 47 NST). Dạng đột biến số lượng NST nào được minh họa?",
+      "options": [
+        "Thể một (2n − 1).",
+        "Thể ba (2n + 1).",
+        "Thể bốn (2n + 2).",
+        "Thể không (2n − 2)."
+      ],
+      "ans": 1,
+      "exp": "Một cặp NST có 3 chiếc trong khi các cặp khác đều có 2 chiếc → bộ NST là 2n + 1 (thể ba)."
+    },
+    {
+      "id": "cd2_d2_mc18",
+      "exam": "Đề 02",
+      "q": "Một loài sinh vật có bộ NST 2n = 8. Theo lí thuyết, thể tam bội phát sinh từ loài này có số lượng NST trong tế bào sinh dưỡng là",
+      "options": [
+        "17.",
+        "24.",
+        "12.",
+        "36."
+      ],
+      "ans": 2,
+      "exp": "Ta có 2n = 8 → n = 4 → thể tam bội 3n = 3 × 4 = 12 NST."
+    },
+    {
+      "id": "cd2_d3_mc1",
+      "exam": "Đề 03",
+      "q": "Trong vùng mã hóa của phân tử mRNA, đột biến làm xuất hiện codon nào sau đây sẽ kết thúc sớm quá trình dịch mã?",
+      "options": [
+        "5'AUG3'.",
+        "5'UUA3'.",
+        "3'UAG5'.",
+        "5'UAA3'."
+      ],
+      "ans": 3,
+      "exp": "5'UAA3' là một trong 3 bộ ba kết thúc (5'UAA3', 5'UAG3', 5'UGA3'). Cẩn thận bẫy C: 3'UAG5' đọc đúng chiều là 5'GAU3' (mã hóa Asp)."
+    },
+    {
+      "id": "cd2_d3_mc2",
+      "exam": "Đề 03",
+      "q": "Gene sau đột biến có chiều dài không đổi nhưng giảm 1 liên kết hydrogen. Gene bị đột biến thuộc dạng",
+      "options": [
+        "thay thế một cặp G - C bằng một cặp A - T.",
+        "mất một cặp nucleotide.",
+        "thêm một cặp nucleotide.",
+        "thay thế một cặp A - T bằng một cặp G - C."
+      ],
+      "ans": 0,
+      "exp": "Chiều dài không đổi → đột biến thay thế cặp nucleotide. Giảm 1 liên kết hydrogen → thay cặp G–C (3 lk H) bằng cặp A–T (2 lk H)."
+    },
+    {
+      "id": "cd2_d3_mc3",
+      "exam": "Đề 03",
+      "q": "Chất 5-bromouracil có thể bắt cặp với adenine dẫn đến đột biến",
+      "options": [
+        "thay thế cặp A-T bằng cặp C-G.",
+        "thay thế cặp T-A bằng cặp A-T.",
+        "thay thế cặp T-A bằng cặp G-C.",
+        "thay thế cặp A-T bằng cặp G-C."
+      ],
+      "ans": 3,
+      "exp": "Sơ đồ cơ chế tác động của 5-BU: A–T → A–5BU → G–5BU → G–C (thay thế cặp A–T bằng cặp G–C)."
+    },
+    {
+      "id": "cd2_d3_mc4",
+      "exam": "Đề 03",
+      "q": "Thể đột biến là",
+      "options": [
+        "những cơ thể mang gene đột biến đã biểu hiện thành kiểu hình.",
+        "những cơ thể mang đột biến gene hoặc đột biến NST.",
+        "những cơ thể mang đột biến gene trội hoặc đột biến gene lặn.",
+        "những cơ thể mang đột biến nhưng chưa được biểu hiện ra kiểu hình."
+      ],
+      "ans": 0,
+      "exp": "Cơ thể mang đột biến chỉ được gọi là thể đột biến khi đột biến đó đã biểu hiện ra kiểu hình."
+    },
+    {
+      "id": "cd2_d3_mc5",
+      "exam": "Đề 03",
+      "q": "Trong vùng mã hóa của phân tử mRNA, đột biến nào sau đây không làm xuất hiện codon kết thúc sớm quá trình dịch mã?",
+      "options": [
+        "5'UAG3'.",
+        "5'UAA3'.",
+        "5'UGA3'.",
+        "3'UAA5'."
+      ],
+      "ans": 3,
+      "exp": "3'UAA5' đọc theo đúng chiều dịch mã 5'→3' là 5'AAU3' (mã hóa amino acid Asparagine), không phải bộ ba kết thúc."
+    },
+    {
+      "id": "cd2_d3_mc6",
+      "exam": "Đề 03",
+      "q": "Tạo các chủng vi khuẩn E. coli mang gene sản xuất vaccine là ứng dụng",
+      "options": [
+        "tạo giống bằng vi sinh vật tái tổ hợp.",
+        "nuôi cấy mô.",
+        "cấy truyền phôi.",
+        "nhân bản vô tính động vật."
+      ],
+      "ans": 0,
+      "exp": "Chuyển gene mã hóa kháng nguyên vào vi khuẩn E. coli để sản xuất vaccine là ứng dụng công nghệ DNA tái tổ hợp tạo vi sinh vật tái tổ hợp."
+    },
+    {
+      "id": "cd2_d3_mc7",
+      "exam": "Đề 03",
+      "q": "Quy trình công nghệ DNA tái tổ hợp gồm các bước: (I) Sản xuất protein tái tổ hợp; (II) Tách dòng và tạo DNA tái tổ hợp; (III) Biểu hiện gene và phân tích biểu hiện gene. Thứ tự đúng là",
+      "options": [
+        "II - III - I.",
+        "I - II - III.",
+        "II - I - III.",
+        "III - II - I."
+      ],
+      "ans": 0,
+      "exp": "Theo SGK Sinh 12 KNTT, quy trình công nghệ DNA tái tổ hợp gồm 3 bước: (II) Tách dòng và tạo DNA tái tổ hợp → (III) Biểu hiện gene và phân tích biểu hiện gene → (I) Sản xuất protein tái tổ hợp."
+    },
+    {
+      "id": "cd2_d3_mc8",
+      "exam": "Đề 03",
+      "q": "Hình vẽ mô tả việc cắt plasmid và DNA ngoại lai bằng enzyme giới hạn, sau đó ghép nối chúng lại bằng enzyme ligase. Đây là giai đoạn nào của quy trình công nghệ gene?",
+      "options": [
+        "Tạo plasmid.",
+        "Tạo thể truyền.",
+        "Tạo DNA tái tổ hợp.",
+        "Tạo ra sinh vật mang gene biến đổi."
+      ],
+      "ans": 2,
+      "exp": "Giai đoạn cắt bằng restrictase và nối bằng ligase giữa gene cần chuyển (DNA ngoại lai) với plasmid là bước tạo DNA tái tổ hợp."
+    },
+    {
+      "id": "cd2_d3_mc9",
+      "exam": "Đề 03",
+      "q": "Trong cấu trúc nhiễm sắc thể của sinh vật nhân thực, đơn vị cấu trúc gồm một đoạn DNA chứa 146 cặp nucleotide quấn quanh 8 phân tử protein histone được gọi là",
+      "options": [
+        "sợi nhiễm sắc.",
+        "chromatid.",
+        "sợi cơ bản.",
+        "nucleosome."
+      ],
+      "ans": 3,
+      "exp": "Một đoạn DNA ~146 cặp nucleotide quấn ~1,75 vòng quanh lõi 8 phân tử histone tạo nên 1 nucleosome."
+    },
+    {
+      "id": "cd2_d3_mc10",
+      "exam": "Đề 03",
+      "q": "Khi nói về thể tự đa bội, phát biểu nào sau đây đúng?",
+      "options": [
+        "Giao tử của thể tự đa bội chứa bộ NST lưỡng bội (2n).",
+        "Thể tự đa bội vẫn có khả năng sinh sản hữu tính bình thường.",
+        "Thể tự đa bội thường có các cơ quan sinh dưỡng to, chống chịu tốt.",
+        "Thể tự đa bội là kết quả của phép lai xa và đa bội hóa."
+      ],
+      "ans": 2,
+      "exp": "Do hàm lượng DNA tăng gấp bội nên tế bào thể tự đa bội to, cơ quan sinh dưỡng lớn, phát triển khỏe và chống chịu tốt. (Ý D là thể dị đa bội; ý B sai vì đa bội lẻ bất thụ)."
+    },
+    {
+      "id": "cd2_d3_mc11",
+      "exam": "Đề 03",
+      "q": "Một NST có trình tự các gene là ABCDEFG●HI bị đột biến thành NST có trình tự các gene là ADCBEFG●HI. Đây là dạng đột biến nào?",
+      "options": [
+        "Chuyển đoạn.",
+        "Lặp đoạn.",
+        "Đảo đoạn.",
+        "Mất đoạn."
+      ],
+      "ans": 2,
+      "exp": "Đoạn [BCD] trên vai trái NST bị đứt, quay ngược 180° thành [DCB] → đột biến đảo đoạn (không chứa tâm động)."
+    },
+    {
+      "id": "cd2_d3_mc12",
+      "exam": "Đề 03",
+      "q": "Hình vẽ mô tả một NST có trình tự ABCDEFGH sau đột biến mất đoạn còn ABCEFGH. Phát biểu nào sau đây sai?",
+      "options": [
+        "Dạng đột biến này giúp nhà chọn giống loại bỏ gene không mong muốn.",
+        "Hình vẽ mô tả dạng đột biến mất đoạn NST.",
+        "Dạng đột biến này làm mất cân bằng gene nên thường gây chết đối với cơ thể đột biến.",
+        "Dạng đột biến này không làm thay đổi trình tự gene trên NST."
+      ],
+      "ans": 3,
+      "exp": "Đột biến mất đoạn làm mất hẳn đoạn chứa gene D nên làm giảm số lượng gene và làm thay đổi trình tự sắp xếp/khoảng cách các gene còn lại trên NST."
+    },
+    {
+      "id": "cd2_d3_mc13",
+      "exam": "Đề 03",
+      "q": "Khi quan sát ảnh chụp bộ nhiễm sắc thể tiêu chuẩn của người mắc hội chứng Down, điểm khác biệt về số lượng NST ở thể đột biến này so với người bình thường là",
+      "options": [
+        "Mỗi cặp NST đều có 3 chiếc (3n).",
+        "Cặp NST số 21 có 3 chiếc (2n + 1).",
+        "Thiếu 1 chiếc ở cặp NST giới tính (2n − 1).",
+        "Cặp NST số 23 có 3 chiếc."
+      ],
+      "ans": 1,
+      "exp": "Hội chứng Down là thể ba ở cặp NST thường số 21 (có 3 chiếc NST số 21, 2n + 1 = 47)."
+    },
+    {
+      "id": "cd2_d3_mc14",
+      "exam": "Đề 03",
+      "q": "Ở cà chua có bộ nhiễm sắc thể 2n = 24. Số lượng nhiễm sắc thể có trong một tế bào của thể ba thuộc loài này là",
+      "options": [
+        "25.",
+        "22.",
+        "36.",
+        "23."
+      ],
+      "ans": 0,
+      "exp": "Thể ba có công thức bộ NST là 2n + 1 = 24 + 1 = 25."
+    },
+    {
+      "id": "cd2_d3_mc15",
+      "exam": "Đề 03",
+      "q": "Ở người, hội chứng bệnh nào sau đây chỉ xuất hiện ở nữ giới?",
+      "options": [
+        "Hội chứng Turner.",
+        "Hội chứng AIDS.",
+        "Hội chứng Down.",
+        "Hội chứng Klinefelter."
+      ],
+      "ans": 0,
+      "exp": "Hội chứng Turner (45, XO) chỉ xuất hiện ở nữ giới; hội chứng Klinefelter (47, XXY) chỉ xuất hiện ở nam giới; Down và AIDS gặp ở cả hai giới."
+    },
+    {
+      "id": "cd2_d3_mc16",
+      "exam": "Đề 03",
+      "q": "Hợp tử được hình thành trong trường hợp nào sau đây có thể phát triển thành thể một nhiễm?",
+      "options": [
+        "Giao tử n kết hợp với giao tử n.",
+        "Giao tử n kết hợp với giao tử n − 1.",
+        "Giao tử 2n kết hợp với giao tử 2n.",
+        "Giao tử n kết hợp với giao tử 2n."
+      ],
+      "ans": 1,
+      "exp": "Thể một nhiễm có bộ NST 2n − 1, được hình thành do sự thụ tinh giữa giao tử bình thường (n) và giao tử thiếu 1 NST (n − 1)."
+    },
+    {
+      "id": "cd2_d3_mc17",
+      "exam": "Đề 03",
+      "q": "Ở lúa có bộ NST 2n = 24. Tế bào nào sau đây là thể tứ bội?",
+      "options": [
+        "Tế bào có 25 NST.",
+        "Tế bào có 48 NST.",
+        "Tế bào có 36 NST.",
+        "Tế bào có 23 NST."
+      ],
+      "ans": 1,
+      "exp": "Với 2n = 24 → n = 12 → thể tứ bội (4n) có 4 × 12 = 48 NST."
+    },
+    {
+      "id": "cd2_d3_mc18",
+      "exam": "Đề 03",
+      "q": "Sơ đồ kiểu nhân bình thường (2n) có 3 cặp NST gồm 2 chiếc dài, 2 chiếc trung bình và 2 chiếc ngắn (2n = 6). Sơ đồ kiểu nhân đột biến có 3 chiếc dài, 3 chiếc trung bình và 3 chiếc ngắn (9 chiếc). Dạng đột biến số lượng NST đã xảy ra là",
+      "options": [
+        "thể một kép.",
+        "thể ba kép.",
+        "thể tam bội.",
+        "thể tứ bội."
+      ],
+      "ans": 2,
+      "exp": "Mỗi cặp NST tương đồng đều tăng lên thành 3 chiếc → bộ NST là 3n (thể tam bội)."
+    }
+  ],
+  "tf": [
+    {
+      "id": "cd2_d1_tf1",
+      "exam": "Đề 01",
+      "q": "Một gene có trình tự bình thường: 5'-ATG AAA GGC TTA CCG-3'. Một allele đột biến có trình tự: 5'-ATG AAG GGC TTA CCG-3'. Xét các nhận định sau:",
+      "statements": [
+        {
+          "text": "Đây là đột biến thay thế một cặp nucleotide.",
+          "ans": true,
+          "exp": "Đúng. Nucleotide thứ 6 đổi từ A thành G (thay thế cặp A–T bằng cặp G–C)."
+        },
+        {
+          "text": "Số nucleotide của allele đột biến không thay đổi so với allele ban đầu.",
+          "ans": true,
+          "exp": "Đúng. Đột biến thay thế cặp nucleotide không làm thay đổi tổng số nucleotide (đều 15 cặp)."
+        },
+        {
+          "text": "Đột biến chắc chắn làm thay đổi amino acid trong chuỗi polypeptide.",
+          "ans": false,
+          "exp": "Sai. Do tính thoái hóa của mã di truyền, trên mạch mã hóa 5'→3' codon AAA và AAG cùng mã hóa cho amino acid Lysine (đột biến đồng nghĩa)."
+        },
+        {
+          "text": "Đột biến gene có thể không biểu hiện thành kiểu hình.",
+          "ans": true,
+          "exp": "Đúng. Có thể không biểu hiện nếu là đột biến đồng nghĩa, đột biến ở vùng không mã hóa hoặc đột biến lặn ở trạng thái dị hợp."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d1_tf2",
+      "exam": "Đề 01",
+      "q": "Mỗi nhận định sau đây là đúng hay sai khi nói về công nghệ gene?",
+      "statements": [
+        {
+          "text": "Enzyme giới hạn có thể cắt DNA tại các vị trí đặc hiệu.",
+          "ans": true,
+          "exp": "Đúng. Restrictase cắt DNA tại các trình tự nhận biết đặc hiệu."
+        },
+        {
+          "text": "DNA ligase có thể nối các đoạn DNA có đầu phù hợp.",
+          "ans": true,
+          "exp": "Đúng. Ligase nối các đầu dính bổ sung bằng liên kết phosphodiester."
+        },
+        {
+          "text": "Vector chuyển gene có thể giúp đưa gene cần chuyển vào tế bào nhận.",
+          "ans": true,
+          "exp": "Đúng. Plasmid hoặc virus đóng vai trò vector mang gene chuyển vào tế bào nhận và tự nhân lên."
+        },
+        {
+          "text": "Mọi sinh vật biến đổi gene đều chắc chắn gây hại cho con người.",
+          "ans": false,
+          "exp": "Sai. Rất nhiều sinh vật biến đổi gene mang lại giá trị lớn trong y dược và nông nghiệp (vi khuẩn sản xuất insulin, vaccine, cây trồng kháng sâu bệnh...)."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d1_tf3",
+      "exam": "Đề 01",
+      "q": "Mỗi nhận định sau đây là đúng hay sai khi nói về đột biến nhiễm sắc thể?",
+      "statements": [
+        {
+          "text": "Mất đoạn làm giảm vật chất di truyền của nhiễm sắc thể.",
+          "ans": true,
+          "exp": "Đúng. Một đoạn DNA/gene trên NST bị mất đi."
+        },
+        {
+          "text": "Lặp đoạn có thể làm tăng số bản sao của một số gene.",
+          "ans": true,
+          "exp": "Đúng. Đoạn NST bị lặp lại dẫn tới lặp lại các gene trên đoạn đó."
+        },
+        {
+          "text": "Đảo đoạn làm thay đổi số lượng gene trên nhiễm sắc thể.",
+          "ans": false,
+          "exp": "Sai. Đảo đoạn chỉ thay đổi trình tự sắp xếp các gene, không làm tăng hay giảm số lượng gene."
+        },
+        {
+          "text": "Chuyển đoạn có thể xảy ra giữa các nhiễm sắc thể không tương đồng.",
+          "ans": true,
+          "exp": "Đúng. Chuyển đoạn có thể diễn ra trong 1 NST hoặc giữa các NST không tương đồng (tương hỗ hoặc không tương hỗ)."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d1_tf4",
+      "exam": "Đề 01",
+      "q": "Mỗi nhận định sau đây là đúng hay sai khi nói về đột biến số lượng nhiễm sắc thể?",
+      "statements": [
+        {
+          "text": "Thể ba có dạng 2n + 1.",
+          "ans": true,
+          "exp": "Đúng. Một cặp NST có 3 chiếc thay vì 2 chiếc."
+        },
+        {
+          "text": "Thể một có dạng 2n − 1.",
+          "ans": true,
+          "exp": "Đúng. Một cặp NST chỉ còn 1 chiếc."
+        },
+        {
+          "text": "Đa bội là dạng đột biến làm tăng một hoặc một số nhiễm sắc thể trong một cặp tương đồng.",
+          "ans": false,
+          "exp": "Sai. Tăng hoặc giảm 1 hay một số NST ở một vài cặp là đột biến lệch bội; đa bội là tăng theo bội số nguyên lần bộ đơn bội n (lớn hơn 2n)."
+        },
+        {
+          "text": "Không phân li nhiễm sắc thể có thể tạo ra giao tử thừa hoặc thiếu nhiễm sắc thể.",
+          "ans": true,
+          "exp": "Đúng. Một cặp NST không phân li trong giảm phân tạo giao tử thừa (n + 1) và thiếu (n − 1) NST."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d2_tf1",
+      "exam": "Đề 02",
+      "q": "Xét cơ chế phân tử của bệnh thiếu máu hồng cầu hình liềm: bộ ba bình thường trên DNA là CTC/GAG (mRNA GAG mã hóa Glutamic) bị đột biến thay thế 1 cặp A–T bằng T–A thành CAC/GTG (mRNA GUG mã hóa Valine), làm hồng cầu biến dạng hình liềm gây tắc mạch. Mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        {
+          "text": "Bệnh gặp ở cả nam và nữ, nếu bố mẹ bình thường vẫn có khả năng sinh con bị bệnh.",
+          "ans": true,
+          "exp": "Đúng. Gene đột biến nằm trên NST thường (số 11) và gây bệnh ở trạng thái đồng hợp lặn nên bố mẹ dị hợp bình thường vẫn có xác suất 1/4 sinh con bị bệnh, gặp ở cả nam và nữ."
+        },
+        {
+          "text": "Đột biến trên làm thay đổi amino acid glutamic thành amino acid valine do tính đặc hiệu của mã di truyền.",
+          "ans": true,
+          "exp": "Đúng. Mỗi codon chỉ mã hóa đặc hiệu 1 amino acid (GAG → Glu; GUG → Val)."
+        },
+        {
+          "text": "Hồng cầu hình liềm có khả năng vận chuyển khí oxygen tốt hơn so với hồng cầu bình thường nhưng gây tắc mạch máu.",
+          "ans": false,
+          "exp": "Sai. Hồng cầu hình liềm dễ vỡ, biến dạng nên vận chuyển khí oxygen kém hơn nhiều so với hồng cầu bình thường."
+        },
+        {
+          "text": "Ghép tủy xương, còn được gọi là ghép tế bào gốc, cung cấp phương pháp chữa bệnh tiềm năng duy nhất cho bệnh thiếu máu hồng cầu hình lưỡi liềm. Biện pháp thường dành cho những người bệnh dưới 16 tuổi vì rủi ro tăng lên đối với những người trên 16 tuổi.",
+          "ans": true,
+          "exp": "Đúng. Ghép tế bào gốc tạo máu (ghép tủy xương) là liệu pháp điều trị triệt để kinh điển, hiệu quả và an toàn cao nhất ở bệnh nhân dưới 16 tuổi."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d2_tf2",
+      "exam": "Đề 02",
+      "q": "Bt là tên viết tắt của vi khuẩn đất Bacillus thuringiensis có khả năng tổng hợp protein tinh thể độc tố gây tê liệt ấu trùng sâu đục quả bông, sâu đục thân ngô. Các nhà khoa học đã chuyển gene Bt vào cây trồng giúp cây tự kháng sâu hại. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Tạo giống ngô Bt dựa trên nguyên lí tạo sinh vật biến đổi gene.",
+          "ans": true,
+          "exp": "Đúng. Chuyển gene ngoại lai từ vi khuẩn vào hệ gene cây ngô."
+        },
+        {
+          "text": "Gene Bt là gene cần chuyển, plasmid là vector.",
+          "ans": true,
+          "exp": "Đúng. Gene mã hóa độc tố Bt được gắn vào plasmid (như Ti-plasmid) để chuyển vào tế bào thực vật."
+        },
+        {
+          "text": "Bt là loài sinh vật biến đổi gene, restrictase là enzyme cắt giới hạn.",
+          "ans": false,
+          "exp": "Sai. Vi khuẩn Bt là loài tự nhiên cung cấp gene; cây ngô được chuyển gene Bt mới là sinh vật biến đổi gene."
+        },
+        {
+          "text": "Cây ngô được chuyển gene Bt này sẽ có khả năng tự kháng lại sâu hại mà không cần sử dụng thuốc trừ sâu.",
+          "ans": true,
+          "exp": "Đúng. Cây ngô tự tạo protein tinh thể độc diệt sâu đục thân nên giảm hoặc không cần phun thuốc trừ sâu hóa học."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d2_tf3",
+      "exam": "Đề 02",
+      "q": "Khi nói về đột biến số lượng nhiễm sắc thể, mỗi nhận định dưới đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Thể đa bội có hàm lượng DNA trong nhân tế bào tăng lên gấp bội.",
+          "ans": true,
+          "exp": "Đúng. Bộ NST tăng lên 3n, 4n, 6n... kéo theo hàm lượng DNA trong nhân tăng gấp bội."
+        },
+        {
+          "text": "Sự không phân li của 1 nhiễm sắc thể trong nguyên phân của tế bào soma ở một cơ thể luôn tạo ra thể ba.",
+          "ans": false,
+          "exp": "Sai. Không phân li ở tế bào soma chỉ tạo ra thể khảm (một phần cơ thể mang dòng tế bào 2n+1 và 2n−1), không biến cả cơ thể thành thể ba."
+        },
+        {
+          "text": "Các thể đa bội đều có khả năng sinh sản hữu tính.",
+          "ans": false,
+          "exp": "Sai. Thể đa bội lẻ (3n, 5n...) thường không có khả năng sinh sản hữu tính (tạo quả không hạt)."
+        },
+        {
+          "text": "Sử dụng colchicine để ức chế quá trình hình thành thoi phân bào có thể gây đột biến đa bội ở thực vật.",
+          "ans": true,
+          "exp": "Đúng. Colchicine ngăn cản hình thành thoi phân bào làm NST đã nhân đôi không phân li, tạo tế bào tứ bội 4n."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d2_tf4",
+      "exam": "Đề 02",
+      "q": "Xét một cặp NST tương đồng ở tế bào sinh tinh (2n bình thường) và tế bào sinh trứng (2n bình thường) của một loài động vật; hợp tử tạo thành từ giao tử của hai tế bào này có 3 NST thuộc cặp đó (cả 3 NST đều đầy đủ số gene bình thường: 1 NST giống tế bào sinh tinh và 2 NST giống cặp NST của tế bào sinh trứng). Biết không xảy ra hoán vị gene và đột biến gene, các cặp NST khác bình thường. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Hợp tử nhận giao tử mang NST bị đột biến mất đoạn từ tế bào sinh tinh.",
+          "ans": false,
+          "exp": "Sai. Cả 3 NST trong hợp tử đều đầy đủ gene (không có NST nào bị mất đoạn); hợp tử nhận giao tử n bình thường từ tế bào sinh tinh."
+        },
+        {
+          "text": "Hợp tử nhận giao tử (n + 1) từ tế bào sinh trứng.",
+          "ans": true,
+          "exp": "Đúng. Tế bào sinh trứng xảy ra không phân li cặp NST này trong giảm phân I tạo giao tử (n + 1) chứa cả 2 NST của cặp đó."
+        },
+        {
+          "text": "Động vật cái sinh ra tế bào sinh trứng nên có sức sống và khả năng sinh sản kém.",
+          "ans": false,
+          "exp": "Sai. Động vật cái có bộ NST 2n hoàn toàn bình thường; chỉ hợp tử đột biến 2n + 1 sau này phát triển mới có thể bị giảm sức sống hoặc khả năng sinh sản."
+        },
+        {
+          "text": "Hợp tử có bộ nhiễm sắc thể 2n + 1.",
+          "ans": true,
+          "exp": "Đúng. Giao tử đực (n) thụ tinh với giao tử cái (n + 1) tạo hợp tử thể ba (2n + 1)."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d3_tf1",
+      "exam": "Đề 03",
+      "q": "Xét trật tự nucleotide trên mạch gốc của gene sinh vật nhân sơ ban đầu: 3'TAC.TTC.AAA.CCG...5' và 4 allele đột biến điểm: Allele 1 (3'TAC.TTC.AAA.CCA...5'), Allele 2 (3'TAC.ATC.AAA.CCG...5'), Allele 3 (3'TAC.TTC.AAA.TCG...5'), Allele 4 (3'TAC.TTC.AAT.CCG...5'). Biết codon: 5'AUG3': Met; 5'AAA3', 5'AAG3': Lys; 5'UUU3': Phe; 5'UUA3': Leu; 5'GGC3', 5'GGU3': Gly; 5'AGC3': Ser. Phát biểu nào đúng hay sai?",
+      "statements": [
+        {
+          "text": "Có 1 trong số 4 loại allele đột biến đã xuất hiện mã kết thúc sớm.",
+          "ans": true,
+          "exp": "Đúng. Allele đột biến 2 có bộ ba thứ hai trên mạch gốc là 3'ATC5' → mRNA là 5'UAG3' (mã kết thúc sớm)."
+        },
+        {
+          "text": "Trật tự nucleotide trên phân tử RNA được sao từ gene ban đầu là: 3'...AUG.AAG.UUU.GGC...5'.",
+          "ans": false,
+          "exp": "Sai chiều! Mạch gốc 3'→5' phải tạo ra mRNA theo chiều 5'→3', tức là 5'...AUG.AAG.UUU.GGC...3'."
+        },
+        {
+          "text": "Chuỗi polypeptide do allele đột biến 1 mã hóa sai khác 1 amino acid so với chuỗi polypeptide do gene ban đầu mã hóa.",
+          "ans": false,
+          "exp": "Sai. Bộ ba thứ 4 của allele 1 là 3'CCA5' → mRNA 5'GGU3' vẫn mã hóa Gly giống 5'GGC3' ban đầu (không đổi amino acid)."
+        },
+        {
+          "text": "Trật tự sắp xếp một đoạn các amino acid trong chuỗi polypeptide được tạo ra bởi allele đột biến 3 là: Met – Lys – Phe – Ser...",
+          "ans": true,
+          "exp": "Đúng. Allele 3 phiên mã thành 5'AUG.AAG.UUU.AGC...3' tương ứng Met – Lys – Phe – Ser..."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d3_tf2",
+      "exam": "Đề 03",
+      "q": "Xét sơ đồ quy trình tạo bò biến đổi gene: Bò cái [3] cung cấp trứng [1] cho thụ tinh với tinh trùng tạo hợp tử chưa hợp nhân [4], vi tiêm gene cần chuyển vào hợp tử tạo [5], nuôi cấy thành phôi [6], cấy phôi [7] vào bò cái mang thai hộ và sinh ra bò con chuyển gene [8]. Mỗi nhận định sau Đúng hay Sai?",
+      "statements": [
+        {
+          "text": "[3] là bò cho trứng.",
+          "ans": true,
+          "exp": "Đúng. Bò cái số [3] cung cấp tế bào trứng để thụ tinh in vitro."
+        },
+        {
+          "text": "[5] là giao tử chứa gene cần chuyển.",
+          "ans": false,
+          "exp": "Sai. [5] là hợp tử (đã thụ tinh giữa trứng và tinh trùng) được vi tiêm gene cần chuyển, không phải giao tử."
+        },
+        {
+          "text": "[7] là giai đoạn cấy phôi vào bò mẹ cho mang thai.",
+          "ans": true,
+          "exp": "Đúng. Phôi đã mang gene chuyển được cấy vào tử cung bò mang thai hộ."
+        },
+        {
+          "text": "Bò số [8] mang phôi có gene giống hệt bò số [3].",
+          "ans": false,
+          "exp": "Sai. Bò [8] mang tổ hợp gene của cả bò cái [3], bò đực cho tinh trùng và thêm gene chuyển ngoại lai nên không giống hệt bò [3]."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d3_tf3",
+      "exam": "Đề 03",
+      "q": "Quan sát hình vẽ bộ NST lưỡng bội của loài A gồm 22 cặp NST thường tương đồng và 1 cặp NST giới tính gồm 1 chiếc lớn (X) và 1 chiếc nhỏ (Y) (tổng cộng 46 NST). Mỗi mệnh đề sau là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Loài A là loài người.",
+          "ans": true,
+          "exp": "Đúng. Hình thái và số lượng 2n = 46 đặc trưng cho bộ NST loài người."
+        },
+        {
+          "text": "Bộ NST này có tất cả 23 cặp NST tương đồng.",
+          "ans": false,
+          "exp": "Sai. Ở nam giới có cặp NST giới tính XY không tương đồng hoàn toàn, nên chỉ có 22 cặp NST thường tương đồng."
+        },
+        {
+          "text": "Đây là bộ NST ở nam giới.",
+          "ans": true,
+          "exp": "Đúng. Cặp NST số 23 là XY (1 lớn, 1 nhỏ)."
+        },
+        {
+          "text": "Bộ NST này có tất cả 22 cặp NST thường và 1 cặp NST giới tính.",
+          "ans": true,
+          "exp": "Đúng. Bộ NST người gồm 22 cặp NST thường (số 1–22) và 1 cặp NST giới tính (số 23)."
+        }
+      ]
+    },
+    {
+      "id": "cd2_d3_tf4",
+      "exam": "Đề 03",
+      "q": "Khi nói về đột biến cấu trúc nhiễm sắc thể, phát biểu nào đúng, phát biểu nào sai?",
+      "statements": [
+        {
+          "text": "Đột biến cấu trúc nhiễm sắc thể chỉ xảy ra ở nhiễm sắc thể thường mà không xảy ra ở nhiễm sắc thể giới tính.",
+          "ans": false,
+          "exp": "Sai. Đột biến cấu trúc NST có thể xảy ra ở cả NST thường lẫn NST giới tính."
+        },
+        {
+          "text": "Đột biến chuyển đoạn có thể không làm thay đổi số lượng và thành phần gene của một nhiễm sắc thể.",
+          "ans": true,
+          "exp": "Đúng. Trường hợp chuyển đoạn trên cùng một NST chỉ thay đổi vị trí đoạn đó chứ không thay đổi số lượng và thành phần gene trên NST."
+        },
+        {
+          "text": "Đột biến đảo đoạn làm cho gene từ nhóm liên kết này chuyển sang nhóm liên kết khác.",
+          "ans": false,
+          "exp": "Sai. Chuyển đoạn giữa 2 NST không tương đồng mới làm chuyển gene sang nhóm liên kết khác; đảo đoạn chỉ đổi trật tự trên cùng 1 NST."
+        },
+        {
+          "text": "Đột biến mất đoạn không làm thay đổi số lượng gene trên nhiễm sắc thể.",
+          "ans": false,
+          "exp": "Sai. Mất đoạn làm giảm số lượng gene trên NST."
+        }
+      ]
+    }
+  ],
+  "sa": [
+    {
+      "id": "cd2_d1_sa1",
+      "exam": "Đề 01",
+      "q": "Một gene bình thường có 900 cặp nucleotide. Một allele đột biến bị mất 1 cặp nucleotide ở giữa vùng mã hóa. Xét các nhận định: (1) Số cặp nucleotide của allele đột biến là 899; (2) Tổng số nucleotide của allele đột biến là 1798; (3) Nếu vị trí mất nằm trong vùng mã hóa, đột biến có thể gây dịch khung đọc; (4) Mọi đột biến mất một cặp nucleotide đều chắc chắn làm protein mất hoàn toàn chức năng. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Các nhận định (1), (2), (3) đúng. Nhận định (4) sai vì không phải mọi đột biến mất 1 cặp nucleotide đều chắc chắn làm mất hoàn toàn chức năng protein (ví dụ mất ở rất gần đầu kết thúc vùng mã hóa)."
+    },
+    {
+      "id": "cd2_d1_sa2",
+      "exam": "Đề 01",
+      "q": "Một gene có 2400 nucleotide, trong đó có 30% A và 20% G. Một đột biến thay một cặp G–C bằng một cặp A–T. Xét các nhận định: (1) Trước đột biến, gene có 720 A; (2) Trước đột biến, gene có 480 G; (3) Sau đột biến, tổng số A của gene tăng 2 nucleotide; (4) Sau đột biến, số liên kết hydrogen của gene giảm 1 liên kết. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Trước đột biến: A = 30%×2400 = 720 (1 đúng); G = 20%×2400 = 480 (2 đúng). Thay 1 cặp G–C bằng 1 cặp A–T thì số A chỉ tăng 1 nucleotide và T tăng 1 nucleotide (3 sai), số liên kết hydrogen giảm 1 (4 đúng). Tổng: 3 nhận định đúng."
+    },
+    {
+      "id": "cd2_d1_sa3",
+      "exam": "Đề 01",
+      "q": "Một plasmid có gene cần chuyển và một gene đánh dấu. Người ta sử dụng enzyme giới hạn để cắt plasmid và DNA chứa gene cần chuyển, sau đó dùng DNA ligase để tạo DNA tái tổ hợp. Xét các nhận định: (1) Enzyme giới hạn có vai trò tạo các đầu DNA phù hợp; (2) DNA ligase xúc tác hình thành liên kết phosphodiester trong DNA; (3) DNA tái tổ hợp có thể được đưa vào tế bào nhận để nhân lên; (4) Công nghệ này không cần bước chọn lọc tế bào nhận DNA tái tổ hợp. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Có 3 nhận định đúng là (1), (2), (3). Ý (4) sai vì bắt buộc phải có bước chọn lọc dòng tế bào mang DNA tái tổ hợp nhờ gene đánh dấu."
+    },
+    {
+      "id": "cd2_d1_sa4",
+      "exam": "Đề 01",
+      "q": "Một tế bào sinh dưỡng có 2n = 24. Tế bào bước vào kì giữa nguyên phân. Xét các nhận định: (1) Tế bào có 24 nhiễm sắc thể kép; (2) Tế bào có 48 chromatid; (3) Tế bào có 24 tâm động; (4) Tế bào có 48 phân tử DNA trong nhân. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "4"
+      ],
+      "exp": "Ở kì giữa nguyên phân của tế bào 2n = 24: có 24 NST kép (1 đúng), 24 × 2 = 48 chromatid (2 đúng), 24 tâm động (3 đúng) và mỗi chromatid chứa 1 phân tử DNA nên có 48 phân tử DNA trong nhân (4 đúng)."
+    },
+    {
+      "id": "cd2_d1_sa5",
+      "exam": "Đề 01",
+      "q": "Một loài có 2n = 24. Một tế bào sinh dục xảy ra không phân li một cặp NST trong giảm phân I, các cặp khác phân li bình thường. Xét các nhận định: (1) Có thể tạo giao tử n + 1; (2) Có thể tạo giao tử n − 1; (3) Nếu giao tử n + 1 kết hợp với giao tử bình thường, hợp tử có thể có 2n + 1 NST; (4) Nếu sự không phân li xảy ra ở giảm phân I thì tất cả giao tử đều bình thường. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Không phân li 1 cặp NST ở giảm phân I tạo ra 100% giao tử đột biến (50% n + 1 và 50% n − 1) → (1), (2), (3) đúng; (4) sai."
+    },
+    {
+      "id": "cd2_d1_sa6",
+      "exam": "Đề 01",
+      "q": "Một mẫu tế bào có 2n = 14 được quan sát ở kì giữa. Trong một số tế bào, người quan sát đếm được 15 nhiễm sắc thể. Xét các nhận định: (1) Kết quả có thể gợi ý hiện tượng thể ba; (2) Cần quan sát nhiều tế bào để tránh kết luận chỉ dựa trên một tế bào bất thường; (3) Nếu tất cả tế bào đều có 15 NST thì cơ thể có thể là thể ba; (4) Chỉ bằng quan sát một tế bào có 15 NST có thể khẳng định chắc chắn cơ thể là thể ba. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Các ý (1), (2), (3) đúng. Ý (4) sai vì chỉ quan sát 1 tế bào chưa đủ khẳng định cho cả cơ thể (có thể là thể khảm hoặc sai số khi ép tiêu bản)."
+    },
+    {
+      "id": "cd2_d2_sa1",
+      "exam": "Đề 02",
+      "q": "Cho các nội dung: (1) Nghiên cứu đánh giá vai trò và chức năng của gene; (2) Phát hiện các đột biến gene có lợi hoặc có hại phục vụ công tác chọn tạo giống; (3) Đưa ra dự đoán về biểu hiện tính trạng ở thế hệ tiếp theo; (4) Đưa ra dự đoán về giới tính của thế hệ tiếp theo. Hãy viết liền theo thứ tự từ nhỏ đến lớn các nội dung đúng về vai trò của đột biến gene trong nghiên cứu di truyền.",
+      "ans": [
+        "123"
+      ],
+      "exp": "Các vai trò đúng của đột biến gene trong nghiên cứu di truyền là (1), (2), (3). Ý (4) sai vì đột biến gene không dùng để dự đoán giới tính."
+    },
+    {
+      "id": "cd2_d2_sa2",
+      "exam": "Đề 02",
+      "q": "Biết các codon: Asp (5'GAU3', 5'GAC3'); Tyr (5'UAU3', 5'UAC3'); Ser (5'AGU3', 5'AGC3'); His (5'CAU3', 5'CAC3'). Mạch khuôn của allele M: 3'TAC CTA GTA ATG TCA ... ATC5'. Bốn allele đột biến gồm: I. M1 (3'TAC CTA GTA GTG TCA ... ATC5'); II. M2 (3'TAC CTA GTG ATG TCA ... ATC5'); III. M3 (3'TAC CTG GTA ATG TCA ... ATC5'); IV. M4 (3'TAC CTA GTA ATG TCG ... ATC5'). Có bao nhiêu allele mã hóa chuỗi polypeptide có thành phần amino acid bị thay đổi so với allele M?",
+      "ans": [
+        "1"
+      ],
+      "exp": "mRNA của M: 5'AUG GAU CAU UAC AGU...UAG3' (Met-Asp-His-Tyr-Ser). Kiểm tra từng allele: M1 đổi UAC (Tyr) → CAC (His) [thay đổi!]; M2 đổi CAU → CAC (đều His); M3 đổi GAU → GAC (đều Asp); M4 đổi AGU → AGC (đều Ser). Vậy chỉ có 1 allele (M1)."
+    },
+    {
+      "id": "cd2_d2_sa3",
+      "exam": "Đề 02",
+      "q": "Cho các bước trong quy trình tạo DNA tái tổ hợp: (1) Tách DNA từ tế bào chứa gene cần chuyển và plasmid từ vi khuẩn; (2) Nối hai đoạn DNA cần chuyển với plasmid bằng enzyme nối tạo DNA tái tổ hợp; (3) Enzyme cắt giới hạn cắt gene cần chuyển và vị trí tương ứng trên plasmid tạo nên các đầu dính có trình tự nucleotide bổ sung; (4) Chuyển DNA tái tổ hợp vào tế bào nhận như E. coli tạo vi khuẩn mang plasmid tái tổ hợp. Viết liền tiếp thứ tự các bước đúng.",
+      "ans": [
+        "1324",
+        "132"
+      ],
+      "exp": "Trình tự đúng: (1) Tách chiết DNA và plasmid → (3) Cắt bằng enzyme giới hạn tạo đầu dính → (2) Nối bằng enzyme ligase tạo DNA tái tổ hợp → (4) Chuyển DNA tái tổ hợp vào tế bào nhận (1324)."
+    },
+    {
+      "id": "cd2_d2_sa4",
+      "exam": "Đề 02",
+      "q": "Cho các phát biểu về NST ở sinh vật nhân thực: (1) Mỗi loài có một bộ NST đặc trưng về số lượng, hình thái và cấu trúc; (2) NST được cấu tạo bởi 2 thành phần chính là protein histone và DNA; (3) Trong tế bào soma của cơ thể lưỡng bội, NST tồn tại thành từng cặp nên được gọi là bộ 2n; (4) Số lượng NST nhiều hay ít là tiêu chí quan trọng phản ánh mức độ tiến hóa của loài. Có bao nhiêu phát biểu đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Có 3 phát biểu đúng là (1), (2), (3). Ý (4) sai vì số lượng NST nhiều hay ít không phản ánh trình độ tiến hóa của loài."
+    },
+    {
+      "id": "cd2_d2_sa5",
+      "exam": "Đề 02",
+      "q": "Một loài thực vật có 6 cặp NST được kí hiệu là Aa, Bb, Dd, Ee, Hh, Gg. Trong các cơ thể có bộ NST sau đây: I. AaBbDdEeHhGgg; II. AaDdEeHhGg; III. AaBbDdHhGg; IV. AaBbDdEeeHhGg; V. AaBbdEeHhGg; VI. AaBbDdEeHhG. Có bao nhiêu thể một nhiễm?",
+      "ans": [
+        "2"
+      ],
+      "exp": "Thể một nhiễm (2n − 1) có 1 cặp chỉ còn 1 chiếc và 5 cặp còn lại đủ 2 chiếc: đó là V (AaBbdEeHhGg — thiếu D) và VI (AaBbDdEeHhG — thiếu g). (I, IV là thể ba; II, III là thể không). Vậy có 2 thể một nhiễm."
+    },
+    {
+      "id": "cd2_d2_sa6",
+      "exam": "Đề 02",
+      "q": "Một loài thực vật có bộ NST 2n = 16. Một thể đột biến bị mất đoạn ở 1 chiếc của cặp NST số 5, đảo đoạn ở 1 chiếc của cặp NST số 7. Khi giảm phân bình thường sẽ tạo ra các giao tử bình thường chiếm tỉ lệ bao nhiêu? (Viết dưới dạng số thập phân làm tròn đến 2 chữ số sau dấu phẩy)",
+      "ans": [
+        "0,25",
+        "0.25"
+      ],
+      "exp": "Cặp số 5 cho 1/2 giao tử bình thường; cặp số 7 cho 1/2 giao tử bình thường; 6 cặp còn lại cho 100% bình thường. Tỉ lệ giao tử bình thường = 1/2 × 1/2 = 1/4 = 0,25."
+    },
+    {
+      "id": "cd2_d3_sa1",
+      "exam": "Đề 03",
+      "q": "Ở 1 chủng vi khuẩn E. coli, từ thể dại ban đầu (DNA: TTC → mRNA: AAG → Lys), đột biến điểm tạo 4 thể đột biến: Thể 1 (TTT → AAA → Lys); Thể 2 (ATC → UAG → STOP); Thể 3 (TCC → AGG → Arg); Thể 4 (TGC → ACG → Thr). Cho biết thể đột biến số mấy là đột biến vô nghĩa?",
+      "ans": [
+        "2"
+      ],
+      "exp": "Đột biến vô nghĩa là đột biến biến codon mã hóa amino acid thành codon kết thúc (STOP) → Thể đột biến số 2 (UAG → STOP)."
+    },
+    {
+      "id": "cd2_d3_sa2",
+      "exam": "Đề 03",
+      "q": "Gene B có 600 Guanine và có tổng số liên kết hydrogen là 2600, bị đột biến thay thế một cặp nucleotide này bằng một cặp nucleotide khác tạo thành gene b. Gene b nhiều hơn gene B một liên kết hydrogen. Tổng số nucleotide của gene b là bao nhiêu?",
+      "ans": [
+        "2000"
+      ],
+      "exp": "Ở gene B: 2A + 3G = 2600, với G = 600 → 2A = 800 → A = 400 → N<sub>B</sub> = 2A + 2G = 2000. Đột biến thay thế cặp nucleotide không làm thay đổi tổng số nucleotide nên N<sub>b</sub> = 2000."
+    },
+    {
+      "id": "cd2_d3_sa3",
+      "exam": "Đề 03",
+      "q": "Trong sơ đồ quy trình tạo động vật biến đổi gene ở cừu: lấy trứng kết hợp tinh trùng tạo hợp tử [2], tiêm gene ngoại lai [1] tạo hợp tử chuyển gene [3], nuôi thành phôi [4], cấy phôi vào cừu mang thai hộ [5] để sinh ra cừu con [6]. Con cừu số bao nhiêu trong cơ thể nó có chứa gene ngoại lai?",
+      "ans": [
+        "6"
+      ],
+      "exp": "Con cừu con số 6 phát triển từ phôi mang gene chuyển [4] nên toàn bộ tế bào cơ thể nó chứa gene ngoại lai (cừu số 5 chỉ mang thai hộ)."
+    },
+    {
+      "id": "cd2_d3_sa4",
+      "exam": "Đề 03",
+      "q": "Trong các mức cấu trúc siêu hiển vi của nhiễm sắc thể điển hình ở sinh vật nhân thực (theo SGK GDPT 2018), sợi cơ bản có đường kính khoảng bao nhiêu nm?",
+      "ans": [
+        "10",
+        "11"
+      ],
+      "exp": "Theo SGK Sinh 12 GDPT 2018 (KNTT), chuỗi nucleosome (sợi cơ bản) có đường kính khoảng 10 nm (chương trình cũ ghi 11 nm)."
+    },
+    {
+      "id": "cd2_d3_sa5",
+      "exam": "Đề 03",
+      "q": "Cho các dạng đột biến cấu trúc NST: đảo đoạn, mất đoạn, lặp đoạn và chuyển đoạn trên cùng một NST. Có bao nhiêu dạng đột biến kể trên không làm thay đổi số lượng và thành phần gene trên một NST?",
+      "ans": [
+        "2"
+      ],
+      "exp": "Có 2 dạng là đảo đoạn và chuyển đoạn trên cùng một NST (chỉ thay đổi vị trí sắp xếp gene trên chính NST đó). Mất đoạn làm giảm, lặp đoạn làm tăng số lượng bản sao gene."
+    },
+    {
+      "id": "cd2_d3_sa6",
+      "exam": "Đề 03",
+      "q": "Xét cơ chế hình thành 4 hợp tử từ giao tử đực và giao tử cái: Hợp tử 1 (n × n); Hợp tử 2 ((n − 1) × n); Hợp tử 3 ((n + 1) × n); Hợp tử 4 ((n + 1) × (n + 1)). Hợp tử hình số mấy sẽ hình thành thể ba nhiễm?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Thể ba nhiễm có bộ NST 2n + 1, được tạo thành từ sự kết hợp giữa giao tử (n + 1) và giao tử bình thường (n) → Hợp tử số 3."
+    }
+  ]
+}

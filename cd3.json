@@ -1,0 +1,1228 @@
+{
+  "topicId": "cd3",
+  "topicName": "Chủ đề 3: Các quy luật di truyền & Di truyền học người (Bài 8-9-10-11-13)",
+  "shortName": "Chủ đề 3",
+  "mc": [
+    {
+      "id": "cd3_d1_mc1",
+      "exam": "Đề 01",
+      "q": "Trong thí nghiệm lai một cặp tính trạng của Mendel, khi lai hai dòng thuần khác nhau về một cặp tính trạng tương phản, F<sub>1</sub> có kiểu hình",
+      "options": [
+        "đồng tính về tính trạng trội.",
+        "phân li 1 trội : 1 lặn.",
+        "phân li 3 trội : 1 lặn.",
+        "đồng tính về tính trạng lặn."
+      ],
+      "ans": 0,
+      "exp": "P thuần chủng AA × aa cho F<sub>1</sub> có 100% kiểu gene Aa, biểu hiện đồng tính về tính trạng trội."
+    },
+    {
+      "id": "cd3_d1_mc2",
+      "exam": "Đề 01",
+      "q": "Theo quy luật phân li của Mendel, trong quá trình phát sinh giao tử, mỗi nhân tố di truyền trong cặp",
+      "options": [
+        "luôn nằm trên cùng một NST.",
+        "phân li đồng đều về các giao tử.",
+        "kết hợp với tất cả các nhân tố khác.",
+        "luôn biểu hiện thành kiểu hình."
+      ],
+      "ans": 1,
+      "exp": "Nội dung quy luật phân li: mỗi nhân tố di truyền (allele) trong cặp phân li đồng đều về các giao tử nên mỗi giao tử chỉ chứa một allele của cặp."
+    },
+    {
+      "id": "cd3_d1_mc3",
+      "exam": "Đề 01",
+      "q": "Phép lai nào sau đây có thể được sử dụng để xác định kiểu gene của một cá thể có kiểu hình trội?",
+      "options": [
+        "AA × AA.",
+        "AA × Aa.",
+        "Aa × Aa.",
+        "A_ × aa."
+      ],
+      "ans": 3,
+      "exp": "Lai phân tích (cho cá thể mang kiểu hình trội A_ lai với cá thể mang kiểu hình lặn aa) dùng để xác định kiểu gene của cá thể trội là đồng hợp hay dị hợp."
+    },
+    {
+      "id": "cd3_d1_mc4",
+      "exam": "Đề 01",
+      "q": "Ở một loài, allele A quy định hoa đỏ trội hoàn toàn so với allele a quy định hoa trắng. Cho cây hoa đỏ chưa biết kiểu gene lai với cây hoa trắng, đời con thu được 50% hoa đỏ và 50% hoa trắng. Kiểu gene của cây hoa đỏ là",
+      "options": [
+        "AA.",
+        "aa.",
+        "Aa.",
+        "Không xác định được."
+      ],
+      "ans": 2,
+      "exp": "Phép lai phân tích cho tỉ lệ 1 đỏ : 1 trắng (50% : 50%) chứng tỏ cây hoa đỏ tạo 2 loại giao tử A và a → kiểu gene là Aa."
+    },
+    {
+      "id": "cd3_d1_mc5",
+      "exam": "Đề 01",
+      "q": "Ở một loài, A quy định thân cao trội hoàn toàn so với a; B quy định hoa đỏ trội hoàn toàn so với b. Hai gene phân li độc lập. Phép lai AaBb × AaBb tạo đời con có kiểu hình thân thấp, hoa trắng với tỉ lệ",
+      "options": [
+        "1/16.",
+        "3/16.",
+        "1/8.",
+        "9/16."
+      ],
+      "ans": 0,
+      "exp": "Phân li độc lập: tỉ lệ aabb = (1/4 aa) × (1/4 bb) = 1/16."
+    },
+    {
+      "id": "cd3_d1_mc6",
+      "exam": "Đề 01",
+      "q": "Ở người, giới tính nam thường có cặp NST giới tính",
+      "options": [
+        "XX.",
+        "XO.",
+        "XY.",
+        "YY."
+      ],
+      "ans": 2,
+      "exp": "Ở người, nam giới là giới dị giao tử có cặp NST giới tính XY; nữ giới là XX."
+    },
+    {
+      "id": "cd3_d1_mc7",
+      "exam": "Đề 01",
+      "q": "Tính trạng do gene nằm trên NST X quy định được gọi là",
+      "options": [
+        "tính trạng liên kết với giới tính.",
+        "tính trạng đa gene.",
+        "tính trạng ngoài nhân.",
+        "tính trạng tương tác gene."
+      ],
+      "ans": 0,
+      "exp": "Các tính trạng do gene nằm trên NST giới tính (X hoặc Y) quy định gọi là tính trạng liên kết với giới tính."
+    },
+    {
+      "id": "cd3_d1_mc8",
+      "exam": "Đề 01",
+      "q": "Một người mẹ có kiểu gene X<sup>A</sup>X<sup>a</sup>, người bố X<sup>A</sup>Y. Xác suất sinh con trai mắc bệnh do allele lặn a trên X quy định là",
+      "options": [
+        "0%.",
+        "25%.",
+        "50%.",
+        "75%."
+      ],
+      "ans": 1,
+      "exp": "X<sup>A</sup>X<sup>a</sup> × X<sup>A</sup>Y → 1/4 X<sup>A</sup>X<sup>A</sup> : 1/4 X<sup>A</sup>X<sup>a</sup> : 1/4 X<sup>A</sup>Y : 1/4 X<sup>a</sup>Y. Con trai mắc bệnh (X<sup>a</sup>Y) chiếm 1/4 = 25%."
+    },
+    {
+      "id": "cd3_d1_mc9",
+      "exam": "Đề 01",
+      "q": "Bệnh mù màu đỏ - lục ở người do allele lặn nằm trên NST X quy định. Một phụ nữ bình thường mang allele bệnh kết hôn với một người đàn ông bình thường. Xác suất sinh một người con trai mắc bệnh là",
+      "options": [
+        "1/2.",
+        "1/4.",
+        "3/4.",
+        "1/8."
+      ],
+      "ans": 1,
+      "exp": "P: X<sup>A</sup>X<sup>a</sup> × X<sup>A</sup>Y → xác suất sinh con trai mắc bệnh (X<sup>a</sup>Y) là 1/2 (giao tử X<sup>a</sup>) × 1/2 (giao tử Y) = 1/4."
+    },
+    {
+      "id": "cd3_d1_mc10",
+      "exam": "Đề 01",
+      "q": "Một người phụ nữ bình thường có bố mắc bệnh mù màu, mẹ bình thường không mang allele bệnh. Người phụ nữ kết hôn với người đàn ông bình thường. Xác suất sinh con mắc bệnh mù màu là",
+      "options": [
+        "1/4.",
+        "1/2.",
+        "1/8.",
+        "0%."
+      ],
+      "ans": 0,
+      "exp": "Bố mù màu (X<sup>a</sup>Y) truyền X<sup>a</sup>, mẹ X<sup>A</sup>X<sup>A</sup> truyền X<sup>A</sup> → người phụ nữ có kiểu gene X<sup>A</sup>X<sup>a</sup>. Kết hôn với chồng bình thường X<sup>A</sup>Y → con mắc bệnh (X<sup>a</sup>Y) chiếm 1/4."
+    },
+    {
+      "id": "cd3_d1_mc11",
+      "exam": "Đề 01",
+      "q": "Hai gene được gọi là liên kết hoàn toàn khi",
+      "options": [
+        "nằm trên các NST khác nhau.",
+        "luôn có tần số hoán vị gene bằng 50%.",
+        "nằm trên cùng một NST và không xảy ra hoán vị giữa chúng.",
+        "luôn phân li độc lập."
+      ],
+      "ans": 2,
+      "exp": "Liên kết gene hoàn toàn xảy ra khi các gene nằm trên cùng một NST và di truyền cùng nhau (không có trao đổi chéo giữa chúng)."
+    },
+    {
+      "id": "cd3_d1_mc12",
+      "exam": "Đề 01",
+      "q": "Tần số hoán vị gene giữa hai gene trên cùng một NST",
+      "options": [
+        "luôn bằng 100%.",
+        "không vượt quá 50%.",
+        "luôn bằng 25%.",
+        "luôn bằng 0%."
+      ],
+      "ans": 1,
+      "exp": "Vì trao đổi chéo chỉ xảy ra giữa 2 trong 4 chromatid của cặp NST kép tương đồng nên tần số hoán vị gene tối đa là 50% (f ≤ 50%)."
+    },
+    {
+      "id": "cd3_d1_mc13",
+      "exam": "Đề 01",
+      "q": "Một cơ thể có kiểu gene AB/ab. Nếu hai gene liên kết hoàn toàn thì loại giao tử được tạo ra là",
+      "options": [
+        "AB và ab.",
+        "AB, Ab, aB và ab.",
+        "Ab và aB.",
+        "chỉ AB."
+      ],
+      "ans": 0,
+      "exp": "Liên kết hoàn toàn không tạo giao tử hoán vị nên cơ thể AB/ab chỉ tạo 2 loại giao tử liên kết là AB và ab (tỉ lệ 1 : 1)."
+    },
+    {
+      "id": "cd3_d1_mc14",
+      "exam": "Đề 01",
+      "q": "Một cơ thể có kiểu gene AB/ab, tần số hoán vị gene là 20%. Tỉ lệ giao tử Ab được tạo ra là",
+      "options": [
+        "40%.",
+        "20%.",
+        "10%.",
+        "80%."
+      ],
+      "ans": 2,
+      "exp": "Ở cơ thể AB/ab, giao tử Ab là giao tử hoán vị nên có tỉ lệ = f / 2 = 20% / 2 = 10%."
+    },
+    {
+      "id": "cd3_d1_mc15",
+      "exam": "Đề 01",
+      "q": "Cho phép lai ♂ AB/ab × ♀ ab/ab. Biết hai gene liên kết và tần số hoán vị gene ở con đực là 20%. Tỉ lệ đời con có kiểu gene Ab/ab là",
+      "options": [
+        "10%.",
+        "20%.",
+        "40%.",
+        "80%."
+      ],
+      "ans": 0,
+      "exp": "Con đực AB/ab (f = 20%) tạo giao tử Ab = 10%; con cái ab/ab tạo 100% giao tử ab → đời con Ab/ab chiếm 10% × 1 = 10%."
+    },
+    {
+      "id": "cd3_d1_mc16",
+      "exam": "Đề 01",
+      "q": "Phương pháp thường được sử dụng để nghiên cứu sự di truyền của một tính trạng trong gia đình người là",
+      "options": [
+        "phương pháp lai phân tích.",
+        "phương pháp phả hệ.",
+        "phương pháp gây đột biến.",
+        "phương pháp nuôi cấy mô."
+      ],
+      "ans": 1,
+      "exp": "Nghiên cứu phả hệ theo dõi sự di truyền của tính trạng qua nhiều thế hệ trong một dòng họ giúp xác định quy luật di truyền ở người."
+    },
+    {
+      "id": "cd3_d1_mc17",
+      "exam": "Đề 01",
+      "q": "Một bệnh di truyền do allele trội trên NST thường quy định. Người mắc bệnh có thể có kiểu gene",
+      "options": [
+        "chỉ AA.",
+        "chỉ aa.",
+        "AA hoặc Aa.",
+        "chỉ Aa."
+      ],
+      "ans": 2,
+      "exp": "Allele trội A gây bệnh biểu hiện cả ở trạng thái đồng hợp trội (AA) lẫn dị hợp (Aa)."
+    },
+    {
+      "id": "cd3_d1_mc18",
+      "exam": "Đề 01",
+      "q": "Một cặp vợ chồng đều bình thường nhưng mỗi người đều có mẹ mắc một bệnh di truyền do allele lặn trên NST thường quy định. Biết bố của cả hai người đều không mang allele bệnh. Xác suất để họ sinh một con mắc bệnh là",
+      "options": [
+        "1/16.",
+        "1/4.",
+        "1/8.",
+        "1/2."
+      ],
+      "ans": 1,
+      "exp": "Mẹ mắc bệnh (aa) luôn truyền allele a, bố không mang bệnh (AA) truyền A → cả vợ và chồng chắc chắn có kiểu gene Aa. Phép lai Aa × Aa cho xác suất sinh con mắc bệnh (aa) là 1/4."
+    },
+    {
+      "id": "cd3_d2_mc1",
+      "exam": "Đề 02",
+      "q": "Phát biểu nào sau đây về cơ sở tế bào học của quy luật phân li độc lập là không đúng?",
+      "options": [
+        "Hai allele của một gene quy định tính trạng với kiểu hình tương phản.",
+        "Hai gene quy định hai tính trạng nằm trên cùng một cặp nhiễm sắc thể tương đồng.",
+        "Khi cơ thể F1 giảm phân, các cặp nhiễm sắc thể tương đồng phân li độc lập với nhau.",
+        "Sự kết hợp ngẫu nhiên với xác suất như nhau giữa các giao tử trong thụ tinh tạo nên tỉ lệ phân li ở thế hệ F2."
+      ],
+      "ans": 1,
+      "exp": "Điều kiện cốt lõi của quy luật phân li độc lập là các cặp gene phải nằm trên các cặp NST tương đồng KHÁC NHAU (nằm trên cùng 1 cặp NST là liên kết gene)."
+    },
+    {
+      "id": "cd3_d2_mc2",
+      "exam": "Đề 02",
+      "q": "Khi lai hai cây hoa mõm chó (Antirrhinum majus L.) thuần chủng có hoa màu đỏ và màu trắng, thu được F<sub>1</sub> gồm toàn cây có hoa màu hồng. Cho F<sub>1</sub> tự thụ phấn thu được F<sub>2</sub> có tỉ lệ phân li kiểu hình là",
+      "options": [
+        "3 : 1.",
+        "1 : 1 : 1 : 1.",
+        "1 : 2 : 1.",
+        "9 : 3 : 3 : 1."
+      ],
+      "ans": 2,
+      "exp": "Đây là hiện tượng trội không hoàn toàn: F<sub>1</sub> (Aa hồng) tự thụ phấn cho F<sub>2</sub>: 1 AA (đỏ) : 2 Aa (hồng) : 1 aa (trắng)."
+    },
+    {
+      "id": "cd3_d2_mc3",
+      "exam": "Đề 02",
+      "q": "Theo lí thuyết, phép lai nào sau đây cho đời con chỉ có kiểu gene đồng hợp tử trội?",
+      "options": [
+        "AA × Aa.",
+        "Aa × Aa.",
+        "Aa × aa.",
+        "AA × AA."
+      ],
+      "ans": 3,
+      "exp": "Phép lai AA × AA tạo ra 100% đời con mang kiểu gene đồng hợp trội AA."
+    },
+    {
+      "id": "cd3_d2_mc4",
+      "exam": "Đề 02",
+      "q": "Cho các cây hoa đỏ (P) có kiểu gene AaBb tự thụ phấn thu được F<sub>1</sub> có tỉ lệ kiểu hình 9 cây hoa đỏ : 7 cây hoa trắng. Theo lí thuyết, trong số các cây hoa trắng ở F<sub>1</sub>, tỉ lệ cây thuần chủng là",
+      "options": [
+        "3/7.",
+        "3/16.",
+        "2/7.",
+        "7/16."
+      ],
+      "ans": 0,
+      "exp": "Hoa trắng chiếm 7/16 (3 A_bb + 3 aaB_ + 1 aabb), trong đó hoa trắng thuần chủng gồm 1/16 AAbb + 1/16 aaBB + 1/16 aabb = 3/16. Chia cho mẫu số hoa trắng (7/16) được 3/7."
+    },
+    {
+      "id": "cd3_d2_mc5",
+      "exam": "Đề 02",
+      "q": "Thực chất hiện tượng tương tác giữa các gene không allele là",
+      "options": [
+        "sản phẩm của các gene không allele tương tác nhau xác định một kiểu hình.",
+        "nhiều gene allele cùng xác định một kiểu hình.",
+        "các gene không allele tương tác trực tiếp nhau xác định một kiểu hình.",
+        "gene này làm biến đổi gene không allele khác khi hình thành tính trạng."
+      ],
+      "ans": 0,
+      "exp": "Các gene không trực tiếp tương tác với nhau mà chính sản phẩm (protein/enzyme) của các gene không allele tương tác với nhau trong con đường chuyển hóa để quy định kiểu hình."
+    },
+    {
+      "id": "cd3_d2_mc6",
+      "exam": "Đề 02",
+      "q": "Nhiễm sắc thể giới tính là loại NST",
+      "options": [
+        "Không mang gene.",
+        "Mang gene quy định giới tính và có thể mang cả gene quy định tính trạng thường.",
+        "Chỉ mang gene quy định giới tính.",
+        "Luôn tồn tại thành cặp trong tế bào của cơ thể đa bào."
+      ],
+      "ans": 1,
+      "exp": "Ngoài gene quy định giới tính, NST giới tính (đặc biệt là NST X) còn mang nhiều gene quy định tính trạng thường (như màu mắt, đông máu, phân biệt màu sắc...)."
+    },
+    {
+      "id": "cd3_d2_mc7",
+      "exam": "Đề 02",
+      "q": "Ở ruồi giấm, allele A quy định mắt đỏ, allele a quy định mắt trắng; gene này nằm trên vùng không tương đồng của nhiễm sắc thể X. Ruồi cái mắt đỏ có kiểu gene là",
+      "options": [
+        "X<sup>a</sup>Y.",
+        "X<sup>a</sup>X<sup>a</sup>.",
+        "X<sup>A</sup>Y.",
+        "X<sup>A</sup>X<sup>A</sup>."
+      ],
+      "ans": 3,
+      "exp": "Ruồi cái có cặp NST XX; mắt đỏ mang ít nhất 1 allele A (X<sup>A</sup>X<sup>A</sup> hoặc X<sup>A</sup>X<sup>a</sup>). Trong 4 phương án chỉ có X<sup>A</sup>X<sup>A</sup> đúng."
+    },
+    {
+      "id": "cd3_d2_mc8",
+      "exam": "Đề 02",
+      "q": "Quá trình giảm phân bình thường của cơ thể có kiểu gene X<sup>A</sup>Y tạo ra tối đa bao nhiêu loại giao tử?",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "ans": 1,
+      "exp": "Cơ thể X<sup>A</sup>Y giảm phân bình thường tạo tối đa 2 loại giao tử là X<sup>A</sup> và Y."
+    },
+    {
+      "id": "cd3_d2_mc9",
+      "exam": "Đề 02",
+      "q": "Nhiễm sắc thể giới tính không có đặc điểm nào sau đây?",
+      "options": [
+        "Có gene quy định tính trạng thuộc giới tính.",
+        "Có gene quy định tính trạng không thuộc giới tính.",
+        "Luôn tồn tại thành từng cặp tương đồng.",
+        "Có đoạn tương đồng và đoạn không tương đồng."
+      ],
+      "ans": 2,
+      "exp": "NST giới tính không luôn tồn tại thành cặp tương đồng (ở giới dị giao tử XY hoặc ZW chúng không tương đồng hoàn toàn; ở châu chấu đực XO chỉ có 1 chiếc)."
+    },
+    {
+      "id": "cd3_d2_mc10",
+      "exam": "Đề 02",
+      "q": "Sự di truyền của các tính trạng chỉ do gene nằm trên nhiễm sắc thể Y quy định có đặc điểm gì?",
+      "options": [
+        "Chỉ di truyền ở giới dị giao tử.",
+        "Chỉ di truyền ở giới đực.",
+        "Chỉ di truyền ở giới cái.",
+        "Chỉ di truyền ở giới đồng giao tử."
+      ],
+      "ans": 0,
+      "exp": "Gene nằm trên vùng không tương đồng của NST Y di truyền thẳng và chỉ biểu hiện ở giới mang NST Y — tức là giới dị giao tử (đực XY ở thú/người/ruồi giấm; hoặc cái ở cách kí hiệu cũ của chim/bướm)."
+    },
+    {
+      "id": "cd3_d2_mc11",
+      "exam": "Đề 02",
+      "q": "Một loài thực vật, xét 2 cặp gene B, b và D, d trên cùng một cặp NST. Theo lí thuyết, cách viết kiểu gene nào sau đây đúng?",
+      "options": [
+        "Bb/Dd",
+        "BB/Dd",
+        "Bb/DD",
+        "BD/bd"
+      ],
+      "ans": 3,
+      "exp": "Mỗi chiếc NST trong cặp tương đồng mang 1 allele của mỗi locus (B hoặc b đi cùng D hoặc d), nên cách viết chuẩn là BD/bd."
+    },
+    {
+      "id": "cd3_d2_mc12",
+      "exam": "Đề 02",
+      "q": "Ở ruồi giấm, allele A quy định thân xám là trội hoàn toàn so với allele a quy định thân đen; allele B quy định cánh dài là trội hoàn toàn so với allele b quy định cánh cụt. Kiểu gene nào sau đây quy định kiểu hình thân xám, cánh cụt?",
+      "options": [
+        "aB/aB.",
+        "Ab/Ab.",
+        "AB/AB.",
+        "ab/ab."
+      ],
+      "ans": 1,
+      "exp": "Thân xám (A_), cánh cụt (bb) tương ứng với kiểu gene Ab/Ab."
+    },
+    {
+      "id": "cd3_d2_mc13",
+      "exam": "Đề 02",
+      "q": "Trong thí nghiệm lập bản đồ gene ở ruồi giấm Drosophila, tần số tái tổ hợp (%) giữa 4 gene a, b, c, d là: a–b = 11%, a–c = 4%, b–c = 7%, a–d = 21%, b–d = 10%, c–d = 17%. Thứ tự sắp xếp của các gene trên bản đồ di truyền nhiễm sắc thể là",
+      "options": [
+        "c – b – d – a.",
+        "a – b – c – d.",
+        "a – c – b – d.",
+        "d – b – a – c."
+      ],
+      "ans": 2,
+      "exp": "Ta thấy ac + cb = 4 + 7 = 11 = ab; cb + bd = 7 + 10 = 17 = cd; ac + cb + bd = 4 + 7 + 10 = 21 = ad → thứ tự chuẩn là a – c – b – d."
+    },
+    {
+      "id": "cd3_d2_mc14",
+      "exam": "Đề 02",
+      "q": "Phát biểu nào dưới đây về quy luật hoán vị gene là không đúng?",
+      "options": [
+        "Làm xuất hiện các tổ hợp gene mới từ sự đổi chỗ giữa các allele nằm trên các NST khác nhau của cặp tương đồng.",
+        "Trên cùng một NST, các gene nằm càng xa nhau thì tần số hoán vị gene càng bé và ngược lại.",
+        "Do xu hướng chủ yếu của các gene là liên kết nên trong giảm phân tần số hoán vị gene không vượt quá 50%.",
+        "Cơ sở tế bào học của quy luật hoán vị gene là hiện tượng trao đổi chéo giữa các chromatid của cặp NST tương đồng xảy ra trong quá trình giảm phân I."
+      ],
+      "ans": 1,
+      "exp": "Trên cùng một NST, các gene nằm càng xa nhau thì xác suất xảy ra trao đổi chéo giữa chúng càng lớn → tần số hoán vị gene càng LỚN (không phải càng bé)."
+    },
+    {
+      "id": "cd3_d2_mc15",
+      "exam": "Đề 02",
+      "q": "Quá trình giảm phân ở cơ thể có kiểu gene AB/ab đã xảy ra hoán vị gene với tần số 30%. Theo lí thuyết, tỉ lệ giao tử nào sau đây đúng?",
+      "options": [
+        "AB = ab = 35%.",
+        "AB = ab = 15%.",
+        "Ab = aB = 20%.",
+        "Ab = aB = 30%."
+      ],
+      "ans": 0,
+      "exp": "Với f = 30%: giao tử hoán vị Ab = aB = f/2 = 15%; giao tử liên kết AB = ab = (100% − 30%)/2 = 35%."
+    },
+    {
+      "id": "cd3_d2_mc16",
+      "exam": "Đề 02",
+      "q": "Liệu pháp gene là",
+      "options": [
+        "phương pháp chữa trị các bệnh di truyền bằng cách phục hồi các chức năng của các gene bị đột biến.",
+        "phương pháp chữa trị bệnh bằng cách thay thế các gene đột biến gây bệnh trong cơ thể người bằng các gene bình thường.",
+        "phương pháp chữa trị các bệnh di truyền bằng cách loại bỏ các gene bị đột biến gây bệnh ra khỏi tế bào.",
+        "phương pháp chữa trị các bệnh di truyền bằng cách đưa vào cơ thể người bệnh loại thuốc đặc biệt nhằm làm bất hoạt các gene gây bệnh."
+      ],
+      "ans": 1,
+      "exp": "Liệu pháp gene là kĩ thuật chữa trị bệnh di truyền bằng cách thay thế các gene đột biến gây bệnh trong cơ thể người bằng các gene bình thường (gene lành)."
+    },
+    {
+      "id": "cd3_d2_mc17",
+      "exam": "Đề 02",
+      "q": "Ở người, tóc xoăn là trội hoàn toàn so với tóc thẳng. Một gia đình có bố, mẹ đều tóc xoăn sinh ra hai con gồm 1 con trai tóc thẳng và 1 con gái tóc xoăn. Với quy ước vuông/tròn trắng = nam/nữ tóc xoăn, vuông/tròn đen = nam/nữ tóc thẳng, sơ đồ phả hệ nào đúng?",
+      "options": [
+        "A: Bố □ trắng – Mẹ ○ trắng → nhánh sinh 2 con gồm trai ■ đen và gái ○ trắng.",
+        "B: Bố □ trắng – Mẹ ○ trắng → nhánh sinh 2 con gồm trai □ trắng và gái ● đen.",
+        "C: Bố □ trắng – Mẹ ● đen → nhánh sinh 2 con gồm trai □ trắng và gái ● đen.",
+        "D: Bố □ trắng – Mẹ ○ trắng → sinh con trai ■ đen kết hôn với nữ ○ trắng."
+      ],
+      "ans": 0,
+      "exp": "Bố mẹ đều tóc xoăn (trắng) sinh 2 anh em ruột (chung nhánh phả hệ) gồm 1 con trai tóc thẳng (vuông đen) và 1 con gái tóc xoăn (tròn trắng) → Phả hệ A đúng."
+    },
+    {
+      "id": "cd3_d2_mc18",
+      "exam": "Đề 02",
+      "q": "Ở người, bệnh máu khó đông và bệnh mù màu đỏ - xanh lục do hai gene lặn (a, b) nằm trên nhiễm sắc thể X, không có allele tương ứng trên Y quy định, biết có xảy ra hoán vị gene. Một phụ nữ bị bệnh mù màu đỏ - xanh lục và không bị bệnh máu khó đông lấy chồng bị bệnh máu khó đông và không bị bệnh mù màu đỏ - xanh lục. Phát biểu nào sau đây là đúng về những đứa con của cặp vợ chồng trên?",
+      "options": [
+        "Tất cả con trai của họ đều mắc bệnh mù màu đỏ - xanh lục.",
+        "Tất cả con trai của họ đều mắc bệnh máu khó đông.",
+        "Tất cả con gái của họ đều mắc bệnh mù màu đỏ - xanh lục.",
+        "Tất cả con gái của họ đều mắc bệnh máu khó đông."
+      ],
+      "ans": 0,
+      "exp": "Mẹ bị mù màu nên cả 2 NST X của mẹ đều mang allele lặn b (X<sup>Ab</sup>X<sup>Ab</sup> hoặc X<sup>Ab</sup>X<sup>ab</sup>). Dù có hoán vị gene hay không, mọi giao tử X của mẹ đều mang b → 100% con trai (nhận X từ mẹ và Y từ bố) đều mắc bệnh mù màu đỏ - xanh lục."
+    },
+    {
+      "id": "cd3_d3_mc1",
+      "exam": "Đề 03",
+      "q": "Ở một loài thực vật, allele A quy định hoa đỏ, allele a quy định hoa vàng. Tỉ lệ kiểu hình 1 : 1 thu được từ phép lai nào sau đây?",
+      "options": [
+        "Aa × aa.",
+        "Aa × Aa.",
+        "AA × Aa.",
+        "AA × aa."
+      ],
+      "ans": 0,
+      "exp": "Aa × aa → 1 Aa (hoa đỏ) : 1 aa (hoa vàng), tỉ lệ kiểu hình 1 : 1."
+    },
+    {
+      "id": "cd3_d3_mc2",
+      "exam": "Đề 03",
+      "q": "Ở người, kiểu tóc do 1 gene gồm 2 allele (A, a) nằm trên NST thường. Một cặp vợ chồng tóc xoăn, họ sinh lần thứ nhất được 1 trai tóc xoăn và lần thứ hai được 1 gái tóc thẳng. Cặp vợ chồng này có kiểu gene là",
+      "options": [
+        "AA × Aa.",
+        "AA × AA.",
+        "Aa × Aa.",
+        "AA × aa."
+      ],
+      "ans": 2,
+      "exp": "Bố mẹ tóc xoăn sinh con gái tóc thẳng (aa) → tóc xoăn trội (A), tóc thẳng lặn (a) và cả bố mẹ đều phải mang allele a → kiểu gene Aa × Aa."
+    },
+    {
+      "id": "cd3_d3_mc3",
+      "exam": "Đề 03",
+      "q": "Đối tượng nghiên cứu của Mendel là",
+      "options": [
+        "đậu Hà Lan.",
+        "ruồi giấm.",
+        "hoa phấn.",
+        "vi khuẩn E. coli."
+      ],
+      "ans": 0,
+      "exp": "Mendel tiến hành các thí nghiệm lai trên đối tượng đậu Hà Lan (Pisum sativum)."
+    },
+    {
+      "id": "cd3_d3_mc4",
+      "exam": "Đề 03",
+      "q": "Cho các bước: (1) Tiến hành thí nghiệm minh chứng giả thuyết; (2) Dùng thống kê toán học phân tích số liệu F2 và đưa ra giả thuyết; (3) Chọn các dòng thuần chủng bằng cách tự thụ phấn qua nhiều thế hệ; (4) Lai hai dòng thuần chủng khác nhau về cặp tính trạng tương phản tạo F1; (5) Cho F1 tự thụ phấn tạo F2. Thứ tự các bước nghiên cứu tìm ra quy luật phân li của Mendel là",
+      "options": [
+        "3 → 5 → 4 → 2 → 1.",
+        "4 → 3 → 5 → 2 → 1.",
+        "3 → 4 → 5 → 2 → 1.",
+        "5 → 4 → 3 → 2 → 1."
+      ],
+      "ans": 2,
+      "exp": "Trình tự phương pháp lai và phân tích cơ thể lai của Mendel: Tạo dòng thuần (3) → Lai P tạo F1 (4) → F1 tự thụ tạo F2 (5) → Thống kê, nêu giả thuyết (2) → Lai phân tích kiểm chứng giả thuyết (1)."
+    },
+    {
+      "id": "cd3_d3_mc5",
+      "exam": "Đề 03",
+      "q": "Ở chó tha mồi Labrador, màu sắc của lông được quy định bởi hai cặp gene không allele nằm trên hai cặp NST tương đồng khác nhau. Khi có mặt hai allele trội biểu hiện kiểu hình màu đen, khi thiếu một trong hai allele trội biểu hiện kiểu hình màu nâu, thiếu cả hai allele trội sẽ có kiểu hình màu vàng. Chó tha mồi Labrador có kiểu hình màu nâu sẽ có kiểu gene",
+      "options": [
+        "AaBb, AAbb, Aabb, aabb.",
+        "AAbb, Aabb, aaBB, aaBb.",
+        "AAbb, aaBB, AABB, aabb.",
+        "Aabb, AaBb, aabb, AABb."
+      ],
+      "ans": 1,
+      "exp": "Thiếu một trong hai allele trội (chỉ có A_bb hoặc chỉ có aaB_) gồm 4 kiểu gene: AAbb, Aabb, aaBB, aaBb."
+    },
+    {
+      "id": "cd3_d3_mc6",
+      "exam": "Đề 03",
+      "q": "Cặp NST giới tính và sự xác định giới tính ở cá, bướm, chim được xác định",
+      "options": [
+        "con cái ZW, con đực ZZ.",
+        "con cái ZZ, con đực ZW.",
+        "con cái XO, con đực XX.",
+        "con cái XX, con đực XO."
+      ],
+      "ans": 0,
+      "exp": "Ở chim, bướm và một số loài cá, bò sát: con cái là giới dị giao tử (ZW), con đực là giới đồng giao tử (ZZ)."
+    },
+    {
+      "id": "cd3_d3_mc7",
+      "exam": "Đề 03",
+      "q": "Năm 1910, Thomas Hunt Morgan đã phát hiện ra quy luật di truyền liên kết với giới tính khi sử dụng phương pháp",
+      "options": [
+        "lai thuận.",
+        "lai nghịch.",
+        "giao phối gần.",
+        "lai thuận nghịch."
+      ],
+      "ans": 3,
+      "exp": "Morgan thực hiện phép lai thuận nghịch về màu mắt ruồi giấm, nhận thấy kết quả khác nhau giữa hai phép lai và tính trạng phân bố không đều ở hai giới."
+    },
+    {
+      "id": "cd3_d3_mc8",
+      "exam": "Đề 03",
+      "q": "Sự di truyền liên kết giới tính là",
+      "options": [
+        "sự di truyền của tính trạng do gene nằm trên NST giới tính X.",
+        "sự di truyền của tính trạng do gene nằm trên NST giới tính Y.",
+        "sự di truyền của tính trạng do gene nằm trên NST giới tính X và Y.",
+        "sự di truyền của tính trạng do gene nằm trên NST giới tính X hoặc Y hoặc cả XY."
+      ],
+      "ans": 3,
+      "exp": "Di truyền liên kết với giới tính bao gồm các gene nằm trên vùng không tương đồng của X, vùng không tương đồng của Y và vùng tương đồng của cả X và Y."
+    },
+    {
+      "id": "cd3_d3_mc9",
+      "exam": "Đề 03",
+      "q": "Ở người, bệnh mù màu đỏ - lục do đột biến gene lặn nằm trên nhiễm sắc thể giới tính X gây ra. Xét bố mù màu mẹ bình thường và sinh ra người con trai bị mù màu thì đã nhận allele lặn từ",
+      "options": [
+        "bố.",
+        "mẹ.",
+        "ông nội.",
+        "bà nội."
+      ],
+      "ans": 1,
+      "exp": "Con trai bị bệnh có kiểu gene X<sup>a</sup>Y: nhận NST Y từ bố và bắt buộc nhận NST X<sup>a</sup> mang allele lặn gây bệnh từ mẹ."
+    },
+    {
+      "id": "cd3_d3_mc10",
+      "exam": "Đề 03",
+      "q": "Ở người bệnh máu khó đông do gene lặn (h) liên kết với giới tính gây ra. Kiểu gene của bố mẹ phải như thế nào để các con sinh ra với tỉ lệ 3 bình thường : 1 máu khó đông là con trai?",
+      "options": [
+        "X<sup>H</sup>X<sup>H</sup> × X<sup>h</sup>Y.",
+        "X<sup>H</sup>X<sup>h</sup> × X<sup>H</sup>Y.",
+        "X<sup>H</sup>X<sup>h</sup> × X<sup>h</sup>Y.",
+        "X<sup>H</sup>X<sup>H</sup> × X<sup>H</sup>Y."
+      ],
+      "ans": 1,
+      "exp": "Phép lai X<sup>H</sup>X<sup>h</sup> × X<sup>H</sup>Y cho F<sub>1</sub>: 1/4 X<sup>H</sup>X<sup>H</sup> : 1/4 X<sup>H</sup>X<sup>h</sup> : 1/4 X<sup>H</sup>Y : 1/4 X<sup>h</sup>Y → 3 bình thường : 1 máu khó đông (con trai)."
+    },
+    {
+      "id": "cd3_d3_mc11",
+      "exam": "Đề 03",
+      "q": "Ở một loài thực vật, số lượng NST lưỡng bội trong mỗi tế bào soma là 24. Số nhóm gene liên kết của loài này là",
+      "options": [
+        "24.",
+        "12.",
+        "8.",
+        "25."
+      ],
+      "ans": 1,
+      "exp": "Số nhóm gene liên kết của mỗi loài bằng số NST đơn bội của loài đó: n = 2n / 2 = 24 / 2 = 12."
+    },
+    {
+      "id": "cd3_d3_mc12",
+      "exam": "Đề 03",
+      "q": "Phát biểu nào sau đây là đúng khi nói về tần số hoán vị gene?",
+      "options": [
+        "Tần số hoán vị gene luôn bằng 50%.",
+        "Tần số hoán vị gene không vượt quá 50%.",
+        "Tần số hoán vị gene lớn hơn 50%.",
+        "Các gene nằm càng gần nhau trên một nhiễm sắc thể thì tần số hoán vị gene càng cao."
+      ],
+      "ans": 1,
+      "exp": "Tần số hoán vị gene luôn nằm trong khoảng 0% < f ≤ 50% (không bao giờ vượt quá 50%)."
+    },
+    {
+      "id": "cd3_d3_mc13",
+      "exam": "Đề 03",
+      "q": "Phát biểu nào sau đây là đúng về bản đồ di truyền?",
+      "options": [
+        "Khoảng cách giữa các gene được tính bằng khoảng cách từ gene đó đến tâm động.",
+        "Bản đồ di truyền là sơ đồ phân bố các gene trên nhiễm sắc thể của một loài.",
+        "Bản đồ di truyền cho ta biết tương quan trội, lặn của các gene.",
+        "Bản đồ di truyền là sơ đồ về trình tự sắp xếp của các nucleotide trong phân tử DNA."
+      ],
+      "ans": 1,
+      "exp": "Bản đồ di truyền (bản đồ liên kết) là sơ đồ thể hiện vị trí tương đối và khoảng cách (tính bằng cM) giữa các gene trên từng NST của loài."
+    },
+    {
+      "id": "cd3_d3_mc14",
+      "exam": "Đề 03",
+      "q": "Trong tế bào, các gene nằm trên cùng một nhiễm sắc thể",
+      "options": [
+        "luôn giống nhau về số lượng, thành phần và trật tự sắp xếp các loại nucleotide.",
+        "phân li độc lập, tổ hợp tự do trong quá trình giảm phân hình thành giao tử.",
+        "luôn tương tác với nhau cùng quy định một tính trạng.",
+        "tạo thành một nhóm gene liên kết và có xu hướng di truyền cùng nhau."
+      ],
+      "ans": 3,
+      "exp": "Các gene nằm trên cùng một NST tạo thành một nhóm gene liên kết và có xu hướng phân li cùng nhau trong giảm phân."
+    },
+    {
+      "id": "cd3_d3_mc15",
+      "exam": "Đề 03",
+      "q": "Cho biết mỗi gene quy định một tính trạng, allele trội là trội hoàn toàn, các gene liên kết hoàn toàn. Theo lí thuyết, phép lai nào sau đây cho đời con có kiểu hình phân li theo tỉ lệ 1 : 1?",
+      "options": [
+        "Ab/aB × Ab/aB.",
+        "AB/ab × AB/ab.",
+        "AB/ab × ab/ab.",
+        "Ab/aB × AB/ab."
+      ],
+      "ans": 2,
+      "exp": "Khi liên kết hoàn toàn, AB/ab × ab/ab cho đời con gồm 1 AB/ab (trội–trội) : 1 ab/ab (lặn–lặn), tỉ lệ kiểu hình 1 : 1."
+    },
+    {
+      "id": "cd3_d3_mc16",
+      "exam": "Đề 03",
+      "q": "Dựa vào các kĩ thuật tách chiết DNA, điện di, lai phân tử, PCR, giải trình tự gene... để xác định các rối loạn di truyền liên quan đến cấu trúc hoặc sự biểu hiện của gene. Phương pháp nghiên cứu di truyền người được sử dụng ở trên là",
+      "options": [
+        "phả hệ.",
+        "trẻ đồng sinh.",
+        "di truyền tế bào.",
+        "di truyền phân tử."
+      ],
+      "ans": 3,
+      "exp": "Tách chiết DNA, PCR, điện di, giải trình tự gene là các kĩ thuật đặc trưng của phương pháp di truyền phân tử."
+    },
+    {
+      "id": "cd3_d3_mc17",
+      "exam": "Đề 03",
+      "q": "Hình ảnh mô tả kĩ thuật chẩn đoán trước sinh dùng kim tiêm chọc xuyên qua thành bụng người mẹ vào khoang ối để hút một lượng nhỏ dịch chứa tế bào thai nhi. Đây là kĩ thuật nào?",
+      "options": [
+        "Chọc dò dịch ối.",
+        "Sinh thiết tua nhau thai.",
+        "Liệu pháp gene.",
+        "Công nghệ gene."
+      ],
+      "ans": 0,
+      "exp": "Dùng kim chọc qua thành bụng vào túi ối rút dịch ối chứa tế bào phôi bong ra để phân tích NST/DNA là kĩ thuật chọc dò dịch ối."
+    },
+    {
+      "id": "cd3_d3_mc18",
+      "exam": "Đề 03",
+      "q": "Xét phả hệ một bệnh di truyền gồm 15 người: Thế hệ I có I<sub>1</sub>(nữ bt) × I<sub>2</sub>(nam bt) sinh II<sub>1</sub>(nữ bt), II<sub>2</sub>(nam bt); I<sub>3</sub>(nữ bt) × I<sub>4</sub>(nam bệnh) sinh II<sub>5</sub>(nữ bệnh), II<sub>6</sub>(nam bt). Thế hệ II có II<sub>2</sub> × II<sub>3</sub>(nữ bt) sinh III<sub>1</sub>(nữ bt), III<sub>2</sub>(nữ bệnh), III<sub>3</sub>(nam bt); II<sub>4</sub>(nam bt) × II<sub>5</sub>(nữ bệnh) sinh III<sub>4</sub>(nữ bt), III<sub>5</sub>(nam bt). Có bao nhiêu người trong phả hệ biết được chính xác kiểu gene?",
+      "options": [
+        "8.",
+        "7.",
+        "10.",
+        "9."
+      ],
+      "ans": 3,
+      "exp": "II<sub>2</sub> × II<sub>3</sub> đều bình thường sinh con gái III<sub>2</sub> bị bệnh → bệnh do allele lặn (a) trên NST thường. Các người biết chắc chắn kiểu gene (9 người): 3 người bệnh aa (I<sub>4</sub>, II<sub>5</sub>, III<sub>2</sub>) và 6 người bình thường dị hợp Aa (I<sub>3</sub> sinh II<sub>5</sub>; II<sub>2</sub>, II<sub>3</sub> sinh III<sub>2</sub>; II<sub>6</sub> nhận a từ I<sub>4</sub>; III<sub>4</sub>, III<sub>5</sub> nhận a từ II<sub>5</sub>)."
+    }
+  ],
+  "tf": [
+    {
+      "id": "cd3_d1_tf1",
+      "exam": "Đề 01",
+      "q": "Ở một loài thực vật, A quy định hạt vàng trội hoàn toàn so với a quy định hạt xanh; B quy định hạt trơn trội hoàn toàn so với b quy định hạt nhăn. Hai gene phân li độc lập. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Phép lai Aa × Aa cho đời con có tỉ lệ kiểu hình 3 trội : 1 lặn.",
+          "ans": true,
+          "exp": "Đúng. Aa × Aa → 1 AA : 2 Aa : 1 aa → 3 vàng : 1 xanh."
+        },
+        {
+          "text": "Phép lai AaBb × AaBb tạo kiểu hình aabb với tỉ lệ 1/16.",
+          "ans": true,
+          "exp": "Đúng. (1/4 aa) × (1/4 bb) = 1/16 aabb."
+        },
+        {
+          "text": "Cá thể có kiểu hình trội về cả hai tính trạng chắc chắn có kiểu gene AABB.",
+          "ans": false,
+          "exp": "Sai. Kiểu hình A_B_ có thể mang 1 trong 4 kiểu gene: AABB, AABb, AaBB hoặc AaBb."
+        },
+        {
+          "text": "Phép lai AaBb × aabb có thể tạo bốn loại kiểu hình với tỉ lệ bằng nhau.",
+          "ans": true,
+          "exp": "Đúng. Lai phân tích cơ thể dị hợp 2 cặp gene phân li độc lập cho 4 loại kiểu hình tỉ lệ 1 : 1 : 1 : 1."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d1_tf2",
+      "exam": "Đề 01",
+      "q": "Ở người, bệnh mù màu do allele lặn m trên NST X quy định. Một phụ nữ bình thường mang allele bệnh kết hôn với người đàn ông bình thường. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Người phụ nữ có kiểu gene X<sup>M</sup>X<sup>m</sup>.",
+          "ans": true,
+          "exp": "Đúng. Bình thường (có X<sup>M</sup>) nhưng mang allele bệnh (X<sup>m</sup>)."
+        },
+        {
+          "text": "Tất cả con gái của họ đều bình thường.",
+          "ans": true,
+          "exp": "Đúng. Tất cả con gái đều nhận X<sup>M</sup> từ người bố X<sup>M</sup>Y nên đều không bị bệnh."
+        },
+        {
+          "text": "Một nửa số con trai có nguy cơ mắc bệnh.",
+          "ans": true,
+          "exp": "Đúng. Con trai nhận Y từ bố và 1/2 X<sup>M</sup> hoặc 1/2 X<sup>m</sup> từ mẹ → 1/2 số con trai mắc bệnh."
+        },
+        {
+          "text": "Một nửa số con sinh ra chắc chắn mắc bệnh.",
+          "ans": false,
+          "exp": "Sai. Chỉ 1/4 (25%) tổng số con có xác suất mắc bệnh (X<sup>m</sup>Y), hơn nữa xác suất không mang tính chắc chắn tuyệt đối."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d1_tf3",
+      "exam": "Đề 01",
+      "q": "Ở ruồi giấm, gene A quy định mắt đỏ, a quy định mắt trắng; gene B quy định cánh xẻ, b quy định cánh thường. Lai ruồi cái mắt đỏ, cánh xẻ với ruồi đực mắt đỏ, cánh xẻ thu được F<sub>1</sub>: ruồi cái 100% mắt đỏ, cánh xẻ; ruồi đực gồm 40% đỏ–thường : 40% trắng–xẻ : 10% đỏ–xẻ : 10% trắng–thường. Theo lí thuyết, mỗi phát biểu dưới đây đúng hay sai?",
+      "statements": [
+        {
+          "text": "Cặp tính trạng màu mắt và dạng cánh của ruồi giấm di truyền liên kết không hoàn toàn trên NST giới tính X.",
+          "ans": true,
+          "exp": "Đúng. Kiểu hình phân li khác nhau ở 2 giới (cái 100% trội, đực phân li 4 loại tỉ lệ 4:4:1:1) chứng tỏ 2 gene cùng nằm trên vùng không tương đồng của NST X và có hoán vị ở con cái."
+        },
+        {
+          "text": "Tần số hoán vị gene là 10%.",
+          "ans": false,
+          "exp": "Sai. Giao tử hoán vị là X<sup>AB</sup> = 10% và X<sup>ab</sup> = 10% → tổng tần số hoán vị gene f = 10% + 10% = 20%."
+        },
+        {
+          "text": "Kiểu gene P: ♀ X<sup>Ab</sup>X<sup>aB</sup> × ♂ X<sup>AB</sup>Y.",
+          "ans": true,
+          "exp": "Đúng. Vì tỉ lệ giao tử liên kết của mẹ là X<sup>Ab</sup> = X<sup>aB</sup> = 40% > 25%, nên mẹ dị hợp chéo X<sup>Ab</sup>X<sup>aB</sup>; bố mắt đỏ, cánh xẻ là X<sup>AB</sup>Y."
+        },
+        {
+          "text": "Khi cho ruồi cái P lai phân tích, thế hệ lai thu được tỉ lệ phân li kiểu hình ở giới cái bằng tỉ lệ phân li kiểu hình ở giới đực.",
+          "ans": true,
+          "exp": "Đúng. Khi lai ♀ X<sup>Ab</sup>X<sup>aB</sup> × ♂ X<sup>ab</sup>Y, cả con cái (nhận X<sup>ab</sup>) lẫn con đực (nhận Y) đều biểu hiện kiểu hình theo đúng tỉ lệ giao tử của mẹ là 4 : 4 : 1 : 1."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d1_tf4",
+      "exam": "Đề 01",
+      "q": "Một bệnh do allele lặn a trên NST thường quy định. Hai người không mắc bệnh nhưng đều mang allele bệnh kết hôn. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Cả hai người có kiểu gene Aa.",
+          "ans": true,
+          "exp": "Đúng. Không mắc bệnh nhưng đều mang allele lặn a → kiểu gene Aa."
+        },
+        {
+          "text": "Xác suất sinh con mắc bệnh là 25%.",
+          "ans": true,
+          "exp": "Đúng. Aa × Aa cho xác suất con aa là 1/4 = 25%."
+        },
+        {
+          "text": "Xác suất sinh con không mắc bệnh là 75%.",
+          "ans": true,
+          "exp": "Đúng. Xác suất con A_ (AA + Aa) là 3/4 = 75%."
+        },
+        {
+          "text": "Nếu họ đã có một con bình thường thì xác suất đứa con tiếp theo mắc bệnh giảm xuống dưới 25%.",
+          "ans": false,
+          "exp": "Sai. Đã biết chắc chắn kiểu gene bố mẹ là Aa × Aa nên mỗi lần sinh độc lập đều có xác suất sinh con mắc bệnh là 25%."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d2_tf1",
+      "exam": "Đề 02",
+      "q": "Một loài thực vật lưỡng bội, xét hai gene có A, a và B, b; mỗi gene quy định một tính trạng, allele trội là trội hoàn toàn. Cho các cây (P) dị hợp về hai cặp gene giao phấn với nhau, F<sub>1</sub> có tỉ lệ kiểu hình là 9 : 3 : 3 : 1. Mỗi nhận định sau đây là Đúng hay Sai?",
+      "statements": [
+        {
+          "text": "Các tính trạng di truyền theo quy luật phân li độc lập.",
+          "ans": true,
+          "exp": "Đúng. Phép lai giữa 2 cơ thể dị hợp 2 cặp gene cho tỉ lệ kiểu hình 9 : 3 : 3 : 1 là dấu hiệu đặc trưng của quy luật phân li độc lập."
+        },
+        {
+          "text": "Tỉ lệ kiểu gene đồng hợp về 2 cặp gene luôn là 0,25.",
+          "ans": true,
+          "exp": "Đúng. Gồm 1/16 AABB + 1/16 AAbb + 1/16 aaBB + 1/16 aabb = 4/16 = 0,25."
+        },
+        {
+          "text": "Kiểu hình mang cả hai tính trạng trội ở F<sub>1</sub> có thể có 5 loại kiểu gene.",
+          "ans": false,
+          "exp": "Sai. Kiểu hình A_B_ ở F<sub>1</sub> chỉ có 4 loại kiểu gene: AABB, AABb, AaBB, AaBb."
+        },
+        {
+          "text": "Tỉ lệ kiểu gene dị hợp về một cặp gene ở F<sub>1</sub> có thể là 75%.",
+          "ans": false,
+          "exp": "Sai. Tỉ lệ dị hợp 1 cặp gene là AABb + AaBB + Aabb + aaBb = 8/16 = 50%."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d2_tf2",
+      "exam": "Đề 02",
+      "q": "Ở ruồi giấm, gene quy định màu mắt nằm trên vùng không tương đồng của NST giới tính X có 2 allele (A: mắt đỏ trội hoàn toàn so với a: mắt trắng). Lai ruồi cái mắt đỏ với ruồi đực mắt trắng (P) thu được F<sub>1</sub> gồm 50% ruồi mắt đỏ, 50% ruồi mắt trắng. Cho F<sub>1</sub> giao phối tự do với nhau thu được F<sub>2</sub>. Mỗi phát biểu sau về F<sub>2</sub> đúng hay sai?",
+      "statements": [
+        {
+          "text": "Trong tổng số ruồi F<sub>2</sub>, ruồi cái mắt đỏ chiếm tỉ lệ 31,25%.",
+          "ans": true,
+          "exp": "Đúng. F<sub>1</sub>: 1/4 X<sup>A</sup>X<sup>a</sup> : 1/4 X<sup>a</sup>X<sup>a</sup> : 1/4 X<sup>A</sup>Y : 1/4 X<sup>a</sup>Y → giao tử cái (1/4 X<sup>A</sup> : 3/4 X<sup>a</sup>) × giao tử đực (1/4 X<sup>A</sup> : 1/4 X<sup>a</sup> : 1/2 Y) → cái mắt đỏ = 1/16 X<sup>A</sup>X<sup>A</sup> + 4/16 X<sup>A</sup>X<sup>a</sup> = 5/16 = 31,25%."
+        },
+        {
+          "text": "Tỉ lệ ruồi đực mắt đỏ và ruồi đực mắt trắng bằng nhau.",
+          "ans": false,
+          "exp": "Sai. Ruồi đực F<sub>2</sub> gồm 1/8 (2/16) X<sup>A</sup>Y mắt đỏ và 3/8 (6/16) X<sup>a</sup>Y mắt trắng (tỉ lệ 1 : 3)."
+        },
+        {
+          "text": "Số ruồi cái mắt trắng bằng 50% số ruồi đực mắt trắng.",
+          "ans": true,
+          "exp": "Đúng. Cái mắt trắng (X<sup>a</sup>X<sup>a</sup>) = 3/16; đực mắt trắng (X<sup>a</sup>Y) = 6/16 → (3/16) / (6/16) = 50%."
+        },
+        {
+          "text": "Ruồi cái mắt đỏ thuần chủng bằng 50% ruồi cái mắt đỏ không thuần chủng.",
+          "ans": false,
+          "exp": "Sai. Cái mắt đỏ thuần chủng (X<sup>A</sup>X<sup>A</sup>) = 1/16; cái mắt đỏ không thuần chủng (X<sup>A</sup>X<sup>a</sup>) = 4/16 → chỉ bằng 25%."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d2_tf3",
+      "exam": "Đề 02",
+      "q": "Ở một loài thực vật cho cây thân cao, hoa đỏ (P) tự thụ phấn, thu được F<sub>1</sub> có 4 loại kiểu hình trong đó có 1% cây thân thấp, hoa trắng. Biết rằng mỗi gene quy định 1 tính trạng. Theo lí thuyết, mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        {
+          "text": "F<sub>1</sub> có tối đa 9 loại kiểu gene.",
+          "ans": false,
+          "exp": "Sai. Tỉ lệ ab/ab = 0,01 ≠ 1/16 → 2 gene liên kết không hoàn toàn có hoán vị ở cả 2 giới (P: Ab/aB, f = 20%) → F<sub>1</sub> có tối đa 10 loại kiểu gene."
+        },
+        {
+          "text": "F<sub>1</sub> có 32% số cây đồng hợp tử về 1 cặp gene.",
+          "ans": true,
+          "exp": "Đúng. Giao tử P: AB = ab = 0,1; Ab = aB = 0,4. Tổng các kiểu gene đồng hợp 1 cặp (dị hợp 1 cặp) = 4 × (2 × 0,1 × 0,4) = 0,32 = 32%."
+        },
+        {
+          "text": "F<sub>1</sub> có 24% số cây thân cao, hoa trắng.",
+          "ans": true,
+          "exp": "Đúng. A_bb = 0,25 − aabb = 0,25 − 0,01 = 0,24 = 24%."
+        },
+        {
+          "text": "Kiểu gene của P có thể là AB/ab.",
+          "ans": false,
+          "exp": "Sai. Vì giao tử ab = √0,01 = 0,1 < 0,25 nên ab là giao tử hoán vị → P bắt buộc có kiểu gene dị hợp chéo Ab/aB."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d2_tf4",
+      "exam": "Đề 02",
+      "q": "Xét phả hệ 4 thế hệ: I có cặp bố mẹ bình thường sinh 3 con bình thường ở II (2 nam, 1 nữ); người con trai ở II kết hôn với vợ bình thường sinh ra con gái bị bệnh ở III; con gái bị bệnh ở III kết hôn với chồng bình thường sinh ra 1 con gái bị bệnh và 1 con gái bình thường ở IV. Mỗi nhận xét sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Bệnh này do gene lặn gây ra và nằm trên NST thường.",
+          "ans": true,
+          "exp": "Đúng. Cặp bố mẹ ở thế hệ II đều bình thường sinh con gái ở thế hệ III bị bệnh → bệnh do allele lặn nằm trên NST thường."
+        },
+        {
+          "text": "Nếu áp dụng phương pháp chọc dò dịch ối phân tích DNA có thể phát hiện sớm trẻ mắc bệnh này.",
+          "ans": true,
+          "exp": "Đúng. Tế bào phôi thu từ dịch ối cho phép tách chiết và phân tích DNA để phát hiện sớm đột biến gene gây bệnh."
+        },
+        {
+          "text": "Vai trò của bố mẹ là như nhau khi truyền gene gây bệnh cho con.",
+          "ans": true,
+          "exp": "Đúng. Gene nằm trên NST thường nên khả năng di truyền allele từ bố và mẹ sang con trai hay con gái là hoàn toàn như nhau."
+        },
+        {
+          "text": "Trong phả hệ có 6 người biết chắc chắn kiểu gene.",
+          "ans": true,
+          "exp": "Đúng. 6 người xác định chắc chắn kiểu gene là: bố và mẹ ở thế hệ II (đều Aa), con gái bệnh ở III (aa), chồng ở III (Aa), con gái bệnh ở IV (aa) và con gái bình thường ở IV (Aa)."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d3_tf1",
+      "exam": "Đề 03",
+      "q": "Ở cà chua, A quy định quả đỏ, a quy định quả vàng. Khi cho 1 cây cà chua quả đỏ tự thụ phấn được F<sub>1</sub> có 3 tổ hợp gene (kiểu gene) khác nhau. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Cây P có kiểu gene là AA hoặc Aa.",
+          "ans": false,
+          "exp": "Sai. Để tự thụ phấn thu được 3 kiểu gene khác nhau (AA, Aa, aa) thì cây P bắt buộc có kiểu gene dị hợp Aa."
+        },
+        {
+          "text": "F<sub>1</sub> có kiểu gene dị hợp gấp đôi kiểu gene đồng hợp.",
+          "ans": false,
+          "exp": "Sai. F<sub>1</sub> có 1/4 AA : 2/4 Aa : 1/4 aa → dị hợp (2/4) bằng tổng đồng hợp (1/4 + 1/4 = 2/4)."
+        },
+        {
+          "text": "Trong số quả đỏ F<sub>1</sub>, kiểu gene dị hợp chiếm tỉ lệ 2/3.",
+          "ans": true,
+          "exp": "Đúng. Quả đỏ F<sub>1</sub> gồm 1 AA : 2 Aa → dị hợp Aa chiếm 2/3."
+        },
+        {
+          "text": "Quả đỏ ở F<sub>1</sub> có thể có hai loại kiểu gene khác nhau.",
+          "ans": true,
+          "exp": "Đúng. Quả đỏ ở F<sub>1</sub> gồm 2 kiểu gene là AA và Aa."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d3_tf2",
+      "exam": "Đề 03",
+      "q": "Xét sơ đồ phân bố các locus gene trên cặp NST giới tính XY ở người: NST X mang các gene A, B, M, e (trong đó A ở đầu mút trên, e ở đầu mút dưới; B và M nằm giữa); NST Y ngắn hơn mang các gene a (đầu mút trên), d (ở giữa), E (đầu mút dưới). Mỗi nhận định sau Đúng hay Sai?",
+      "statements": [
+        {
+          "text": "Gene A và a, E và e nằm trên vùng tương đồng của NST X và Y.",
+          "ans": true,
+          "exp": "Đúng. Các cặp allele A–a và E–e đều tồn tại cả trên X và Y tại hai vùng tương đồng ở đầu mút."
+        },
+        {
+          "text": "Gene M và B nằm trên NST X có allele tương ứng trên NST Y.",
+          "ans": false,
+          "exp": "Sai. M và B nằm trên vùng không tương đồng của NST X nên không có allele tương ứng trên Y."
+        },
+        {
+          "text": "Gene d nằm trên NST Y không có allele tương ứng trên NST X.",
+          "ans": true,
+          "exp": "Đúng. Gene d nằm trên vùng không tương đồng của NST Y nên chỉ có trên Y."
+        },
+        {
+          "text": "Gene M và gene d nằm trên vùng tương đồng X và Y.",
+          "ans": false,
+          "exp": "Sai. M nằm trên vùng không tương đồng của X, còn d nằm trên vùng không tương đồng của Y."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d3_tf3",
+      "exam": "Đề 03",
+      "q": "Ở người, bệnh máu khó đông do gene nằm trên nhiễm sắc thể X quy định. Allele H quy định máu đông bình thường trội hoàn toàn so với allele h quy định bệnh máu khó đông. Xét một gia đình có bố bình thường, mẹ bình thường, ông ngoại bị bệnh này. Mỗi nhận định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Con trai gia đình này có thể bị bệnh.",
+          "ans": true,
+          "exp": "Đúng. Mẹ X<sup>H</sup>X<sup>h</sup> × bố X<sup>H</sup>Y có xác suất sinh con trai X<sup>h</sup>Y bị bệnh là 1/2 số con trai."
+        },
+        {
+          "text": "Mẹ mang gene bệnh ở trạng thái dị hợp X<sup>H</sup>X<sup>h</sup>.",
+          "ans": true,
+          "exp": "Đúng. Ông ngoại bị bệnh (X<sup>h</sup>Y) chắc chắn truyền X<sup>h</sup> cho mẹ, mà mẹ bình thường nên kiểu gene là X<sup>H</sup>X<sup>h</sup>."
+        },
+        {
+          "text": "Con gái của cặp vợ chồng này chắc chắn không bị bệnh máu khó đông.",
+          "ans": true,
+          "exp": "Đúng. Mọi con gái đều nhận allele trội X<sup>H</sup> từ bố nên 100% không mắc bệnh."
+        },
+        {
+          "text": "Họ sinh được 1 người con gái bình thường, xác suất để đứa con này không mang allele h là 25%.",
+          "ans": false,
+          "exp": "Sai bẫy không gian mẫu! Biết chắc là con gái (1/2 X<sup>H</sup>X<sup>H</sup> : 1/2 X<sup>H</sup>X<sup>h</sup>) nên xác suất không mang allele h (X<sup>H</sup>X<sup>H</sup>) là 1/2 = 50%."
+        }
+      ]
+    },
+    {
+      "id": "cd3_d3_tf4",
+      "exam": "Đề 03",
+      "q": "Xét hình mô tả 2 biện pháp sàng lọc trước sinh ở người: Hình A (thai 14–16 tuần, dùng kim chọc qua thành bụng vào túi ối lấy dịch ối) và Hình B (thai 8–10 tuần, đưa ống thông vào lấy mẫu mô tua nhau thai). Mỗi phát biểu sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "Hình A mô tả kĩ thuật sinh thiết tua nhau thai, hình B mô tả kĩ thuật chọc dò dịch ối.",
+          "ans": false,
+          "exp": "Sai (bị đảo ngược). Hình A là chọc dò dịch ối, Hình B là sinh thiết tua nhau thai."
+        },
+        {
+          "text": "Xét nghiệm trước sinh nhằm mục đích kiểm tra sức khỏe của người mẹ trước khi sinh.",
+          "ans": false,
+          "exp": "Sai. Mục đích chính là phát hiện sớm các bất thường NST, đột biến gene và dị tật bẩm sinh ở thai nhi."
+        },
+        {
+          "text": "Cả hai hình thức xét nghiệm trước sinh này không thể phát hiện được bệnh phenylketo niệu vì bệnh này do đột biến gene.",
+          "ans": false,
+          "exp": "Sai. Tế bào thai nhi thu được từ cả 2 kĩ thuật đều có thể tách chiết DNA phân tích đột biến gene gây bệnh phenylketo niệu."
+        },
+        {
+          "text": "Chẩn đoán trước sinh nếu phát hiện thai nhi bị đột biến có thể ngưng thai kì vào lúc thích hợp giúp giảm thiểu sinh ra những đứa trẻ tật nguyền.",
+          "ans": true,
+          "exp": "Đúng. Đây là ý nghĩa nhân văn và y học quan trọng của sàng lọc, chẩn đoán trước sinh."
+        }
+      ]
+    }
+  ],
+  "sa": [
+    {
+      "id": "cd3_d1_sa1",
+      "exam": "Đề 01",
+      "q": "Ở một loài, A quy định thân cao trội hoàn toàn so với a. Cho hai cây Aa × Aa. Xét các nhận định: (1) Có 2 loại kiểu hình ở đời con; (2) Có 3 loại kiểu gene ở đời con; (3) Tỉ lệ cây thân cao là 3/4; (4) Trong số cây thân cao, cây dị hợp chiếm 2/3; (5) Tỉ lệ cây đồng hợp lặn là 1/4. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "5"
+      ],
+      "exp": "Aa × Aa → 1/4 AA : 2/4 Aa : 1/4 aa (3 cao : 1 thấp). Cả 5 nhận định (1), (2), (3), (4), (5) đều đúng."
+    },
+    {
+      "id": "cd3_d1_sa2",
+      "exam": "Đề 01",
+      "q": "Ở một loài, màu hoa do hai gene A/a và B/b phân li độc lập tương tác bổ sung: kiểu gene A_B_ cho hoa tím, các kiểu gene còn lại cho hoa trắng. Cho AaBb × AaBb. Xét các nhận định: (1) Có 9 kiểu gene ở đời con; (2) Có 2 kiểu hình ở đời con; (3) Tỉ lệ hoa tím là 9/16; (4) Tỉ lệ hoa trắng là 7/16; (5) Trong số cây hoa trắng, tỉ lệ cây aabb là 1/7. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "5"
+      ],
+      "exp": "AaBb × AaBb tạo 9 kiểu gene, 2 kiểu hình (9/16 tím : 7/16 trắng); trong số hoa trắng (7/16), aabb (1/16) chiếm 1/7. Cả 5 nhận định đều đúng."
+    },
+    {
+      "id": "cd3_d1_sa3",
+      "exam": "Đề 01",
+      "q": "Một phụ nữ có kiểu gene X<sup>A</sup>X<sup>a</sup> kết hôn với nam X<sup>A</sup>Y (allele lặn a gây bệnh). Xét các nhận định: (1) 1/2 số con gái có kiểu gene X<sup>A</sup>X<sup>a</sup>; (2) 1/2 số con trai mắc bệnh; (3) 1/4 tổng số con mắc bệnh; (4) 1/4 tổng số con có kiểu gene X<sup>A</sup>Y; (5) Tất cả con gái đều không mắc bệnh. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "5"
+      ],
+      "exp": "F<sub>1</sub>: 1/4 X<sup>A</sup>X<sup>A</sup> : 1/4 X<sup>A</sup>X<sup>a</sup> : 1/4 X<sup>A</sup>Y : 1/4 X<sup>a</sup>Y. Cả 5 nhận định đều hoàn toàn chính xác."
+    },
+    {
+      "id": "cd3_d1_sa4",
+      "exam": "Đề 01",
+      "q": "Một cơ thể có kiểu gene Aa BD/bd, tần số hoán vị gene giữa 2 gene B và D là 20%. Tỉ lệ loại giao tử aBd là bao nhiêu? (Nhập số thập phân như 0,05 hoặc phần trăm như 5%)",
+      "ans": [
+        "0,05",
+        "0.05",
+        "5%",
+        "5"
+      ],
+      "exp": "Cặp Aa cho giao tử a = 1/2 = 0,5. Cặp BD/bd (f = 20%) cho giao tử hoán vị Bd = 20%/2 = 0,1. Tỉ lệ giao tử aBd = 0,5 × 0,1 = 0,05 (5%)."
+    },
+    {
+      "id": "cd3_d1_sa5",
+      "exam": "Đề 01",
+      "q": "Ở ruồi giấm, thân xám (A) trội hoàn toàn so với thân đen (a), cánh dài (B) trội hoàn toàn so với cánh cụt (b). Hai gene cùng nằm trên 1 NST cách nhau 40 cM. Lai ruồi thuần chủng xám–dài với đen–cụt được F<sub>1</sub> 100% xám–dài. Cho ruồi cái F<sub>1</sub> lai với ruồi đực thân đen, cánh dài dị hợp. F<sub>2</sub> thu được kiểu hình thân xám, cánh cụt chiếm tỉ lệ bao nhiêu? (Nhập số thập phân như 0,1 hoặc phần trăm 10%)",
+      "ans": [
+        "0,1",
+        "0.1",
+        "0,10",
+        "0.10",
+        "10%",
+        "10"
+      ],
+      "exp": "Ruồi cái F<sub>1</sub> (AB/ab, f = 40%) tạo giao tử Ab = 0,2. Ruồi đực đen–dài dị hợp (aB/ab, ruồi đực không hoán vị) tạo 0,5 aB : 0,5 ab. Thân xám, cánh cụt (Ab/ab) = 0,2 × 0,5 = 0,1 (10%)."
+    },
+    {
+      "id": "cd3_d1_sa6",
+      "exam": "Đề 01",
+      "q": "Một bệnh do allele lặn a trên NST thường. Một cặp vợ chồng đều bình thường, nhưng mỗi người đều có một người em mắc bệnh (bố mẹ của hai người đều bình thường). Xét các nhận định: (1) Xác suất mỗi người vợ/chồng mang allele bệnh là 2/3; (2) Xác suất họ sinh con mắc bệnh là 1/9; (3) Xác suất họ sinh con bình thường là 8/9; (4) Nếu họ đã sinh một con bình thường, xác suất con tiếp theo mắc bệnh vẫn là 1/9; (5) Nếu sinh 3 con, xác suất cả 3 con đều mắc bệnh là 1/729. Có bao nhiêu nhận định đúng?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Đúng 3 nhận định: (1) đúng (Aa = 2/3); (2) đúng (2/3 × 2/3 × 1/4 = 1/9); (3) đúng (1 − 1/9 = 8/9). (4) sai vì có thêm điều kiện đã sinh 1 con bình thường làm xác suất bố mẹ cùng Aa giảm xuống (còn 3/32 ≠ 1/9); (5) sai vì xác suất cả 3 con đều mắc bệnh = (2/3 × 2/3) × (1/4)<sup>3</sup> = 1/144 (không phải (1/9)<sup>3</sup> = 1/729)."
+    },
+    {
+      "id": "cd3_d2_sa1",
+      "exam": "Đề 02",
+      "q": "Ở đậu Hà Lan, A: hạt vàng > a: hạt xanh; B: hạt trơn > b: hạt nhăn (phân li độc lập). Lai cây vàng–trơn với cây xanh–trơn thu được F<sub>1</sub> gồm 120 vàng–trơn, 40 vàng–nhăn, 120 xanh–trơn, 40 xanh–nhăn. Tỉ lệ hạt xanh, trơn có kiểu gene đồng hợp trong tổng số hạt xanh, trơn ở F<sub>1</sub> là bao nhiêu? (Làm tròn 2 chữ số thập phân hoặc viết phân số)",
+      "ans": [
+        "0,33",
+        "0.33",
+        "1/3"
+      ],
+      "exp": "Vàng : xanh = 1 : 1 → Aa × aa (xanh là 100% aa). Trơn : nhăn = 3 : 1 → Bb × Bb (trơn gồm 1/3 BB : 2/3 Bb). Vậy trong số hạt xanh, trơn (aaB_), tỉ lệ đồng hợp aaBB là 1/3 ≈ 0,33."
+    },
+    {
+      "id": "cd3_d2_sa2",
+      "exam": "Đề 02",
+      "q": "Trong trường hợp các gene phân li độc lập, tác động riêng rẽ và các gene trội là trội hoàn toàn, phép lai AaBbCcDd × AaBbCcDd cho tỉ lệ kiểu hình A-bbC-D- ở đời con là bao nhiêu? (Làm tròn 2 chữ số thập phân hoặc viết phân số)",
+      "ans": [
+        "0,11",
+        "0.11",
+        "0,105",
+        "0.105",
+        "27/256"
+      ],
+      "exp": "Tỉ lệ A-bbC-D- = (3/4) × (1/4) × (3/4) × (3/4) = 27/256 ≈ 0,11 (chính xác 0,1055)."
+    },
+    {
+      "id": "cd3_d2_sa3",
+      "exam": "Đề 02",
+      "q": "Cho các loài sinh vật: (1) Con người; (2) Chim; (3) Bướm; (4) Cá sấu; (5) Thằn lằn; (6) Rùa; (7) Thỏ; (8) Chuột. Di truyền giới tính kiểu XX – XY xảy ra đối với bao nhiêu loài sinh vật?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Có 3 loài thuộc lớp Thú có cơ chế xác định giới tính XX – XY là: (1) Con người, (7) Thỏ, (8) Chuột. (Chim, bướm là ZW–ZZ; cá sấu, rùa xác định giới tính theo nhiệt độ)."
+    },
+    {
+      "id": "cd3_d2_sa4",
+      "exam": "Đề 02",
+      "q": "Ở người bệnh máu khó đông do gene lặn h nằm trên NST X quy định, gene H quy định máu đông bình thường. Một người nam bình thường lấy một người nữ bình thường nhưng mang gene bệnh, khả năng họ sinh ra được con gái khỏe mạnh trong mỗi lần sinh là bao nhiêu? (Nhập số thập phân hoặc %)",
+      "ans": [
+        "0,5",
+        "0.5",
+        "0,50",
+        "0.50",
+        "50%",
+        "50",
+        "1/2"
+      ],
+      "exp": "X<sup>H</sup>Y × X<sup>H</sup>X<sup>h</sup> → 1/4 X<sup>H</sup>X<sup>H</sup> : 1/4 X<sup>H</sup>X<sup>h</sup> : 1/4 X<sup>H</sup>Y : 1/4 X<sup>h</sup>Y. Xác suất sinh con gái khỏe mạnh = 2/4 = 0,5 (50%)."
+    },
+    {
+      "id": "cd3_d2_sa5",
+      "exam": "Đề 02",
+      "q": "Cho biết A: thân cao > a: thân thấp; B: hoa đỏ > b: hoa trắng. Tần số hoán vị gene là 20% ở cả 2 giới. Phép lai P: ♂ AB/ab × ♀ AB/ab thu được F<sub>1</sub> (không đột biến). Theo lí thuyết, tỉ lệ cây thân cao, hoa đỏ thuần chủng ở F<sub>1</sub> chiếm tỉ lệ bao nhiêu? (Nhập số thập phân như 0,16 hoặc 16%)",
+      "ans": [
+        "0,16",
+        "0.16",
+        "16%",
+        "16"
+      ],
+      "exp": "f = 20% → giao tử liên kết AB = (1 − 0,2)/2 = 0,4 ở cả 2 giới → thân cao, hoa đỏ thuần chủng (AB/AB) = 0,4 × 0,4 = 0,16 (16%)."
+    },
+    {
+      "id": "cd3_d2_sa6",
+      "exam": "Đề 02",
+      "q": "Trong quá trình giảm phân ở cơ thể có kiểu gene AD/ad đã xảy ra hoán vị gene giữa các allele D và d với tần số 18%. Tính theo lí thuyết, cứ 1000 tế bào sinh tinh của cơ thể này giảm phân thì số tế bào không xảy ra hoán vị gene giữa các allele D và d là bao nhiêu?",
+      "ans": [
+        "640"
+      ],
+      "exp": "Tỉ lệ tế bào có xảy ra hoán vị gene = 2 × f = 2 × 18% = 36% → có 360 tế bào xảy ra hoán vị → số tế bào KHÔNG xảy ra hoán vị là 1000 − 360 = 640 tế bào."
+    },
+    {
+      "id": "cd3_d3_sa1",
+      "exam": "Đề 03",
+      "q": "Ở đậu Hà Lan, A: thân cao > a: thân thấp; B: hoa tím > b: hoa trắng (2 cặp gene phân li độc lập). Phép lai P: AaBb × aabb cho đời con có số cây thân thấp, hoa trắng chiếm tỉ lệ là bao nhiêu phần trăm?",
+      "ans": [
+        "25",
+        "25%"
+      ],
+      "exp": "AaBb × aabb → aabb = 1/2 × 1/2 = 1/4 = 25%."
+    },
+    {
+      "id": "cd3_d3_sa2",
+      "exam": "Đề 03",
+      "q": "Ở một loài thực vật, A: hoa đỏ > a: hoa trắng; B: thân cao > b: thân thấp (2 cặp gene nằm trên 2 cặp NST khác nhau). Cho cây thân cao, hoa đỏ dị hợp tử về 2 cặp gene giao phấn với nhau thu được F<sub>1</sub>. Các cây thân cao, hoa đỏ ở F<sub>1</sub> có tối đa bao nhiêu kiểu gene dị hợp?",
+      "ans": [
+        "3"
+      ],
+      "exp": "Cây thân cao, hoa đỏ (A_B_) ở F<sub>1</sub> gồm 4 kiểu gene: AABB (đồng hợp), AABb, AaBB, AaBb → có tối đa 3 kiểu gene dị hợp."
+    },
+    {
+      "id": "cd3_d3_sa3",
+      "exam": "Đề 03",
+      "q": "Ở người, bệnh mù màu đỏ - xanh lục do allele lặn trên NST X quy định. Một người phụ nữ thị giác bình thường có bố bị bệnh mù màu kết hôn với người đàn ông bị bệnh mù màu. Nếu cặp vợ chồng này sinh được một người con gái thì xác suất để người con gái bị bệnh mù màu là bao nhiêu? (Số thập phân làm tròn đến 2 chữ số sau dấu phẩy)",
+      "ans": [
+        "0,5",
+        "0.5",
+        "0,50",
+        "0.50"
+      ],
+      "exp": "Phụ nữ bình thường có bố bị bệnh → kiểu gene X<sup>A</sup>X<sup>a</sup>; chồng bị bệnh → X<sup>a</sup>Y. Đời con gái gồm 1/2 X<sup>A</sup>X<sup>a</sup> (bình thường) : 1/2 X<sup>a</sup>X<sup>a</sup> (bị bệnh) → xác suất = 0,50 (0,5)."
+    },
+    {
+      "id": "cd3_d3_sa4",
+      "exam": "Đề 03",
+      "q": "Khi nói về gene trên NST giới tính, có bao nhiêu nhận định đúng? (1) Gene nằm trên đoạn không tương đồng của NST Y thường tồn tại thành cặp allele; (2) Gene nằm trên đoạn tương đồng trên NST X và Y luôn tồn tại thành cặp allele; (3) Ở tế bào sinh dưỡng của ruồi giấm bình thường, NST X luôn có 2 chiếc; (4) Trên NST giới tính chứa gene quy định giới tính và gene quy định tính trạng thường; (5) Ở gà giới dị giao tử là gà trống.",
+      "ans": [
+        "2"
+      ],
+      "exp": "Có 2 nhận định đúng là (2) và (4). (1) sai vì trên vùng không tương đồng của Y tồn tại đơn chiếc; (3) sai vì ruồi đực XY chỉ có 1 chiếc X; (5) sai vì ở gà giới dị giao tử ZW là gà mái."
+    },
+    {
+      "id": "cd3_d3_sa5",
+      "exam": "Đề 03",
+      "q": "Cho biết quá trình giảm phân không xảy ra đột biến nhưng xảy ra hoán vị gene với tần số 20%. Theo lí thuyết, tỉ lệ loại giao tử AB được tạo ra từ quá trình giảm phân của cơ thể có kiểu gene AB/ab là bao nhiêu %?",
+      "ans": [
+        "40",
+        "40%"
+      ],
+      "exp": "AB là giao tử liên kết → tỉ lệ = (100% − 20%) / 2 = 40%."
+    },
+    {
+      "id": "cd3_d3_sa6",
+      "exam": "Đề 03",
+      "q": "Cho biết không có đột biến, hoán vị gene giữa allele B và b ở cả bố và mẹ đều có tần số 20%. Tính theo lí thuyết, phép lai AB/ab × Ab/aB cho đời con có kiểu gene AB/ab chiếm tỉ lệ bao nhiêu %?",
+      "ans": [
+        "8",
+        "8%"
+      ],
+      "exp": "Cơ thể AB/ab cho 0,4 AB : 0,4 ab; cơ thể Ab/aB cho 0,1 AB : 0,1 ab. Tỉ lệ đời con AB/ab = (0,4 × 0,1) + (0,4 × 0,1) = 0,08 = 8%."
+    }
+  ]
+}
