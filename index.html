@@ -849,6 +849,88 @@
       color: var(--muted);
     }
 
+    
+    /* QUESTION DIAGRAMS & LIGHTBOX */
+    .q-img-wrap {
+      margin: 0 0 14px;
+      padding: 10px;
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .q-img-wrap img {
+      max-width: 100%;
+      max-height: 360px;
+      height: auto;
+      border-radius: 6px;
+      cursor: zoom-in;
+      display: block;
+      transition: transform 0.15s ease;
+    }
+    .q-img-wrap img:hover {
+      transform: scale(1.01);
+    }
+    .q-img-cap {
+      font-size: 12px;
+      color: #475569;
+      font-weight: 600;
+    }
+    .img-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--purple);
+      background: var(--purple-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.88);
+      display: none;
+      place-items: center;
+      z-index: 200;
+      padding: 16px;
+      cursor: zoom-out;
+    }
+    .lightbox-backdrop.open { display: grid; }
+    .lightbox-inner {
+      max-width: 96vw;
+      max-height: 92vh;
+      background: #ffffff;
+      padding: 12px;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+      cursor: default;
+    }
+    .lightbox-inner img {
+      max-width: 90vw;
+      max-height: 80vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+    .lightbox-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: #334155;
+      font-weight: 600;
+    }
+
     @media (max-width: 960px) {
       .exam-layout { grid-template-columns: 1fr; }
       .exam-sidebar { position: static; order: -1; }
@@ -866,7 +948,7 @@
         <div class="brand-icon">🧬</div>
         <div>
           <h1>Ôn Tập & Thi Thử Sinh Học 12</h1>
-          <p>Chuẩn Bộ GD&ĐT (QĐ 764) • Tự động lưu tiến độ & Sổ tay Dạng Toán</p>
+          <p>Chuẩn QĐ 764 • Kèm hình gốc đề cương • Tự lưu tiến độ & Dạng Toán</p>
         </div>
       </div>
       <div class="header-actions">
@@ -926,6 +1008,18 @@
           <button class="btn btn-sm" id="btnClearLocal">🗑️ Xóa cache JSON thủ công</button>
         </div>
         <button class="btn btn-primary btn-sm" id="btnDoneModal">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- LIGHTBOX PHÓNG TO HÌNH ĐỀ BÀI -->
+  <div class="lightbox-backdrop" id="imgLightbox" onclick="closeLightbox()">
+    <div class="lightbox-inner" onclick="event.stopPropagation()">
+      <img id="lightboxImg" src="" alt="Phóng to hình đề bài" />
+      <div class="lightbox-bar">
+        <span id="lightboxCap"></span>
+        <button class="btn btn-sm btn-primary" onclick="closeLightbox()">✕ Đóng</button>
       </div>
     </div>
   </div>
@@ -1414,9 +1508,11 @@
           if (Array.isArray(ex.selectedTopics) && ex.selectedTopics.length) state.exam.selectedTopics = ex.selectedTopics;
           if (ex.durationMin) state.exam.durationMin = ex.durationMin;
           if (typeof ex.remainingSec === "number") state.exam.remainingSec = ex.remainingSec;
-          if (Array.isArray(ex.mc)) state.exam.mc = ex.mc;
-          if (Array.isArray(ex.tf)) state.exam.tf = ex.tf;
-          if (Array.isArray(ex.sa)) state.exam.sa = ex.sa;
+          state.exam.savedIds = {
+            mc: Array.isArray(ex.mcIds) ? ex.mcIds : (Array.isArray(ex.mc) ? ex.mc.map(q => q.id) : []),
+            tf: Array.isArray(ex.tfIds) ? ex.tfIds : (Array.isArray(ex.tf) ? ex.tf.map(q => q.id) : []),
+            sa: Array.isArray(ex.saIds) ? ex.saIds : (Array.isArray(ex.sa) ? ex.sa.map(q => q.id) : [])
+          };
           if (ex.answers) state.exam.answers = { mc: ex.answers.mc || {}, tf: ex.answers.tf || {}, sa: ex.answers.sa || {} };
           if (ex.flags) state.exam.flags = ex.flags;
         }
@@ -1462,9 +1558,9 @@
           selectedTopics: state.exam.selectedTopics,
           durationMin: state.exam.durationMin,
           remainingSec: state.exam.remainingSec,
-          mc: state.exam.mc,
-          tf: state.exam.tf,
-          sa: state.exam.sa,
+          mcIds: state.exam.mc.map(q => q.id),
+          tfIds: state.exam.tf.map(q => q.id),
+          saIds: state.exam.sa.map(q => q.id),
           answers: state.exam.answers,
           flags: state.exam.flags
         };
@@ -1652,7 +1748,11 @@
       if (!state.exam.active) return;
       ["mc", "tf", "sa"].forEach(type => {
         const latestMap = new Map(getAllQuestions(type, "all").map(q => [q.id, q]));
-        state.exam[type] = state.exam[type].map(q => latestMap.get(q.id) || q);
+        if (state.exam[type].length === 0 && state.exam.savedIds && state.exam.savedIds[type]?.length) {
+          state.exam[type] = state.exam.savedIds[type].map(id => latestMap.get(id)).filter(Boolean);
+        } else {
+          state.exam[type] = state.exam[type].map(q => latestMap.get(q.id) || q);
+        }
       });
     }
 
@@ -1720,6 +1820,7 @@
         if (f.status === "unanswered" && isQuestionAnswered(type, item)) return false;
         if (f.status === "answered" && !isQuestionAnswered(type, item)) return false;
         if (f.status === "wrong" && !isQuestionWrong(type, item)) return false;
+        if (f.status === "has_img" && !item.img) return false;
         if (f.search.trim()) {
           const kw = f.search.trim().toLowerCase();
           const haystack = (item.q + " " + (item.options ? item.options.join(" ") : "") + " " + (item.statements ? item.statements.map(s => s.text).join(" ") : "")).toLowerCase();
@@ -1809,6 +1910,7 @@
               <option value="unanswered" ${f.status === "unanswered" ? "selected" : ""}>⬜ Chưa làm</option>
               <option value="wrong" ${f.status === "wrong" ? "selected" : ""}>❌ Làm sai</option>
               <option value="answered" ${f.status === "answered" ? "selected" : ""}>✅ Đã làm</option>
+              <option value="has_img" ${f.status === "has_img" ? "selected" : ""}>🖼️ Chỉ câu có hình</option>
             </select>
             <input type="text" id="filterSearch" placeholder="Tìm từ khóa..." value="${f.search.replace(/"/g, "&quot;")}" style="width:165px;" />
             ${type !== "sa" ? `
@@ -1867,6 +1969,35 @@
       };
     }
 
+
+    function renderQuestionImage(q) {
+      if (!q.img) return "";
+      const capText = (q.imgCaption || "Hình minh họa câu hỏi").replace(/'/g, "\\'");
+      return `
+        <div class="q-img-wrap">
+          <img src="${q.img}" alt="${(q.imgCaption || "Hình đề bài").replace(/"/g, "&quot;")}" loading="lazy" onclick="openLightbox(this.src, '${capText}')" />
+          <div class="q-img-cap">🔍 ${q.imgCaption || "Hình minh họa"} (bấm vào hình để phóng to)</div>
+        </div>
+      `;
+    }
+
+    window.openLightbox = (src, cap) => {
+      const lb = document.getElementById("imgLightbox");
+      const im = document.getElementById("lightboxImg");
+      const cp = document.getElementById("lightboxCap");
+      if (!lb || !im) return;
+      im.src = src;
+      cp.textContent = cap || "";
+      lb.classList.add("open");
+    };
+    window.closeLightbox = () => {
+      const lb = document.getElementById("imgLightbox");
+      if (lb) lb.classList.remove("open");
+    };
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
     function renderMcCard(q, num, userChoice, showReveal, isExam, anchorId = "") {
       const letters = ["A", "B", "C", "D"];
       const hasAnswered = userChoice !== undefined;
@@ -1896,10 +2027,12 @@
             <div class="q-meta">
               <span class="q-num">Câu ${num}</span>
               <span class="q-tag">${q.topicShort} • ${q.exam}</span>
+              ${q.img ? `<span class="img-tag">🖼️ Có hình</span>` : ""}
             </div>
             ${isExam && !state.exam.submitted ? `<button class="flag-btn ${isFlagged ? "flagged" : ""}" onclick="toggleFlag('${anchorId}')">${isFlagged ? "🚩 Đã cắm cờ" : "🏳️ Xem lại"}</button>` : ""}
           </div>
           <div class="q-text">${q.q}</div>
+          ${renderQuestionImage(q)}
           <div class="mc-options">${optsHtml}</div>
           ${revealNow ? `<div class="exp-box"><strong>Đáp án đúng: ${letters[q.ans]}.</strong> ${q.exp}</div>` : ""}
         </div>
@@ -1963,10 +2096,12 @@
             <div class="q-meta">
               <span class="q-num">Câu ${num}</span>
               <span class="q-tag">${q.topicShort} • ${q.exam}</span>
+              ${q.img ? `<span class="img-tag">🖼️ Có hình</span>` : ""}
             </div>
             ${isExam && !state.exam.submitted ? `<button class="flag-btn ${isFlagged ? "flagged" : ""}" onclick="toggleFlag('${anchorId}')">${isFlagged ? "🚩 Đã cắm cờ" : "🏳️ Xem lại"}</button>` : ""}
           </div>
           <div class="q-text">${q.q}</div>
+          ${renderQuestionImage(q)}
           <div class="tf-list">${rowsHtml}</div>
           ${expHtml}
         </div>
@@ -1988,10 +2123,12 @@
             <div class="q-meta">
               <span class="q-num">Câu ${num}</span>
               <span class="q-tag">${q.topicShort} • ${q.exam}</span>
+              ${q.img ? `<span class="img-tag">🖼️ Có hình</span>` : ""}
             </div>
             ${isExam && !state.exam.submitted ? `<button class="flag-btn ${isFlagged ? "flagged" : ""}" onclick="toggleFlag('${anchorId}')">${isFlagged ? "🚩 Đã cắm cờ" : "🏳️ Xem lại"}</button>` : ""}
           </div>
           <div class="q-text">${q.q}</div>
+          ${renderQuestionImage(q)}
           <div class="sa-box">
             <input
               type="text"
