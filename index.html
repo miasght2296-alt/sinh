@@ -23,6 +23,8 @@
       --danger-soft: #fee2e2;
       --warning: #d97706;
       --warning-soft: #fef3c7;
+      --purple: #7c3aed;
+      --purple-soft: #ede9fe;
       --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
       --radius: 14px;
     }
@@ -45,6 +47,8 @@
       --danger-soft: rgba(248, 113, 113, 0.16);
       --warning: #fbbf24;
       --warning-soft: rgba(251, 191, 36, 0.16);
+      --purple: #a78bfa;
+      --purple-soft: rgba(167, 139, 250, 0.16);
       --shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
     }
 
@@ -147,6 +151,32 @@
       color: var(--primary);
       border-color: transparent;
     }
+    .badge.saved {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: transparent;
+    }
+
+    /* GLOBAL PROGRESS BAR */
+    .progress-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .progress-track {
+      width: 140px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--border);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
 
     /* NAV TABS */
     .nav-wrap {
@@ -156,8 +186,8 @@
     }
     .nav-tabs {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
       background: var(--surface);
       padding: 6px;
       border-radius: var(--radius);
@@ -168,23 +198,28 @@
       border: none;
       background: transparent;
       color: var(--muted);
-      padding: 11px 12px;
+      padding: 10px 8px;
       border-radius: 10px;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.18s;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 5px;
       text-align: center;
+      flex-wrap: wrap;
     }
     .tab-btn:hover { background: var(--surface-2); color: var(--text); }
     .tab-btn.active {
       background: var(--primary);
       color: #fff;
       box-shadow: 0 3px 10px rgba(15, 118, 110, 0.25);
+    }
+    .tab-btn[data-tab="guide"].active {
+      background: var(--purple);
+      box-shadow: 0 3px 10px rgba(124, 58, 237, 0.28);
     }
     .tab-count {
       font-size: 11px;
@@ -426,8 +461,7 @@
       font-size: 12.5px;
       cursor: pointer;
     }
-    .tf-choice.selected-true { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .tf-choice.selected-false { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .tf-choice.selected-true, .tf-choice.selected-false { background: var(--accent); color: #fff; border-color: var(--accent); }
     .tf-choice.ans-right { background: var(--success); color: #fff; border-color: var(--success); }
     .tf-choice.ans-wrong { background: var(--danger); color: #fff; border-color: var(--danger); }
 
@@ -594,6 +628,156 @@
       font-size: 15px;
     }
 
+    /* GUIDE / FORMULAS / TRICKS TAB */
+    .guide-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .pill-btn {
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill-btn:hover { border-color: var(--purple); color: var(--purple); }
+    .pill-btn.active {
+      background: var(--purple);
+      color: #fff;
+      border-color: var(--purple);
+    }
+    .guide-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .guide-card-head {
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      background: var(--surface);
+      user-select: none;
+    }
+    .guide-card-head:hover { background: var(--surface-2); }
+    .guide-card-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .guide-topic-badge {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+    .guide-card-title h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .guide-chevron {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .guide-body {
+      padding: 0 18px 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: 14px;
+    }
+    .guide-body.collapsed { display: none; }
+    .g-block {
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14px;
+    }
+    .g-block h4 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .g-block ul { padding-left: 18px; display: flex; flex-direction: column; gap: 5px; }
+    .g-theory {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+    }
+    .g-theory h4 { color: var(--accent); }
+    .g-formula {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+    }
+    .g-formula h4 { color: var(--primary); }
+    .g-example {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .g-example h4 { color: var(--text); }
+    .g-trick {
+      background: var(--warning-soft);
+      border-left: 4px solid var(--warning);
+    }
+    .g-trick h4 { color: var(--warning); }
+    .f-code {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--text);
+      margin: 1px 0;
+    }
+    .trap-table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px;
+    }
+    .trap-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 780px;
+    }
+    .trap-table th, .trap-table td {
+      border: 1px solid var(--border);
+      padding: 9px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .trap-table th {
+      background: var(--warning-soft);
+      color: var(--warning);
+      font-weight: 800;
+    }
+    .trap-table tr:nth-child(even) td { background: var(--surface-2); }
+
     /* HISTORY */
     .history-table {
       width: 100%;
@@ -665,11 +849,12 @@
       color: var(--muted);
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       .exam-layout { grid-template-columns: 1fr; }
       .exam-sidebar { position: static; order: -1; }
       .mc-options { grid-template-columns: 1fr; }
       .nav-tabs { grid-template-columns: repeat(2, 1fr); }
+      .nav-tabs .tab-btn:last-child { grid-column: span 2; }
       .exam-structure-grid, .result-breakdown, .topic-check-list { grid-template-columns: 1fr; }
     }
   </style>
@@ -681,12 +866,12 @@
         <div class="brand-icon">🧬</div>
         <div>
           <h1>Ôn Tập & Thi Thử Sinh Học 12</h1>
-          <p>Cấu trúc Bộ GD&ĐT (QĐ 764) • Auto-load JSON (cd1 – cd4)</p>
+          <p>Chuẩn Bộ GD&ĐT (QĐ 764) • Tự động lưu tiến độ & Sổ tay Dạng Toán</p>
         </div>
       </div>
       <div class="header-actions">
-        <button class="btn" id="btnReloadJson" title="Tải lại cd1.json - cd4.json từ máy chủ">🔄 Tải lại đề</button>
-        <button class="btn btn-primary" id="btnOpenModal">📂 Nạp JSON thủ công</button>
+        <button class="btn" id="btnReloadJson" title="Tải lại cd1.json - cd4.json mới nhất từ máy chủ">🔄 Cập nhật đề</button>
+        <button class="btn btn-primary" id="btnOpenModal">⚙️ Dữ liệu & Tiến độ</button>
         <button class="btn" id="btnTheme" title="Đổi giao diện Sáng / Tối">🌙 Tối</button>
       </div>
     </div>
@@ -695,42 +880,52 @@
   <div class="status-strip">
     <div class="status-inner">
       <div class="topic-badges" id="topicBadges"></div>
-      <div id="loadModeText" style="color: var(--muted); font-size: 12px;">Đang kiểm tra dữ liệu...</div>
+      <div class="progress-bar-wrap">
+        <div class="progress-track"><div class="progress-fill" id="globalProgressFill" style="width:0%"></div></div>
+        <span id="globalProgressText" style="font-weight:700;font-size:12.5px;color:var(--primary);">0/0 câu</span>
+        <span class="badge saved" id="saveStatusBadge">💾 Tự lưu</span>
+      </div>
     </div>
   </div>
 
   <div class="nav-wrap">
     <div class="nav-tabs">
-      <button class="tab-btn active" data-tab="mc">📝 Phần I: Trắc nghiệm <span class="tab-count" id="cntMc">0</span></button>
-      <button class="tab-btn" data-tab="tf">✅ Phần II: Đúng / Sai <span class="tab-count" id="cntTf">0</span></button>
-      <button class="tab-btn" data-tab="sa">🔢 Phần III: Trả lời ngắn <span class="tab-count" id="cntSa">0</span></button>
-      <button class="tab-btn" data-tab="exam">⏱️ Luyện Đề (28 câu) <span class="tab-count">50p</span></button>
+      <button class="tab-btn active" data-tab="mc">📝 Trắc nghiệm <span class="tab-count" id="cntMc">0</span></button>
+      <button class="tab-btn" data-tab="tf">✅ Đúng / Sai <span class="tab-count" id="cntTf">0</span></button>
+      <button class="tab-btn" data-tab="sa">🔢 Trả lời ngắn <span class="tab-count" id="cntSa">0</span></button>
+      <button class="tab-btn" data-tab="exam">⏱️ Luyện Đề <span class="tab-count" id="cntExamBadge">50p</span></button>
+      <button class="tab-btn" data-tab="guide">📚 Dạng Toán & Trick Lỏ <span class="tab-count">HK1</span></button>
     </div>
   </div>
 
   <main id="appMain"></main>
 
-  <!-- MODAL IMPORT JSON THỦ CÔNG (KHI TEST OFFLINE HOẶC BỔ SUNG) -->
+  <!-- MODAL QUẢN LÝ DỮ LIỆU & TIẾN ĐỘ -->
   <div class="modal-backdrop" id="importModal">
     <div class="modal">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-        <h3 style="font-size:18px;">📂 Nạp file JSON Chủ đề (cd1 – cd4)</h3>
+        <h3 style="font-size:18px;">⚙️ Quản lý file JSON & Tiến độ ôn tập</h3>
         <button class="btn btn-sm" id="btnCloseModal">✕</button>
       </div>
       <p style="font-size:13px;color:var(--muted);">
-        Khi đẩy lên <strong>Vercel / GitHub Pages</strong>, web sẽ tự động tải <code>cd1.json</code>, <code>cd2.json</code>, <code>cd3.json</code>, <code>cd4.json</code> cùng thư mục.<br />
-        Nếu bạn mở trực tiếp <code>index.html</code> từ máy tính (chế độ <code>file://</code>), hãy chọn các file <code>.json</code> tại đây để lưu vào trình duyệt:
+        • Mọi câu bạn đã chọn/nhập và bài thi thử đang làm dở đều được <strong>tự động lưu trong trình duyệt</strong> — thoát ra vào lại vẫn giữ nguyên tiến độ.<br />
+        • Khi đẩy lên <strong>GitHub Pages / Vercel</strong>, web tự động tải <code>cd1.json</code> – <code>cd4.json</code> mới nhất (không giữ bản cũ trong cache).
       </p>
+
       <label class="dropzone" for="jsonFileInput">
         <div style="font-size:26px;margin-bottom:4px;">📥</div>
-        <div style="font-weight:700;color:var(--primary);">Bấm để chọn 1 hoặc nhiều file (.json)</div>
-        <div style="font-size:12px;color:var(--muted);margin-top:4px;">Hỗ trợ chọn cùng lúc cd1.json, cd2.json, cd3.json, cd4.json</div>
+        <div style="font-weight:700;color:var(--primary);">Nạp file JSON thủ công (khi mở offline)</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:4px;">Chọn 1 hoặc nhiều file cd1.json, cd2.json, cd3.json, cd4.json</div>
         <input type="file" id="jsonFileInput" accept=".json" multiple style="display:none;" />
       </label>
       <div id="importMsg" style="font-size:13px;margin-bottom:12px;"></div>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-        <button class="btn btn-danger btn-sm" id="btnClearLocal">🗑️ Xóa cache cục bộ</button>
-        <button class="btn btn-primary btn-sm" id="btnDoneModal">Xong</button>
+
+      <div style="border-top:1px solid var(--border);padding-top:14px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-danger btn-sm" id="btnResetAllProgress">🧹 Xóa toàn bộ tiến độ làm bài</button>
+          <button class="btn btn-sm" id="btnClearLocal">🗑️ Xóa cache JSON thủ công</button>
+        </div>
+        <button class="btn btn-primary btn-sm" id="btnDoneModal">Đóng</button>
       </div>
     </div>
   </div>
@@ -744,21 +939,416 @@
     ];
 
     const STORAGE_KEY_TOPICS = "sinh12_topics_cache_v1";
+    const STORAGE_KEY_PROGRESS = "sinh12_progress_v2";
+    const STORAGE_KEY_EXAM_SESSION = "sinh12_exam_session_v2";
     const STORAGE_KEY_HISTORY = "sinh12_exam_history_v1";
     const STORAGE_KEY_THEME = "sinh12_theme_v1";
 
+    // ==================== SỔ TAY DẠNG TOÁN, LÍ THUYẾT & TRICK LỎ (HK1 SINH 12) ====================
+    const STUDY_GUIDES = [
+      // --- CHỦ ĐỀ 1 ---
+      {
+        id: "g_cd1_1",
+        topic: "cd1",
+        topicLabel: "Chủ đề 1 • Phân tử",
+        title: "Dạng 1.1: Cấu trúc & Tính toán DNA (N, L, A–T–G–C, Liên kết Hydrogen)",
+        theory: [
+          "DNA gồm 2 mạch polynucleotide chạy song song, ngược chiều, xoắn kép; đơn phân là 4 loại nucleotide: <strong>A, T, G, C</strong>.",
+          "Trên 1 mạch đơn, các nucleotide nối bằng <strong>liên kết phosphodiester</strong>; giữa 2 mạch nối theo <strong>nguyên tắc bổ sung (NTBS)</strong> bằng liên kết hydrogen: <strong>A = T</strong> (2 lk H), <strong>G ≡ C</strong> (3 lk H).",
+          "Mỗi cặp nucleotide dài <strong>3,4 Å</strong>; 1 chu kì xoắn gồm 10 cặp nucleotide (20 nu) dài 34 Å."
+        ],
+        formulas: [
+          "Tổng số nu: <span class='f-code'>N = 2A + 2G = 2(A + G)</span> &nbsp;|&nbsp; Tỉ lệ: <span class='f-code'>%A + %G = 50%</span>",
+          "Chiều dài (Å): <span class='f-code'>L = (N / 2) × 3,4</span> &nbsp;→&nbsp; <span class='f-code'>Số cặp nu = L / 3,4</span> &nbsp;(Đổi: <span class='f-code'>1 μm = 10<sup>4</sup> Å = 10<sup>3</sup> nm</span>)",
+          "Số liên kết hydrogen: <span class='f-code'>H = 2A + 3G = N + G</span>",
+          "Từng mạch đơn: <span class='f-code'>A<sub>1</sub> = T<sub>2</sub> ; T<sub>1</sub> = A<sub>2</sub> ; G<sub>1</sub> = C<sub>2</sub> ; C<sub>1</sub> = G<sub>2</sub></span> &nbsp;|&nbsp; <span class='f-code'>A = T = A<sub>1</sub> + T<sub>1</sub></span> ; <span class='f-code'>G = C = G<sub>1</sub> + C<sub>1</sub></span>"
+        ],
+        example: "DNA dài <strong>5100 Å</strong> có <strong>10% A</strong> → Tổng nu N = (2 × 5100) / 3,4 = <strong>3000</strong>. Vì %A = 10% → %G = 50% − 10% = 40% → G = 40% × 3000 = <strong>1200</strong>.",
+        tricks: [
+          "<strong>Nhớ 2 con số vàng gặp liên tục trong đề:</strong> <span class='f-code'>L = 5100 Å ⇔ N = 3000 (1500 cặp)</span>; <span class='f-code'>L = 4080 Å (0,408 μm) ⇔ N = 2400 (1200 cặp)</span>.",
+          "<strong>Đếm nhanh liên kết H từ 1 đoạn mạch đơn (không cần viết mạch 2):</strong> Đếm thẳng trên mạch đề cho: <span class='f-code'>H = 2 × (số A + số T) + 3 × (số G + số C)</span>. Ví dụ 3'-TAC AAA CCG ATT-5' có 8(A+T) và 4(G+C) → H = 2×8 + 3×4 = 28.",
+          "<strong>Tỉ lệ ngược khi tổng hợp mạch bổ sung:</strong> Nếu mạch khuôn có <span class='f-code'>(T+C)/(A+G) = 0,25 = 1/4</span> (tức T+C = 20%, A+G = 80%) thì mạch mới bổ sung đảo ngược ngay thành <span class='f-code'>A+G = 20% ; T+C = 80%</span>!"
+        ]
+      },
+      {
+        id: "g_cd1_2",
+        topic: "cd1",
+        topicLabel: "Chủ đề 1 • Phân tử",
+        title: "Dạng 1.2: Tái bản DNA & Thí nghiệm phóng xạ <sup>15</sup>N / <sup>14</sup>N",
+        theory: [
+          "Diễn ra theo <strong>2 nguyên tắc</strong>: Nguyên tắc bổ sung (NTBS) và Nguyên tắc bán bảo toàn (giữ lại 1 mạch cũ).",
+          "Enzyme <strong>DNA polymerase</strong> chỉ gắn nu mới vào đầu 3'-OH nên mọi mạch mới luôn tổng hợp theo chiều <strong>5' → 3'</strong>.",
+          "Tính theo chiều tháo xoắn: mạch khuôn <strong>3' → 5'</strong> tổng hợp <strong>liên tục</strong>; mạch khuôn <strong>5' → 3'</strong> tổng hợp <strong>gián đoạn</strong> tạo các đoạn Okazaki, sau đó <strong>DNA ligase</strong> nối lại."
+        ],
+        formulas: [
+          "Sau k lần tái bản từ 1 DNA mẹ: <span class='f-code'>Số DNA con = 2<sup>k</sup></span>",
+          "Số nu tự do môi trường cung cấp: <span class='f-code'>N<sub>mt</sub> = N × (2<sup>k</sup> − 1)</span> (tương tự cho A<sub>mt</sub>, G<sub>mt</sub>)",
+          "Thí nghiệm <sup>15</sup>N chuyển sang <sup>14</sup>N sau k lần nhân đôi (k ≥ 1): <span class='f-code'>DNA nặng (<sup>15</sup>N–<sup>15</sup>N) = 0</span> | <span class='f-code'>DNA lai (<sup>14</sup>N–<sup>15</sup>N) = 2</span> | <span class='f-code'>DNA nhẹ (<sup>14</sup>N–<sup>14</sup>N) = 2<sup>k</sup> − 2</span>"
+        ],
+        example: "DNA có N = 2400 nhân đôi 3 lần → N<sub>mt</sub> = 2400 × (2<sup>3</sup> − 1) = 2400 × 7 = <strong>16 800 nu</strong>. DNA tự nhân đôi tạo 128 DNA con → 2<sup>k</sup> = 128 → <strong>k = 7 lần</strong>.",
+        tricks: [
+          "<strong>Trick thí nghiệm Meselson & Stahl (đề hay gài thời gian 20p, 40p, 80p):</strong> Dù nhân đôi bao nhiêu lần (sau 20p, 40p hay 80p), số lượng phân tử DNA ở <strong>băng trung gian B (lai <sup>14</sup>N–<sup>15</sup>N) LUÔN KHÔNG ĐỔI (= 2)</strong>, còn băng nặng C = 0 ngay từ lần đầu!",
+          "<strong>Mẹo soi chạc chữ Y trong 3 giây:</strong> Tìm mũi tên đi <strong>liền mạch hướng vào đỉnh chạc Y</strong> → mạch khuôn tương ứng của nó phải có <strong>đầu 3' nằm ở ngoài (cửa mở chạc)</strong> và đầu 5' hướng vào đỉnh chạc. Mạch còn lại gián đoạn có mũi tên đi ngược ra ngoài."
+        ]
+      },
+      {
+        id: "g_cd1_3",
+        topic: "cd1",
+        topicLabel: "Chủ đề 1 • Phân tử",
+        title: "Dạng 1.3: Phiên mã, Dịch mã & Quy tắc đọc chiều 3'–5'",
+        theory: [
+          "<strong>Phiên mã:</strong> Enzyme <strong>RNA polymerase</strong> đọc mạch khuôn (mạch gốc) chiều <strong>3' → 5'</strong> để tổng hợp mRNA chiều <strong>5' → 3'</strong>. Vùng điều hòa nằm ở <strong>đầu 3' của mạch gốc</strong>.",
+          "Ở sinh vật nhân thực, gene phân mảnh tạo mRNA sơ khai → cắt bỏ <strong>intron</strong>, nối các <strong>exon</strong> (cắt nối luân phiên có thể tạo nhiều loại mRNA trưởng thành ngắn hơn gene).",
+          "<strong>Dịch mã:</strong> tRNA đóng vai trò “người phiên dịch” mang anticodon khớp bổ sung đối song với codon trên mRNA. Mã mở đầu: <strong>5'-AUG-3'</strong> (Met); 3 mã kết thúc: <strong>5'-UAA-3', 5'-UAG-3', 5'-UGA-3'</strong> (không mã hóa amino acid)."
+        ],
+        formulas: [
+          "Số nu của mRNA (không phân mảnh): <span class='f-code'>rN = N / 2</span> (bằng số nu trên 1 mạch của gene)",
+          "Số codon trên mRNA: <span class='f-code'>rN / 3</span>",
+          "Số amino acid chuỗi polypeptide sơ khai: <span class='f-code'>(rN / 3) − 1</span> &nbsp;|&nbsp; Protein hoàn chỉnh (đã cắt Met mở đầu): <span class='f-code'>(rN / 3) − 2</span>",
+          "Số codon mã hóa tạo từ 3 loại nu A, U, G: <span class='f-code'>3<sup>3</sup> − 3 (mã kết thúc) = 24</span>"
+        ],
+        example: "Mạch khuôn DNA <code>3'-TAC GGA CTT-5'</code> → lấy bổ sung (A–U, T–A, G–C, C–G) ra mRNA <code>5'-AUG CCU GAA-3'</code> → anticodon tương ứng trên tRNA là <code>3'-UAC GGA CUU-5'</code>.",
+        tricks: [
+          "<strong>Bẫy chí mạng đảo đầu 3'→5':</strong> Bộ ba kết thúc viết xuôi là <span class='f-code'>5'-UAA, UAG, UGA-3'</span>, nếu đề viết ngược đầu <strong>3'→5'</strong> thì phải lật ngược từng chữ thành <span class='f-code'>3'-AAU, GAU, AGU-5'</span>! Thấy đáp án <code>3'-UAG-5'</code> hay <code>3'-UAA-5'</code> là bẫy lừa 100%.",
+          "<strong>Trick đổi nhanh sang mRNA không sai chiều:</strong> Đề cho <strong>mạch mã hóa (5'→3')</strong> → giữ nguyên chữ, chỉ đổi <code>T → U</code>. Đề cho <strong>mạch khuôn (3'→5')</strong> → bắt buộc lấy bổ sung (A→U, T→A, G→C, C→G) và đổi đầu thành <code>5'→3'</code>.",
+          "<strong>Tách chiết DNA thực hành:</strong> Nghiền mẫu = phá thành tế bào; Chất tẩy rửa (nước rửa chén) = phá màng tế bào & màng nhân; Cồn lạnh (ethanol) = làm DNA kết tủa trắng nổi lên."
+        ]
+      },
+      {
+        id: "g_cd1_4",
+        topic: "cd1",
+        topicLabel: "Chủ đề 1 • Phân tử",
+        title: "Dạng 1.4: Điều hòa biểu hiện gene — Operon <i>lac</i> ở <i>E. coli</i>",
+        theory: [
+          "Cấu trúc <strong>Operon <i>lac</i></strong> theo đúng trật tự: <strong>Vùng khởi động (P) → Vùng vận hành (O) → Nhóm gene cấu trúc (<i>lacZ, lacY, lacA</i>)</strong>.",
+          "<strong>Gene điều hòa <i>lacI</i></strong> nằm <strong>NGOÀI operon</strong>, luôn phiên mã liên tục cả khi có lẫn không có lactose để tạo protein ức chế.",
+          "<strong>Không có lactose:</strong> Protein ức chế gắn vào vùng O → chặn RNA polymerase → không phiên mã Z, Y, A.<br/><strong>Có lactose:</strong> Chất cảm ứng (allolactose) gắn làm biến đổi cấu hình protein ức chế → không gắn được vào O → RNA polymerase bám vào P phiên mã cả cụm Z, Y, A cùng lúc."
+        ],
+        formulas: [
+          "Số lần phiên mã trong cùng 1 operon: <span class='f-code'>lacZ = lacY = lacA</span> (luôn bằng nhau vì chung 1 mRNA)",
+          "Số phân tử protein tạo ra có thể khác nhau tùy hiệu suất dịch mã của từng vùng gene."
+        ],
+        example: "Đề hỏi: \"Nếu <i>lacA</i> phiên mã 5 lần thì <i>lacZ</i> phiên mã mấy lần?\" → Chắc chắn <strong>5 lần</strong> (không bao giờ khác nhau).",
+        tricks: [
+          "<strong>Hỏi đột biến làm MẤT phiên mã dù CÓ lactose:</strong> Chọn ngay đột biến ở <strong>Vùng khởi động P (promoter)</strong> (RNA polymerase không bám được) hoặc đột biến protein ức chế mất vị trí gắn lactose.",
+          "<strong>Hỏi đột biến làm phiên mã LIÊN TỤC dù KHÔNG CÓ lactose:</strong> Chọn ngay đột biến ở <strong>Vùng vận hành O</strong> (protein ức chế không bám được) hoặc đột biến <strong>gene điều hòa <i>lacI</i></strong> (tạo protein ức chế hỏng)."
+        ]
+      },
+
+      // --- CHỦ ĐỀ 2 ---
+      {
+        id: "g_cd2_1",
+        topic: "cd2",
+        topicLabel: "Chủ đề 2 • Đột biến & NST",
+        title: "Dạng 2.1: Bài toán Đột biến điểm (Thay thế, Mất, Thêm 1 cặp nu)",
+        theory: [
+          "<strong>Đột biến điểm</strong> liên quan đến 1 cặp nucleotide (mất, thêm, thay thế). Thường phát sinh trong giai đoạn <strong>tái bản DNA</strong>.",
+          "<strong>Thể đột biến</strong> là cơ thể mang đột biến <strong>ĐÃ biểu hiện ra kiểu hình</strong> (cá thể dị hợp Aa mang allele lặn a chưa phải thể đột biến).",
+          "Chất <strong>5-bromouracil (5-BU)</strong> gây đột biến thay thế cặp <strong>A–T → G–C</strong> (qua sơ đồ: A–T → A–5BU → G–5BU → G–C)."
+        ],
+        formulas: [
+          "<strong>Chiều dài KHÔNG ĐỔI</strong> → Đột biến <strong>thay thế</strong>: <span class='f-code'>Giảm 1 H: G–C → A–T</span> | <span class='f-code'>Tăng 1 H: A–T → G–C</span> | <span class='f-code'>Không đổi H: A–T ↔ T–A hoặc G–C ↔ C–G</span>",
+          "<strong>Chiều dài GIẢM 3,4 Å (giảm 2 nu)</strong> → <strong>Mất 1 cặp</strong>: <span class='f-code'>Giảm 2 H: mất A–T</span> | <span class='f-code'>Giảm 3 H: mất G–C</span>",
+          "<strong>Chiều dài TĂNG 3,4 Å (tăng 2 nu)</strong> → <strong>Thêm 1 cặp</strong>: <span class='f-code'>Tăng 2 H: thêm A–T</span> | <span class='f-code'>Tăng 3 H: thêm G–C</span>"
+        ],
+        example: "Gene B có G = 600, H = 2600 → 2A = 2600 − 3×600 = 800 → A = 400 → N<sub>B</sub> = 2000. Bị đột biến thay thế 1 cặp nu tạo gene b nhiều hơn 1 liên kết H → N<sub>b</sub> vẫn bằng <strong>2000</strong> (thay 1 cặp A–T bằng 1 cặp G–C).",
+        tricks: [
+          "<strong>Phân biệt 3 kiểu đột biến thay thế trong tích tắc:</strong><br/>• <strong>Đồng nghĩa (câm):</strong> Đổi nu nhưng ra <strong>cùng amino acid</strong> (nhờ tính thoái hóa, vd AAA ↔ AAG đều Lys).<br/>• <strong>Sai nghĩa:</strong> Đổi thành <strong>amino acid khác</strong> (vd hồng cầu hình liềm: Glu → Val).<br/>• <strong>Vô nghĩa:</strong> Biến codon thường thành <strong>codon STOP</strong> (UAA, UAG, UGA) làm chuỗi polypeptide ngắn lại.",
+          "<strong>Bẫy đếm số nu tăng/giảm:</strong> Thay 1 cặp G–C bằng 1 cặp A–T thì số nu loại A <strong>chỉ tăng 1 nu</strong> (và T tăng 1 nu) — KHÔNG phải tăng 2 A!"
+        ]
+      },
+      {
+        id: "g_cd2_2",
+        topic: "cd2",
+        topicLabel: "Chủ đề 2 • Đột biến & NST",
+        title: "Dạng 2.2: Công nghệ DNA tái tổ hợp & Sinh vật biến đổi gene",
+        theory: [
+          "Quy trình công nghệ DNA tái tổ hợp gồm 3 bước chuẩn: <strong>(1) Tách dòng và tạo DNA tái tổ hợp → (2) Biểu hiện gene và phân tích biểu hiện gene → (3) Sản xuất protein tái tổ hợp</strong>.",
+          "Dùng cùng một loại <strong>enzyme giới hạn (restrictase)</strong> cắt cả DNA chứa gene cần chuyển và plasmid tạo các đầu dính bổ sung → nối bằng <strong>DNA ligase</strong>.",
+          "Plasmid cần có <strong>gene đánh dấu</strong> (thường là gene kháng kháng sinh) để chọn lọc tế bào nhận đã mang DNA tái tổ hợp."
+        ],
+        formulas: [
+          "Thứ tự 4 thao tác tạo dòng E. coli mang plasmid tái tổ hợp: <span class='f-code'>Tách DNA & plasmid → Cắt (Restrictase) → Nối (Ligase) → Chuyển vào tế bào nhận</span>",
+          "Thành tựu điển hình: Vi khuẩn <i>E. coli</i> sản xuất <strong>insulin, vaccine</strong>; Lúa <strong>gạo vàng</strong> (β-carotene); <strong>Ngô/Bông Bt</strong> kháng sâu hại."
+        ],
+        example: "Vi khuẩn <i>Bacillus thuringiensis</i> (Bt) là loài tự nhiên cho gene; <strong>cây ngô được chuyển gene Bt</strong> mới là sinh vật biến đổi gene.",
+        tricks: [
+          "<strong>Soi nhanh 2 bẫy hay gài trong câu Đúng/Sai:</strong><br/>1. Tạo động vật chuyển gene (bò, cừu): vi tiêm gene ngoại lai vào <strong>HỢP TỬ</strong> (không phải giao tử!) rồi cấy phôi vào con mang thai hộ → con sinh ra có gene chuyển, KHÔNG giống hệt con cho trứng và con mang thai hộ KHÔNG có gene ngoại lai.<br/>2. <strong>Cừu Dolly</strong> là thành tựu của <strong>nhân bản vô tính (công nghệ tế bào)</strong>, không phải công nghệ DNA tái tổ hợp."
+        ]
+      },
+      {
+        id: "g_cd2_3",
+        topic: "cd2",
+        topicLabel: "Chủ đề 2 • Đột biến & NST",
+        title: "Dạng 2.3: Cấu trúc NST, Nguyên phân & Đột biến cấu trúc NST",
+        theory: [
+          "Mỗi NST đơn là <strong>1 chuỗi nucleosome</strong> (1 phân tử DNA + histone). 1 nucleosome = <strong>146 cặp nu quấn quanh 8 phân tử histone</strong>.",
+          "Các mức xoắn siêu hiển vi (SGK KNTT): <strong>Sợi cơ bản (10 nm) → Sợi nhiễm sắc (30 nm) → Sợi siêu xoắn (300 nm) → Chromatid (700 nm)</strong>. Protein <strong>Condensin</strong> giúp co xoắn ở kì đầu; <strong>Cohesin</strong> gắn 2 chromatid chị em.",
+          "Quan sát tiêu bản NST tốt nhất ở <strong>kì giữa nguyên phân</strong> vì NST co xoắn cực đại."
+        ],
+        formulas: [
+          "Ở kì giữa nguyên phân của tế bào 2n: <span class='f-code'>NST kép = 2n</span> | <span class='f-code'>Tâm động = 2n</span> | <span class='f-code'>Chromatid = 4n</span> | <span class='f-code'>Phân tử DNA trong nhân = 4n</span>",
+          "Tỉ lệ giao tử bình thường khi có k cặp NST bị đột biến cấu trúc ở 1 chiếc (giảm phân bình thường): <span class='f-code'>P = (1/2)<sup>k</sup></span>"
+        ],
+        example: "Cơ thể 2n = 16 bị mất đoạn 1 chiếc ở cặp số 5 và đảo đoạn 1 chiếc ở cặp số 7 → Giao tử bình thường = 1/2 × 1/2 = <strong>1/4 = 0,25</strong>.",
+        tricks: [
+          "<strong>Bảng phân biệt 4 dạng ĐB cấu trúc NST:</strong><br/>• <strong>Mất đoạn:</strong> Giảm số gene → gây chết/hại nặng; dùng loại bỏ gene xấu.<br/>• <strong>Lặp đoạn:</strong> Tăng số bản sao gene → tăng hoạt tính <strong>amylase ở đại mạch</strong>.<br/>• <strong>Đảo đoạn</strong> & <strong>Chuyển đoạn trên cùng 1 NST:</strong> <strong>KHÔNG đổi số lượng & thành phần gene</strong> trên NST đó (chỉ đổi trật tự)!<br/>• <strong>Chuyển đoạn giữa 2 NST KHÔNG tương đồng:</strong> Chuyển gene từ nhóm liên kết này sang nhóm liên kết khác (chú ý: không phải trao đổi đoạn giữa 2 NST tương đồng!)."
+        ]
+      },
+      {
+        id: "g_cd2_4",
+        topic: "cd2",
+        topicLabel: "Chủ đề 2 • Đột biến & NST",
+        title: "Dạng 2.4: Đột biến số lượng NST (Lệch bội & Đa bội)",
+        theory: [
+          "<strong>Lệch bội:</strong> Thay đổi số lượng ở 1 hay vài cặp NST do không phân li NST trong phân bào. Thể một (2n − 1), Thể ba (2n + 1), Thể không (2n − 2), Thể bốn (2n + 2).",
+          "Ở người (2n = 46): <strong>Down</strong> (thể ba NST 21 = 47, cả nam & nữ), <strong>Turner</strong> (XO = 45, chỉ ở nữ), <strong>Klinefelter</strong> (XXY = 47, chỉ ở nam).",
+          "<strong>Tự đa bội</strong> (3n, 4n...): Xử lí <strong>colchicine</strong> ức chế thoi phân bào; cơ quan sinh dưỡng to, chống chịu tốt; đa bội lẻ (3n) bất thụ không hạt, đa bội chẵn (4n) hữu thụ.<br/><strong>Dị đa bội (Song nhị bội):</strong> Lai xa (AA × BB → AB bất thụ) + đa bội hóa → <strong>AABB</strong> hữu thụ."
+        ],
+        formulas: [
+          "Thể một: <span class='f-code'>2n − 1</span> (tạo bởi giao tử n × (n − 1)) &nbsp;|&nbsp; Thể ba: <span class='f-code'>2n + 1</span> (tạo bởi giao tử n × (n + 1))",
+          "Thể tam bội: <span class='f-code'>3n</span> (tạo bởi n × 2n) &nbsp;|&nbsp; Thể tứ bội: <span class='f-code'>4n</span> (tạo bởi 2n × 2n)"
+        ],
+        example: "Loài có 6 cặp NST (Aa, Bb, Dd, Ee, Hh, Gg): cơ thể <code>AaBbdEeHhGg</code> thiếu 1 chiếc cặp D → <strong>thể một nhiễm (2n − 1)</strong>; cơ thể <code>AaBbDdEeHhGgg</code> dư 1 chiếc cặp G → <strong>thể ba nhiễm (2n + 1)</strong>.",
+        tricks: [
+          "<strong>Bẫy nguyên phân tế bào soma:</strong> Không phân li 1 cặp NST trong <strong>nguyên phân tế bào soma</strong> chỉ tạo ra <strong>thể khảm</strong> (một cụm tế bào bất thường), KHÔNG tạo thể ba toàn cơ thể!",
+          "<strong>Bẫy quan sát tiêu bản:</strong> Thấy 1 tế bào có 15 NST (ở loài 2n = 14) chỉ mới <strong>gợi ý</strong> thể ba, cần quan sát nhiều tế bào để kết luận chắc chắn."
+        ]
+      },
+
+      // --- CHỦ ĐỀ 3 ---
+      {
+        id: "g_cd3_1",
+        topic: "cd3",
+        topicLabel: "Chủ đề 3 • Quy luật DT",
+        title: "Dạng 3.1: Quy luật Mendel (Phân li, PLĐL) & Tương tác gene",
+        theory: [
+          "<strong>Phân li độc lập (PLĐL):</strong> Các cặp gene nằm trên các cặp NST tương đồng <strong>khác nhau</strong> → tách riêng từng cặp rồi <strong>nhân xác suất</strong>.",
+          "<strong>Lai phân tích (A_ × aa):</strong> Xác định kiểu gene cá thể trội (nếu ra 1:1 → Aa; nếu ra 100% trội → AA).",
+          "<strong>Tương tác gene không allele:</strong> Thực chất là <strong>sản phẩm (protein/enzyme)</strong> của các gene không allele tương tác với nhau quy định 1 kiểu hình (tỉ lệ 9:7, 9:6:1, 9:3:4...)."
+        ],
+        formulas: [
+          "Phép lai 1 cặp: <span class='f-code'>Aa × Aa → 1/4 AA : 2/4 Aa : 1/4 aa</span> (3 trội : 1 lặn). Trong số trội: <span class='f-code'>AA = 1/3 ; Aa = 2/3</span>",
+          "Phép lai n cặp dị hợp PLĐL (AaBb... × AaBb...): Số KG = <span class='f-code'>3<sup>n</sup></span> | Số KH = <span class='f-code'>2<sup>n</sup></span> | Đồng hợp n cặp = <span class='f-code'>(1/2)<sup>n</sup></span>",
+          "Tương tác bổ sung 9 đỏ (A_B_) : 7 trắng (A_bb + aaB_ + aabb):<br/>• Trong số cây trắng (7/16), <strong>cây thuần chủng</strong> (AAbb, aaBB, aabb) = <span class='f-code'>3/7</span>; cây <strong>aabb</strong> = <span class='f-code'>1/7</span>."
+        ],
+        example: "Phép lai <code>AaBbCcDd × AaBbCcDd</code> tìm tỉ lệ <code>A-bbC-D-</code> → tách 4 cặp: (3/4) × (1/4) × (3/4) × (3/4) = <strong>27/256 ≈ 0,11</strong>.",
+        tricks: [
+          "<strong>Hỏi tỉ lệ dị hợp 1 cặp của AaBb × AaBb (PLĐL):</strong> Cứ nhớ luôn <strong>50% (8/16)</strong>; đồng hợp 2 cặp = <strong>25% (4/16)</strong>; dị hợp 2 cặp = <strong>25% (4/16)</strong>.",
+          "<strong>Trội không hoàn toàn (hoa mõm chó):</strong> Đỏ (AA) × Trắng (aa) → F<sub>1</sub> 100% Hồng (Aa) → F<sub>2</sub>: <strong>1 đỏ : 2 hồng : 1 trắng</strong>."
+        ]
+      },
+      {
+        id: "g_cd3_2",
+        topic: "cd3",
+        topicLabel: "Chủ đề 3 • Quy luật DT",
+        title: "Dạng 3.2: Liên kết gene, Hoán vị gene & Bản đồ di truyền",
+        theory: [
+          "Các gene cùng nằm trên 1 NST tạo thành 1 nhóm gene liên kết; <strong>số nhóm gene liên kết = n</strong> (bộ NST đơn bội).",
+          "Tần số hoán vị gene <strong>f luôn ≤ 50%</strong> (1% HVG = 1 cM). Các gene nằm càng <strong>xa nhau</strong> thì f càng <strong>lớn</strong>.",
+          "<strong>Lưu ý đặc biệt ở ruồi giấm:</strong> Con cái có hoán vị gene, <strong>con đực liên kết hoàn toàn (không hoán vị)</strong>!"
+        ],
+        formulas: [
+          "Tỉ lệ giao tử ở cơ thể dị hợp 2 cặp (tần số HVG là f):<br/>• Giao tử hoán vị = <span class='f-code'>f / 2</span> (≤ 25%) &nbsp;|&nbsp; Giao tử liên kết = <span class='f-code'>(1 − f) / 2 = 0,5 − f/2</span> (≥ 25%)",
+          "Liên hệ số tế bào giảm phân có hoán vị: <span class='f-code'>Tỉ lệ tế bào có HVG = 2f</span> &nbsp;|&nbsp; <span class='f-code'>Tỉ lệ tế bào KHÔNG HVG = 1 − 2f</span>",
+          "<strong>Công thức siêu tốc cho P (dị hợp 2 cặp) × P (dị hợp 2 cặp)</strong> (trội hoàn toàn):<br/>• <span class='f-code'>A_B_ = 0,5 + aabb</span> &nbsp;|&nbsp; <span class='f-code'>A_bb = aaB_ = 0,25 − aabb</span>"
+        ],
+        example: "Cây thân cao, hoa đỏ tự thụ phấn ra <strong>1% aabb</strong> → giao tử ab = √0,01 = 0,1 (&lt; 0,25 → ab là giao tử hoán vị) → P có KG <strong>Ab/aB</strong>, f = 2×0,1 = <strong>20%</strong>. Suy ngay: A_bb = 0,25 − 0,01 = <strong>24%</strong>; đồng hợp 1 cặp = 4×(2×0,1×0,4) = <strong>32%</strong>.",
+        tricks: [
+          "<strong>Trick tìm số tế bào không hoán vị (cực hay ra TLN):</strong> f = 18% trong 1000 tế bào sinh tinh → số tế bào có hoán vị = 2 × 18% × 1000 = 360 → số tế bào <strong>không hoán vị</strong> = 1000 − 360 = <strong>640</strong>.",
+          "<strong>Trick lập bản đồ 4 gene (a, b, c, d):</strong> Khoanh ngay cặp có khoảng cách <strong>LỚN NHẤT</strong> đặt ra 2 đầu mút (vd a–d = 21%), sau đó ghép các đoạn nhỏ cộng lại khớp đúng 21% (a–c = 4, c–b = 7, b–d = 10 → 4+7+10 = 21) ⇒ thứ tự <strong>a – c – b – d</strong>!"
+        ]
+      },
+      {
+        id: "g_cd3_3",
+        topic: "cd3",
+        topicLabel: "Chủ đề 3 • Quy luật DT",
+        title: "Dạng 3.3: Di truyền liên kết với giới tính (NST X, Y)",
+        theory: [
+          "<strong>XX (cái) – XY (đực):</strong> Người, thú (thỏ, chuột...), ruồi giấm. &nbsp;|&nbsp; <strong>ZW (cái) – ZZ (đực):</strong> Chim, gà, bướm, một số cá.",
+          "Trên cặp XY có <strong>vùng tương đồng</strong> (gene tồn tại thành cặp trên cả X và Y) và <strong>vùng không tương đồng</strong> (chỉ có trên X hoặc chỉ có trên Y).",
+          "Gene lặn trên vùng không tương đồng của X (mù màu, máu khó đông): <strong>di truyền chéo</strong> (ông ngoại bệnh → mẹ mang gene X<sup>A</sup>X<sup>a</sup> → con trai bệnh X<sup>a</sup>Y)."
+        ],
+        formulas: [
+          "Phép lai chuẩn: <span class='f-code'>X<sup>A</sup>X<sup>a</sup> × X<sup>A</sup>Y → 1/4 X<sup>A</sup>X<sup>A</sup> : 1/4 X<sup>A</sup>X<sup>a</sup> : 1/4 X<sup>A</sup>Y : 1/4 X<sup>a</sup>Y</span>",
+          "Tỉ lệ kiểu hình: <strong>3 bình thường : 1 con trai bị bệnh</strong> (100% con gái bình thường; 1/2 con trai bị bệnh)."
+        ],
+        example: "Mẹ bình thường có bố bị máu khó đông (→ mẹ X<sup>H</sup>X<sup>h</sup>) lấy chồng bình thường (X<sup>H</sup>Y). Nếu họ sinh được <strong>1 con gái bình thường</strong>, xác suất con gái đó không mang allele h (X<sup>H</sup>X<sup>H</sup>) là <strong>1/2 = 50%</strong> (chú ý: KHÔNG phải 25%!).",
+        tricks: [
+          "<strong>Soi nhanh 2 dạng câu hỏi bẫy mẫu số:</strong><br/>• Hỏi <em>“Xác suất sinh 1 con trai bị bệnh”</em> (chưa biết giới tính) → <strong>1/4 (25%)</strong>.<br/>• Hỏi <em>“Biết đã sinh con trai / trong số con trai, xác suất bị bệnh”</em> → <strong>1/2 (50%)</strong>.",
+          "<strong>Mẹ bị bệnh lặn trên X (X<sup>a</sup>X<sup>a</sup>):</strong> 100% con trai sinh ra chắc chắn bị bệnh (bất kể bố kiểu gene gì và có hoán vị hay không!)."
+        ]
+      },
+      {
+        id: "g_cd3_4",
+        topic: "cd3",
+        topicLabel: "Chủ đề 3 • Quy luật DT",
+        title: "Dạng 3.4: Biện luận Phả hệ, Đếm số người biết KG & Xác suất người",
+        theory: [
+          "<strong>Bước 1 — Xác định Trội hay Lặn:</strong><br/>• Bố mẹ bình thường sinh con bệnh → <strong>Gene lặn</strong>.<br/>• Bố mẹ đều bệnh sinh con bình thường → <strong>Gene trội</strong>.",
+          "<strong>Bước 2 — Xác định NST thường hay NST X:</strong><br/>• Với <strong>gene lặn</strong>: Loại NST X khi có <strong>Bố bình thường sinh con gái bệnh</strong> HOẶC <strong>Mẹ bệnh sinh con trai bình thường</strong>.<br/>• Với <strong>gene trội</strong>: Loại NST X khi có <strong>Bố bệnh sinh con gái bình thường</strong> HOẶC <strong>Mẹ bình thường sinh con trai bệnh</strong>.",
+          "<strong>Sàng lọc trước sinh:</strong> Chọc dò dịch ối (tuần 14–16) & Sinh thiết tua nhau thai (tuần 8–10) đều thu tế bào thai nhi nên phát hiện được <strong>cả đột biến NST lẫn đột biến gene</strong> (như phenylketo niệu)."
+        ],
+        formulas: [
+          "Người bình thường có bố mẹ đều dị hợp (Aa × Aa, tức có anh/chị/em bị bệnh aa): xác suất mang kiểu gene dị hợp <span class='f-code'>Aa = 2/3</span>, đồng hợp <span class='f-code'>AA = 1/3</span>.",
+          "Hai người đều có xác suất 2/3 Aa kết hôn: xác suất sinh 1 con bệnh <span class='f-code'>= (2/3) × (2/3) × (1/4) = 1/9</span>.",
+          "Xác suất sinh <strong>k con đều bệnh</strong> (trong cùng cặp vợ chồng trên): <span class='f-code'>= (2/3 × 2/3) × (1/4)<sup>k</sup></span> (nhân điều kiện bố mẹ Aa 1 lần duy nhất!)."
+        ],
+        example: "Cặp vợ chồng đều bình thường nhưng mỗi người có 1 em bị bệnh lặn NST thường → XS sinh 1 con bệnh = 2/3×2/3×1/4 = <strong>1/9</strong>; XS sinh 3 con đều bệnh = (2/3×2/3)×(1/4)<sup>3</sup> = <strong>1/144</strong> (không phải 1/729).",
+        tricks: [
+          "<strong>⚠️ TUYỆT ĐỐI KHÔNG dính bẫy loại X:</strong> Thấy “bố bệnh lặn sinh con gái bình thường” <strong>KHÔNG được loại NST X</strong> (vì X<sup>a</sup>Y × X<sup>A</sup>X<sup>A</sup> → 100% X<sup>A</sup>X<sup>a</sup> con gái bình thường!).",
+          "<strong>Trick đếm nhanh số người biết chắc chắn kiểu gene (bệnh lặn NST thường):</strong> Gạch dấu tích vào đúng 3 nhóm (không đếm trùng):<br/>(1) Tất cả người <strong>bị bệnh</strong> (= aa);<br/>(2) Người bình thường có <strong>BỐ hoặc MẸ bị bệnh</strong> (= Aa);<br/>(3) Người bình thường có <strong>CON bị bệnh</strong> (= Aa).<br/>Cộng lại là ra chuẩn 100%, không bao giờ sót người!"
+        ]
+      },
+
+      // --- CHỦ ĐỀ 4 ---
+      {
+        id: "g_cd4_1",
+        topic: "cd4",
+        topicLabel: "Chủ đề 4 • Ngoài nhân & QT",
+        title: "Dạng 4.1: Di truyền ngoài nhân (Tế bào chất) & Thường biến",
+        theory: [
+          "<strong>Di truyền ngoài nhân (Correns, 1909 trên cây hoa phấn):</strong> Gene nằm trên DNA vòng trần ở <strong>ti thể và lục lạp</strong>. Lai thuận nghịch cho kết quả khác nhau, đời con mang kiểu hình giống mẹ (<strong>dòng mẹ</strong>), phân chia không đều khi phân bào.",
+          "<strong>Phòng bệnh ti thể ở người:</strong> Chuyển nhân tế bào trứng của mẹ sang trứng đã loại nhân của người hiến tặng → em bé không mang ti thể bệnh của mẹ, mang DNA nhân của bố mẹ và DNA ti thể của người hiến trứng.",
+          "<strong>Thường biến (mềm dẻo kiểu hình):</strong> 1 kiểu gene biểu hiện thành nhiều kiểu hình trước môi trường khác nhau; <strong>không đổi kiểu gene, không di truyền</strong>. Tập hợp các kiểu hình đó gọi là <strong>mức phản ứng</strong> (tính trạng số lượng mức phản ứng rộng, chất lượng hẹp)."
+        ],
+        formulas: [
+          "Lai tế bào chất: <span class='f-code'>♀ Kiểu hình M × ♂ Kiểu hình B → F<sub>1</sub>: 100% Kiểu hình M</span>",
+          "Nếu cây mẹ là <strong>lá khảm</strong> (chứa cả lục lạp xanh & trắng) → đời con có thể ra cả 3 loại: xanh, trắng, khảm."
+        ],
+        example: "Lấy hạt phấn hoa vàng thụ phấn cho cây hoa xanh (di truyền TBC) → F<sub>1</sub> 100% hoa xanh → F<sub>1</sub> tự thụ phấn → F<sub>2</sub> vẫn <strong>100% hoa xanh</strong>.",
+        tricks: [
+          "<strong>Thỏ Himalaya:</strong> Thần chú <strong>“Lạnh = Đen, Nóng = Trắng”</strong>. Cạo lông buộc cục đá vào lưng hay tai thì chỗ đó lạnh → lông mọc lại màu <strong>ĐEN</strong>!",
+          "<strong>Xét nghiệm huyết thống em bé chuyển nhân trứng:</strong> KHÔNG dùng DNA ti thể để nhận mẹ sinh học (vì DNA ti thể là của người hiến trứng), phải dùng DNA trong nhân."
+        ]
+      },
+      {
+        id: "g_cd4_2",
+        topic: "cd4",
+        topicLabel: "Chủ đề 4 • Ngoài nhân & QT",
+        title: "Dạng 4.2: Quần thể Ngẫu phối & Định luật Hardy–Weinberg",
+        theory: [
+          "<strong>Vốn gene:</strong> Toàn bộ các allele của tất cả các gene trong quần thể tại 1 thời điểm xác định.",
+          "<strong>5 điều kiện cân bằng Hardy–Weinberg:</strong> Kích thước lớn, giao phối ngẫu nhiên, không đột biến, không chọn lọc tự nhiên, không di – nhập gene.",
+          "Quần thể chưa cân bằng (xét 1 gene có 2 allele trên NST thường) chỉ cần <strong>1 thế hệ ngẫu phối</strong> sẽ đạt trạng thái cân bằng."
+        ],
+        formulas: [
+          "Từ cấu trúc <span class='f-code'>xAA + yAa + zaa = 1</span>: Tần số allele <span class='f-code'>p(A) = x + y/2</span> ; <span class='f-code'>q(a) = z + y/2</span>",
+          "Điều kiện cân bằng: <span class='f-code'>y = 2√(xz)</span> (tức <span class='f-code'>y<sup>2</sup> = 4xz</span>) &nbsp;⇔&nbsp; <span class='f-code'>p<sup>2</sup>AA + 2pqAa + q<sup>2</sup>aa = 1</span>",
+          "Tỉ lệ dị hợp <strong>trong tổng số cá thể kiểu hình trội</strong>: <span class='f-code'>2pq / (p<sup>2</sup> + 2pq) = 2q / (1 + q)</span>"
+        ],
+        example: "Quần thể cân bằng có 9% hoa trắng (aa) → q<sup>2</sup> = 0,09 → q = 0,3; p = 0,7 → 0,49AA : 0,42Aa : 0,09aa. Hoa đỏ = 91%. Trong số hoa đỏ, đồng hợp AA chiếm <strong>49/91</strong>; dị hợp Aa chiếm <strong>42/91</strong>.",
+        tricks: [
+          "<strong>Thuộc lòng 5 bộ số Hardy–Weinberg để bấm 2 giây ra đáp án:</strong><br/>• <code>0,1 – 0,9</code> → <strong>0,81 : 0,18 : 0,01</strong><br/>• <code>0,2 – 0,8</code> → <strong>0,64 : 0,32 : 0,04</strong><br/>• <code>0,3 – 0,7</code> → <strong>0,49 : 0,42 : 0,09</strong><br/>• <code>0,4 – 0,6</code> → <strong>0,36 : 0,48 : 0,16</strong><br/>• <code>0,5 – 0,5</code> → <strong>0,25 : 0,50 : 0,25</strong> (<em>dị hợp 2pq đạt MAX khi p = q = 0,5!</em>)",
+          "<strong>Xếp thứ tự tăng dần tần số dị hợp 2pq:</strong> Tần số p càng <strong>gần 0,5</strong> thì dị hợp càng <strong>LỚN</strong>! (vd p = 0,2 → 0,3 → 0,6 → 0,5 tăng dần theo độ gần 0,5)."
+        ]
+      },
+      {
+        id: "g_cd4_3",
+        topic: "cd4",
+        topicLabel: "Chủ đề 4 • Ngoài nhân & QT",
+        title: "Dạng 4.3: Quần thể Tự thụ phấn & Giao phối có chọn lọc (Cùng màu lông)",
+        theory: [
+          "<strong>Tự thụ phấn / giao phối gần:</strong> <strong>KHÔNG làm thay đổi tần số allele</strong>, nhưng làm <strong>giảm dần tỉ lệ dị hợp, tăng dần tỉ lệ đồng hợp</strong> qua các thế hệ.",
+          "Quần thể chỉ gồm kiểu gene đồng hợp (100% AA hoặc 100% aa) khi tự thụ phấn có cấu trúc di truyền <strong>không đổi</strong>."
+        ],
+        formulas: [
+          "Sau n thế hệ tự thụ phấn từ <span class='f-code'>xAA + yAa + zaa = 1</span>:<br/>• <span class='f-code'>Aa(F<sub>n</sub>) = y / 2<sup>n</sup></span><br/>• <span class='f-code'>AA(F<sub>n</sub>) = x + y(1 − 1/2<sup>n</sup>) / 2</span><br/>• <span class='f-code'>aa(F<sub>n</sub>) = z + y(1 − 1/2<sup>n</sup>) / 2</span>",
+          "<strong>Công thức bài toán “Chỉ các cá thể CÙNG MÀU LÔNG mới giao phối với nhau”</strong> (từ xAA + yAa + zaa = 1):<br/>• Trong nhóm trội (tỉ lệ <span class='f-code'>T = x + y</span>), tần số allele lặn nội bộ là <span class='f-code'>q' = (y/2) / T</span><br/>• Đời con thu được: <span class='f-code'>Kiểu hình trội = T × [1 − (q')<sup>2</sup>]</span> &nbsp;|&nbsp; <span class='f-code'>aa mới = z + T × (q')<sup>2</sup></span>"
+        ],
+        example: "QT I có <code>0,09AA : 0,42Aa : 0,49aa</code>, chỉ cá thể cùng màu giao phối với nhau → Nhóm trội T = 0,51; q' = 0,21 / 0,51 = 7/17 → Tỉ lệ lông trắng (trội) đời con = 0,51 × [1 − (7/17)<sup>2</sup>] = (51/100) × (240/289) = <strong>36/85</strong>!",
+        tricks: [
+          "<strong>Hỏi tỉ lệ hoa trắng TĂNG THÊM bao nhiêu sau n thế hệ tự thụ phấn:</strong> Bỏ qua x và z, lấy thẳng 1 dòng <span class='f-code'>Δaa = y × (1 − 1/2<sup>n</sup>) / 2</span>! (vd y = 80%, n = 3 → 0,8 × 7 / 16 = <strong>35%</strong>).",
+          "<strong>Tìm thế hệ n biết kiểu hình trội/lặn ở F<sub>n</sub>:</strong> Lấy <code>aa(F<sub>n</sub>) − aa(P)</code> rồi cho bằng <code>(y/2) × (1 − 1/2<sup>n</sup>)</code>, giải 2 dòng ra ngay n!"
+        ]
+      }
+    ];
+
+    const TRAP_MATRIX = [
+      {
+        sign: "Đề cho bộ ba kết thúc viết chiều 3' → 5'",
+        wrong: "Chọn 3'-UAG-5', 3'-UAA-5', 3'-UGA-5'",
+        cause: "Đọc lướt mặt chữ mà không để ý đầu 3' – 5' đã bị đảo ngược.",
+        rule: "Mã kết thúc chuẩn 5'→3' là UAA, UAG, UGA → viết ngược 3'→5' phải là <strong>3'-AAU, GAU, AGU-5'</strong>.",
+        example: "Đề 03 CĐ1 Câu 15 chọn D (3'GAU5'; 3'AAU5'; 3'AGU5').",
+        check: "Đầu 5' của bộ ba đang nằm bên trái hay bên phải?"
+      },
+      {
+        sign: "Đọc mRNA từ mạch khuôn 3' → 5'",
+        wrong: "Giữ nguyên mạch đề cho rồi đổi T thành U",
+        cause: "Nhầm giữa mạch khuôn (3'→5') với mạch mã hóa (5'→3').",
+        rule: "Mạch khuôn 3'→5' phải lấy <strong>bổ sung ngược</strong> (A–U, T–A, G–C, C–G) để tạo mRNA 5'→3'.",
+        example: "Khuôn 3'-TAC-5' → mRNA 5'-AUG-3' (không phải 5'-UAC-3').",
+        check: "Đề cho mạch khuôn (mạch gốc) hay mạch bổ sung (mã hóa)?"
+      },
+      {
+        sign: "Phả hệ: Bố bị bệnh lặn, con gái bình thường",
+        wrong: "Kết luận chắc chắn không nằm trên NST X",
+        cause: "Quên mẹ bình thường có thể có kiểu gene đồng hợp trội X<sup>A</sup>X<sup>A</sup>.",
+        rule: "X<sup>a</sup>Y × X<sup>A</sup>X<sup>A</sup> → 100% X<sup>A</sup>X<sup>a</sup> (con gái bình thường). Chỉ loại lặn trên X khi có <strong>bố bt sinh gái bệnh</strong> hoặc <strong>mẹ bệnh sinh trai bt</strong>.",
+        example: "Phả hệ II<sub>2</sub> × II<sub>3</sub> bình thường sinh gái III<sub>2</sub> bệnh mới loại được X.",
+        check: "Nếu bố X<sup>a</sup>Y và mẹ X<sup>A</sup>X<sup>A</sup>, con gái có bị bệnh không?"
+      },
+      {
+        sign: "Hỏi tỉ lệ AA hoặc Aa “trong số cá thể kiểu hình trội”",
+        wrong: "Lấy thẳng p<sup>2</sup> hoặc 2pq của toàn quần thể",
+        cause: "Nhầm không gian mẫu toàn quần thể (= 1) với nhóm kiểu hình trội (= p<sup>2</sup> + 2pq).",
+        rule: "Phải chia cho mẫu số thu hẹp <strong>(p<sup>2</sup> + 2pq)</strong>: Aa/trội = 2pq/(p<sup>2</sup>+2pq).",
+        example: "q<sup>2</sup> = 0,09 → hoa đỏ = 91%, AA trong hoa đỏ = <strong>49/91</strong> (không phải 49%).",
+        check: "Câu hỏi đang tính trên toàn quần thể hay chỉ trong nhóm trội/hoa đỏ?"
+      },
+      {
+        sign: "Hỏi “họ sinh được 1 con gái, xác suất không mang allele bệnh”",
+        wrong: "Lấy 1/4 (25%) tính trên tổng cả trai lẫn gái",
+        cause: "Quên đề đã chốt giới tính là con gái nên mẫu số chỉ còn 1/2 (nhóm con gái).",
+        rule: "X<sup>H</sup>X<sup>h</sup> × X<sup>H</sup>Y có 2 kiểu gene con gái (1/2 X<sup>H</sup>X<sup>H</sup> : 1/2 X<sup>H</sup>X<sup>h</sup>) → đáp án là <strong>50%</strong>.",
+        example: "Đề 03 CĐ3 II.3 ý d (25% là SAI, đúng phải là 50%).",
+        check: "Đề hỏi “sinh con gái không mang bệnh” hay “đã sinh được 1 con gái, XS...”?"
+      },
+      {
+        sign: "Thay 1 cặp G–C bằng 1 cặp A–T",
+        wrong: "Cho rằng tổng số nu loại A tăng 2 nucleotide",
+        cause: "Nhầm 1 cặp A–T (gồm 1 A + 1 T) thành 2 nu loại A.",
+        rule: "1 cặp A–T chỉ tăng <strong>1 nu loại A</strong> và 1 nu loại T; số liên kết H giảm 1.",
+        example: "Đề 01 CĐ2 III.2 ý (3) nói A tăng 2 nu là SAI.",
+        check: "Một cặp A–T chứa mấy nucleotide loại A?"
+      },
+      {
+        sign: "Quần thể có 100% kiểu hình trội (hạt vàng)",
+        wrong: "Kết luận chắc chắn cân bằng Hardy–Weinberg",
+        cause: "Quên kiểu hình trội có thể trộn lẫn cả AA lẫn Aa (vd 50% AA : 50% Aa).",
+        rule: "Chỉ quần thể <strong>100% đồng hợp lặn (aa)</strong> hoặc 100% đồng hợp trội (AA) mới chắc chắn luôn cân bằng.",
+        example: "Đề 01 CĐ4 III.4: Quần thể 100% hạt xanh (bb) luôn cân bằng.",
+        check: "100% kiểu hình trội đã chắc chắn 100% kiểu gene AA chưa?"
+      },
+      {
+        sign: "Ruồi giấm đực dị hợp 2 cặp gene liên kết (AB/ab)",
+        wrong: "Tính hoán vị gene ở cả ruồi đực lẫn ruồi cái",
+        cause: "Quên đặc điểm sinh học kinh điển của ruồi giấm.",
+        rule: "Ở ruồi giấm, <strong>chỉ con cái có hoán vị gene</strong>; con đực luôn liên kết hoàn toàn (cho 2 loại giao tử tỉ lệ 1 : 1).",
+        example: "Đề 01 CĐ3 III.5: Ruồi đực aB/ab chỉ tạo 0,5 aB : 0,5 ab.",
+        check: "Đối tượng đề bài có phải ruồi giấm đực không?"
+      }
+    ];
+
+    // ==================== STATE ====================
     const state = {
-      topics: {},        // { cd1: {...}, cd2: {...} }
-      sourceMode: "checking", // "server" | "local" | "mixed" | "empty"
+      topics: {},
+      sourceMode: "checking",
       activeTab: "mc",
       filters: {
-        mc: { topic: "all", exam: "all", search: "", instant: true },
-        tf: { topic: "all", exam: "all", search: "", instant: true },
-        sa: { topic: "all", exam: "all", search: "", instant: true }
+        mc: { topic: "all", exam: "all", status: "all", search: "", instant: true },
+        tf: { topic: "all", exam: "all", status: "all", search: "", instant: true },
+        sa: { topic: "all", exam: "all", status: "all", search: "", instant: true }
       },
-      practiceOrder: { mc: null, tf: null, sa: null },
+      practiceOrderIds: { mc: null, tf: null, sa: null },
       practiceAnswers: { mc: {}, tf: {}, sa: {} },
       practiceSubmitted: { mc: false, tf: false, sa: false },
+      guide: {
+        topic: "all",
+        search: "",
+        collapsed: {}
+      },
       exam: {
         active: false,
         submitted: false,
@@ -773,6 +1363,117 @@
         flags: {}
       }
     };
+
+    // ==================== PERSISTENCE (AUTO-SAVE) ====================
+    function loadSavedProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_PROGRESS);
+        if (raw) {
+          const p = JSON.parse(raw);
+          if (p.activeTab) state.activeTab = p.activeTab;
+          if (p.filters) {
+            ["mc", "tf", "sa"].forEach(k => {
+              if (p.filters[k]) state.filters[k] = { ...state.filters[k], ...p.filters[k] };
+            });
+          }
+          if (p.practiceAnswers) {
+            state.practiceAnswers = {
+              mc: p.practiceAnswers.mc || {},
+              tf: p.practiceAnswers.tf || {},
+              sa: p.practiceAnswers.sa || {}
+            };
+          }
+          if (p.practiceSubmitted) {
+            state.practiceSubmitted = {
+              mc: !!p.practiceSubmitted.mc,
+              tf: !!p.practiceSubmitted.tf,
+              sa: !!p.practiceSubmitted.sa
+            };
+          }
+          if (p.practiceOrderIds) {
+            state.practiceOrderIds = {
+              mc: p.practiceOrderIds.mc || null,
+              tf: p.practiceOrderIds.tf || null,
+              sa: p.practiceOrderIds.sa || null
+            };
+          }
+          if (p.guide) {
+            state.guide = { ...state.guide, ...p.guide };
+          }
+        }
+      } catch (e) {
+        console.warn("Lỗi đọc tiến độ:", e);
+      }
+
+      try {
+        const rawEx = localStorage.getItem(STORAGE_KEY_EXAM_SESSION);
+        if (rawEx) {
+          const ex = JSON.parse(rawEx);
+          state.exam.active = !!ex.active;
+          state.exam.submitted = !!ex.submitted;
+          if (Array.isArray(ex.selectedTopics) && ex.selectedTopics.length) state.exam.selectedTopics = ex.selectedTopics;
+          if (ex.durationMin) state.exam.durationMin = ex.durationMin;
+          if (typeof ex.remainingSec === "number") state.exam.remainingSec = ex.remainingSec;
+          if (Array.isArray(ex.mc)) state.exam.mc = ex.mc;
+          if (Array.isArray(ex.tf)) state.exam.tf = ex.tf;
+          if (Array.isArray(ex.sa)) state.exam.sa = ex.sa;
+          if (ex.answers) state.exam.answers = { mc: ex.answers.mc || {}, tf: ex.answers.tf || {}, sa: ex.answers.sa || {} };
+          if (ex.flags) state.exam.flags = ex.flags;
+        }
+      } catch (e) {
+        console.warn("Lỗi đọc phiên thi:", e);
+      }
+    }
+
+    let savePulseTimer = null;
+    function flashSaveBadge() {
+      const el = document.getElementById("saveStatusBadge");
+      if (!el) return;
+      el.textContent = "💾 Đã lưu";
+      clearTimeout(savePulseTimer);
+      savePulseTimer = setTimeout(() => {
+        el.textContent = "💾 Tự lưu";
+      }, 1400);
+    }
+
+    function saveProgress() {
+      try {
+        const payload = {
+          activeTab: state.activeTab,
+          filters: state.filters,
+          practiceAnswers: state.practiceAnswers,
+          practiceSubmitted: state.practiceSubmitted,
+          practiceOrderIds: state.practiceOrderIds,
+          guide: state.guide
+        };
+        localStorage.setItem(STORAGE_KEY_PROGRESS, JSON.stringify(payload));
+        updateGlobalProgress();
+        flashSaveBadge();
+      } catch (e) {
+        console.warn("Không thể lưu tiến độ:", e);
+      }
+    }
+
+    function saveExamSession() {
+      try {
+        const payload = {
+          active: state.exam.active,
+          submitted: state.exam.submitted,
+          selectedTopics: state.exam.selectedTopics,
+          durationMin: state.exam.durationMin,
+          remainingSec: state.exam.remainingSec,
+          mc: state.exam.mc,
+          tf: state.exam.tf,
+          sa: state.exam.sa,
+          answers: state.exam.answers,
+          flags: state.exam.flags
+        };
+        localStorage.setItem(STORAGE_KEY_EXAM_SESSION, JSON.stringify(payload));
+        updateExamTabBadge();
+      } catch (e) {
+        console.warn("Không thể lưu phiên thi:", e);
+      }
+    }
 
     // ==================== UTILITIES ====================
     function shuffle(arr) {
@@ -833,6 +1534,23 @@
       return list;
     }
 
+    function getOrderedQuestions(type) {
+      const all = getAllQuestions(type, "all");
+      const orderIds = state.practiceOrderIds[type];
+      if (!Array.isArray(orderIds) || orderIds.length === 0) return all;
+      const map = new Map(all.map(q => [q.id, q]));
+      const ordered = [];
+      orderIds.forEach(id => {
+        if (map.has(id)) {
+          ordered.push(map.get(id));
+          map.delete(id);
+        }
+      });
+      // Append any newly loaded questions not yet in saved order
+      map.forEach(q => ordered.push(q));
+      return ordered;
+    }
+
     function getAllQuestionsByTopicList(type, allowedTopics) {
       const list = [];
       for (const meta of TOPIC_FILES) {
@@ -844,6 +1562,26 @@
         });
       }
       return list;
+    }
+
+    function isQuestionAnswered(type, q) {
+      const ansMap = state.practiceAnswers[type];
+      if (type === "mc") return ansMap[q.id] !== undefined;
+      if (type === "tf") return Object.keys(ansMap[q.id] || {}).length === 4;
+      return String(ansMap[q.id] || "").trim().length > 0;
+    }
+
+    function isQuestionWrong(type, q) {
+      const ansMap = state.practiceAnswers[type];
+      if (type === "mc") return ansMap[q.id] !== undefined && ansMap[q.id] !== q.ans;
+      if (type === "tf") {
+        const ua = ansMap[q.id] || {};
+        if (Object.keys(ua).length === 0) return false;
+        return q.statements.some((st, idx) => ua[idx] !== undefined && ua[idx] !== st.ans);
+      }
+      const val = String(ansMap[q.id] || "").trim();
+      if (!val) return false;
+      return !checkShortAnswer(val, q.ans);
     }
 
     // ==================== DATA LOADING ====================
@@ -872,7 +1610,7 @@
       const results = await Promise.allSettled(
         TOPIC_FILES.map(async meta => {
           const url = bustCache ? `${meta.file}?t=${Date.now()}` : meta.file;
-          const res = await fetch(url);
+          const res = await fetch(url, { cache: "no-cache" });
           if (!res.ok) throw new Error("Not found");
           const data = await res.json();
           return { id: meta.id, data };
@@ -890,20 +1628,32 @@
       state.topics = loadedTopics;
       const totalLoaded = Object.keys(loadedTopics).length;
 
-      if (serverCount > 0 && serverCount === totalLoaded) {
-        state.sourceMode = "server";
-      } else if (serverCount > 0) {
-        state.sourceMode = "mixed";
-      } else if (totalLoaded > 0) {
-        state.sourceMode = "local";
-      } else {
-        state.sourceMode = "empty";
+      if (serverCount > 0 && serverCount === totalLoaded) state.sourceMode = "server";
+      else if (serverCount > 0) state.sourceMode = "mixed";
+      else if (totalLoaded > 0) state.sourceMode = "local";
+      else state.sourceMode = "empty";
+
+      // Sync latest question text/answers into any saved exam session if IDs match
+      syncExamQuestionsWithLatestData();
+
+      updateHeaderBadges();
+      updateGlobalProgress();
+      updateExamTabBadge();
+
+      // Resume timer if an exam was active & not submitted
+      if (state.exam.active && !state.exam.submitted && state.exam.mc.length + state.exam.tf.length + state.exam.sa.length > 0) {
+        startExamTimer();
       }
 
-      // Reset order caches so new data appears immediately
-      state.practiceOrder = { mc: null, tf: null, sa: null };
-      updateHeaderBadges();
       render();
+    }
+
+    function syncExamQuestionsWithLatestData() {
+      if (!state.exam.active) return;
+      ["mc", "tf", "sa"].forEach(type => {
+        const latestMap = new Map(getAllQuestions(type, "all").map(q => [q.id, q]));
+        state.exam[type] = state.exam[type].map(q => latestMap.get(q.id) || q);
+      });
     }
 
     function updateHeaderBadges() {
@@ -918,9 +1668,9 @@
           totalMc += t.mc?.length || 0;
           totalTf += t.tf?.length || 0;
           totalSa += t.sa?.length || 0;
-          html += `<span class="badge loaded">✓ ${meta.label}: ${c} câu</span>`;
+          html += `<span class="badge loaded">✓ ${meta.label}: ${c}</span>`;
         } else {
-          html += `<span class="badge">○ ${meta.label}: chưa có</span>`;
+          html += `<span class="badge">○ ${meta.label}</span>`;
         }
       });
 
@@ -931,26 +1681,45 @@
       document.getElementById("cntMc").textContent = totalMc;
       document.getElementById("cntTf").textContent = totalTf;
       document.getElementById("cntSa").textContent = totalSa;
+    }
 
-      const modeEl = document.getElementById("loadModeText");
-      if (state.sourceMode === "server") {
-        modeEl.textContent = "🌐 Đã tự động nạp từ thư mục web";
-      } else if (state.sourceMode === "local") {
-        modeEl.textContent = "💾 Đang dùng dữ liệu nạp thủ công (localStorage)";
-      } else if (state.sourceMode === "mixed") {
-        modeEl.textContent = "🌐 + 💾 Kết hợp dữ liệu web & cục bộ";
+    function updateGlobalProgress() {
+      const allMc = getAllQuestions("mc", "all");
+      const allTf = getAllQuestions("tf", "all");
+      const allSa = getAllQuestions("sa", "all");
+      const total = allMc.length + allTf.length + allSa.length;
+      let done = 0;
+      allMc.forEach(q => { if (isQuestionAnswered("mc", q)) done++; });
+      allTf.forEach(q => { if (isQuestionAnswered("tf", q)) done++; });
+      allSa.forEach(q => { if (isQuestionAnswered("sa", q)) done++; });
+
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+      const fill = document.getElementById("globalProgressFill");
+      const txt = document.getElementById("globalProgressText");
+      if (fill) fill.style.width = `${pct}%`;
+      if (txt) txt.textContent = `Đã làm: ${done}/${total} (${pct}%)`;
+    }
+
+    function updateExamTabBadge() {
+      const el = document.getElementById("cntExamBadge");
+      if (!el) return;
+      if (state.exam.active && !state.exam.submitted) {
+        el.textContent = formatTime(Math.max(0, state.exam.remainingSec));
       } else {
-        modeEl.textContent = "⚠️ Chưa tìm thấy file JSON (bấm Nạp JSON nếu mở offline)";
+        el.textContent = "50p";
       }
     }
 
     // ==================== PRACTICE RENDERING ====================
     function getFilteredList(type) {
       const f = state.filters[type];
-      let list = state.practiceOrder[type] || getAllQuestions(type, "all");
+      const list = getOrderedQuestions(type);
       return list.filter(item => {
         if (f.topic !== "all" && item.topicId !== f.topic) return false;
         if (f.exam !== "all" && item.exam !== f.exam) return false;
+        if (f.status === "unanswered" && isQuestionAnswered(type, item)) return false;
+        if (f.status === "answered" && !isQuestionAnswered(type, item)) return false;
+        if (f.status === "wrong" && !isQuestionWrong(type, item)) return false;
         if (f.search.trim()) {
           const kw = f.search.trim().toLowerCase();
           const haystack = (item.q + " " + (item.options ? item.options.join(" ") : "") + " " + (item.statements ? item.statements.map(s => s.text).join(" ") : "")).toLowerCase();
@@ -970,9 +1739,9 @@
             <div style="font-size:44px;margin-bottom:10px;">📂</div>
             <h2 style="margin-bottom:8px;color:var(--text);">Chưa nạp dữ liệu câu hỏi</h2>
             <p style="max-width:520px;margin:0 auto 18px;">
-              Nếu bạn đang mở file <code>index.html</code> trực tiếp trên máy tính (<code>file://</code>), trình duyệt chặn tự động đọc file JSON. Hãy bấm nút bên dưới để chọn file <code>cd1.json</code> (hoặc đẩy cả thư mục lên GitHub Pages / Vercel để web tự tải).
+              Nếu bạn mở trực tiếp <code>index.html</code> từ máy tính (<code>file://</code>), trình duyệt chặn tự đọc file JSON. Hãy bấm nút bên dưới để chọn các file <code>cd1.json – cd4.json</code> (hoặc đẩy lên GitHub Pages / Vercel).
             </p>
-            <button class="btn btn-primary" onclick="openModal()">📂 Chọn file cd1.json ngay</button>
+            <button class="btn btn-primary" onclick="openModal()">📂 Nạp file JSON ngay</button>
           </div>
         `;
         return;
@@ -983,7 +1752,6 @@
       const ansMap = state.practiceAnswers[type];
       const isSubmitted = state.practiceSubmitted[type];
 
-      // Calculate score summary for current filtered view
       let answeredCount = 0;
       let earnedText = "";
       if (type === "mc") {
@@ -994,20 +1762,20 @@
             if (ansMap[q.id] === q.ans) correct++;
           }
         });
-        earnedText = (f.instant || isSubmitted) ? `Đúng: ${correct}/${items.length}` : `Đã làm: ${answeredCount}/${items.length}`;
+        earnedText = (f.instant || isSubmitted) ? `Đúng: ${correct}/${items.length} (Đã làm ${answeredCount})` : `Đã làm: ${answeredCount}/${items.length}`;
       } else if (type === "tf") {
         let pts = 0;
         items.forEach(q => {
           const ua = ansMap[q.id] || {};
           const keys = Object.keys(ua);
-          if (keys.length > 0) answeredCount++;
           if (keys.length === 4) {
+            answeredCount++;
             let c = 0;
             q.statements.forEach((st, idx) => { if (ua[idx] === st.ans) c++; });
             pts += calcTFPoints(c);
           }
         });
-        earnedText = (f.instant || isSubmitted) ? `Điểm Đ/S: ${pts.toFixed(2)}/${items.length.toFixed(2)}` : `Đã làm: ${answeredCount}/${items.length}`;
+        earnedText = (f.instant || isSubmitted) ? `Điểm Đ/S: ${pts.toFixed(2)}/${items.length.toFixed(2)}` : `Hoàn thành: ${answeredCount}/${items.length}`;
       } else {
         let correct = 0;
         items.forEach(q => {
@@ -1036,7 +1804,13 @@
               <option value="Đề 02" ${f.exam === "Đề 02" ? "selected" : ""}>Đề 02</option>
               <option value="Đề 03" ${f.exam === "Đề 03" ? "selected" : ""}>Đề 03</option>
             </select>
-            <input type="text" id="filterSearch" placeholder="Tìm từ khóa..." value="${f.search.replace(/"/g, "&quot;")}" style="width:180px;" />
+            <select id="filterStatus" title="Lọc theo trạng thái tiến độ">
+              <option value="all" ${f.status === "all" ? "selected" : ""}>Tất cả trạng thái</option>
+              <option value="unanswered" ${f.status === "unanswered" ? "selected" : ""}>⬜ Chưa làm</option>
+              <option value="wrong" ${f.status === "wrong" ? "selected" : ""}>❌ Làm sai</option>
+              <option value="answered" ${f.status === "answered" ? "selected" : ""}>✅ Đã làm</option>
+            </select>
+            <input type="text" id="filterSearch" placeholder="Tìm từ khóa..." value="${f.search.replace(/"/g, "&quot;")}" style="width:165px;" />
             ${type !== "sa" ? `
               <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;padding:0 4px;">
                 <input type="checkbox" id="toggleInstant" ${f.instant ? "checked" : ""} /> Chấm ngay
@@ -1044,10 +1818,10 @@
             ` : ""}
           </div>
           <div class="toolbar-group">
-            <span class="score-pill">${earnedText}</span>
+            <span class="score-pill" id="practiceScorePill">${earnedText}</span>
             <button class="btn btn-sm" id="btnShufflePractice">🔀 Trộn câu</button>
-            ${(!f.instant || type === "sa") && !isSubmitted ? `<button class="btn btn-primary btn-sm" id="btnSubmitPractice">✅ Chấm điểm</button>` : ""}
-            <button class="btn btn-sm" id="btnResetPractice">↺ Làm lại</button>
+            ${(!f.instant || type === "sa") && !isSubmitted ? `<button class="btn btn-primary btn-sm" id="btnSubmitPractice">✅ Chấm tất cả</button>` : ""}
+            <button class="btn btn-sm" id="btnResetPractice">↺ Làm lại phần này</button>
           </div>
         </div>
       `;
@@ -1065,22 +1839,30 @@
 
       main.innerHTML = toolbarHtml + cardsHtml;
 
-      // Bind toolbar events
-      document.getElementById("filterTopic").onchange = e => { f.topic = e.target.value; render(); };
-      document.getElementById("filterExam").onchange = e => { f.exam = e.target.value; render(); };
-      document.getElementById("filterSearch").oninput = e => { f.search = e.target.value; render(); };
+      document.getElementById("filterTopic").onchange = e => { f.topic = e.target.value; saveProgress(); render(); };
+      document.getElementById("filterExam").onchange = e => { f.exam = e.target.value; saveProgress(); render(); };
+      document.getElementById("filterStatus").onchange = e => { f.status = e.target.value; saveProgress(); render(); };
+      document.getElementById("filterSearch").oninput = e => { f.search = e.target.value; saveProgress(); render(); };
       const instantEl = document.getElementById("toggleInstant");
-      if (instantEl) instantEl.onchange = e => { f.instant = e.target.checked; render(); };
+      if (instantEl) instantEl.onchange = e => { f.instant = e.target.checked; saveProgress(); render(); };
 
       document.getElementById("btnShufflePractice").onclick = () => {
-        state.practiceOrder[type] = shuffle(getAllQuestions(type, "all"));
+        state.practiceOrderIds[type] = shuffle(getAllQuestions(type, "all")).map(q => q.id);
+        saveProgress();
         render();
       };
       const btnSub = document.getElementById("btnSubmitPractice");
-      if (btnSub) btnSub.onclick = () => { state.practiceSubmitted[type] = true; render(); };
+      if (btnSub) btnSub.onclick = () => {
+        state.practiceSubmitted[type] = true;
+        saveProgress();
+        render();
+      };
       document.getElementById("btnResetPractice").onclick = () => {
+        if (!confirm("Xóa toàn bộ đáp án đã làm ở phần này để làm lại từ đầu?")) return;
         state.practiceAnswers[type] = {};
         state.practiceSubmitted[type] = false;
+        state.practiceOrderIds[type] = null;
+        saveProgress();
         render();
       };
     }
@@ -1192,9 +1974,11 @@
     }
 
     function renderSaCard(q, num, userVal, showReveal, isExam, anchorId = "") {
+      const isSingleChecked = !isExam && !!state.practiceAnswers.sa["__checked_" + q.id];
+      const revealNow = showReveal || isSingleChecked;
       const isCorrect = checkShortAnswer(userVal, q.ans);
       const isFlagged = isExam && state.exam.flags[anchorId];
-      const inputCls = showReveal ? (isCorrect ? "sa-input correct" : "sa-input wrong") : "sa-input";
+      const inputCls = revealNow ? (isCorrect ? "sa-input correct" : "sa-input wrong") : "sa-input";
       const disabled = isExam && state.exam.submitted ? "disabled" : "";
       const mainAns = Array.isArray(q.ans) ? q.ans[0] : q.ans;
 
@@ -1217,9 +2001,9 @@
               ${disabled}
               oninput="${isExam ? `inputExamSa('${q.id}', this.value)` : `inputPracticeSa('${q.id}', this.value)`}"
             />
-            ${!isExam && !showReveal ? `<button class="btn btn-sm" onclick="checkSingleSa('${q.id}')">Kiểm tra câu này</button>` : ""}
+            ${!isExam && !showReveal ? `<button class="btn btn-sm" onclick="checkSingleSa('${q.id}')">${isSingleChecked ? "Kiểm tra lại" : "Kiểm tra câu này"}</button>` : ""}
           </div>
-          ${(showReveal || (!isExam && state.practiceAnswers.sa["__checked_" + q.id])) ? `
+          ${revealNow ? `
             <div class="exp-box">
               <strong>Đáp án đúng: ${mainAns}</strong> ${isCorrect ? "✅ Chính xác!" : (userVal ? "❌ Chưa đúng" : "")}<br/>
               ${q.exp}
@@ -1229,17 +2013,63 @@
       `;
     }
 
-    // Practice handlers
-    window.selectPracticeMc = (id, idx) => { state.practiceAnswers.mc[id] = idx; render(); };
+    // Practice handlers (tự động lưu ngay mỗi thao tác)
+    window.selectPracticeMc = (id, idx) => {
+      state.practiceAnswers.mc[id] = idx;
+      saveProgress();
+      render();
+    };
     window.selectPracticeTf = (id, idx, val) => {
       if (!state.practiceAnswers.tf[id]) state.practiceAnswers.tf[id] = {};
       state.practiceAnswers.tf[id][idx] = val;
+      saveProgress();
       render();
     };
-    window.inputPracticeSa = (id, val) => { state.practiceAnswers.sa[id] = val; };
-    window.checkSingleSa = (id) => { state.practiceAnswers.sa["__checked_" + id] = true; render(); };
+    window.inputPracticeSa = (id, val) => {
+      state.practiceAnswers.sa[id] = val;
+      saveProgress();
+      // Update toolbar count without losing focus
+      const pill = document.getElementById("practiceScorePill");
+      if (pill && !state.practiceSubmitted.sa) {
+        const items = getFilteredList("sa");
+        let answered = 0;
+        items.forEach(q => { if ((state.practiceAnswers.sa[q.id] || "").trim()) answered++; });
+        pill.textContent = `Đã nhập: ${answered}/${items.length}`;
+      }
+    };
+    window.checkSingleSa = (id) => {
+      state.practiceAnswers.sa["__checked_" + id] = true;
+      saveProgress();
+      render();
+    };
 
-    // ==================== EXAM MODE ====================
+    // ==================== EXAM MODE (CÓ AUTO-SAVE PHIÊN THI) ====================
+    function startExamTimer() {
+      if (state.exam.timerId) clearInterval(state.exam.timerId);
+      let tickSave = 0;
+      state.exam.timerId = setInterval(() => {
+        if (!state.exam.active || state.exam.submitted) {
+          clearInterval(state.exam.timerId);
+          return;
+        }
+        state.exam.remainingSec--;
+        tickSave++;
+        const timerEl = document.getElementById("examTimerVal");
+        const boxEl = document.getElementById("examTimerBox");
+        if (timerEl) timerEl.textContent = formatTime(Math.max(0, state.exam.remainingSec));
+        if (boxEl && state.exam.remainingSec <= 300) boxEl.classList.add("urgent");
+        updateExamTabBadge();
+        if (tickSave >= 5) {
+          tickSave = 0;
+          saveExamSession();
+        }
+        if (state.exam.remainingSec <= 0) {
+          clearInterval(state.exam.timerId);
+          submitExam(true);
+        }
+      }, 1000);
+    }
+
     function renderExamTab() {
       const main = document.getElementById("appMain");
       const totalLoaded = Object.keys(state.topics).length;
@@ -1249,7 +2079,7 @@
           <div class="empty-state">
             <div style="font-size:44px;margin-bottom:10px;">⏱️</div>
             <h2 style="margin-bottom:8px;color:var(--text);">Cần nạp ít nhất 1 Chủ đề để thi thử</h2>
-            <p style="margin-bottom:16px;">Hãy nạp file <code>cd1.json</code> (hoặc các chủ đề khác) để bắt đầu bốc đề thi ngẫu nhiên.</p>
+            <p style="margin-bottom:16px;">Hãy nạp file <code>cd1.json</code> – <code>cd4.json</code> để bắt đầu bốc đề thi ngẫu nhiên.</p>
             <button class="btn btn-primary" onclick="openModal()">📂 Nạp file JSON</button>
           </div>
         `;
@@ -1280,7 +2110,7 @@
       main.innerHTML = `
         <div class="exam-setup-card">
           <h2>⏱️ Phòng Thi Thử Sinh Học 12 (Chuẩn QĐ 764)</h2>
-          <p style="color:var(--muted);font-size:14px;">Hệ thống bốc ngẫu nhiên câu hỏi từ các chủ đề bạn chọn, tính giờ đếm ngược và chấm điểm thang 10 chuẩn Bộ GD&ĐT.</p>
+          <p style="color:var(--muted);font-size:14px;">Hệ thống bốc ngẫu nhiên câu hỏi từ các chủ đề bạn chọn, tự lưu tiến độ ngay cả khi lỡ thoát trang và chấm điểm thang 10 chuẩn Bộ GD&ĐT.</p>
 
           <div class="exam-structure-grid">
             <div class="struct-box">
@@ -1359,12 +2189,13 @@
       } else {
         state.exam.selectedTopics = state.exam.selectedTopics.filter(x => x !== id);
       }
+      saveExamSession();
       renderExamTab();
     };
 
     window.startExam = () => {
       const durInput = document.getElementById("examDurationInput");
-      const dur = Math.max(5, Math.min(120, parseInt(durInput?.value || "50", 10) || 50));
+      const dur = Math.max(5, Math.min(120, parseInt(durInput?.value || String(state.exam.durationMin), 10) || 50));
       const availableIds = TOPIC_FILES.filter(m => state.topics[m.id]).map(m => m.id);
       const activeTopics = state.exam.selectedTopics.filter(id => availableIds.includes(id));
       if (activeTopics.length === 0) return;
@@ -1372,8 +2203,6 @@
       const mcPool = shuffle(getAllQuestionsByTopicList("mc", activeTopics)).slice(0, 18);
       const tfPool = shuffle(getAllQuestionsByTopicList("tf", activeTopics)).slice(0, 4);
       const saPool = shuffle(getAllQuestionsByTopicList("sa", activeTopics)).slice(0, 6);
-
-      if (state.exam.timerId) clearInterval(state.exam.timerId);
 
       state.exam.active = true;
       state.exam.submitted = false;
@@ -1385,22 +2214,8 @@
       state.exam.answers = { mc: {}, tf: {}, sa: {} };
       state.exam.flags = {};
 
-      state.exam.timerId = setInterval(() => {
-        if (!state.exam.active || state.exam.submitted) {
-          clearInterval(state.exam.timerId);
-          return;
-        }
-        state.exam.remainingSec--;
-        const timerEl = document.getElementById("examTimerVal");
-        const boxEl = document.getElementById("examTimerBox");
-        if (timerEl) timerEl.textContent = formatTime(Math.max(0, state.exam.remainingSec));
-        if (boxEl && state.exam.remainingSec <= 300) boxEl.classList.add("urgent");
-        if (state.exam.remainingSec <= 0) {
-          clearInterval(state.exam.timerId);
-          submitExam(true);
-        }
-      }, 1000);
-
+      saveExamSession();
+      startExamTimer();
       renderExamTab();
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
@@ -1460,7 +2275,6 @@
       const tfHtml = ex.tf.map((q, i) => renderTfCard(q, i + 1, ex.answers.tf[q.id] || {}, ex.submitted, true, `ex_tf_${i}`)).join("");
       const saHtml = ex.sa.map((q, i) => renderSaCard(q, i + 1, ex.answers.sa[q.id] || "", ex.submitted, true, `ex_sa_${i}`)).join("");
 
-      // OMR buttons
       const omrMc = ex.mc.map((q, i) => {
         const aid = `ex_mc_${i}`;
         let cls = "omr-btn";
@@ -1545,28 +2359,29 @@
     window.selectExamMc = (id, idx) => {
       if (state.exam.submitted) return;
       state.exam.answers.mc[id] = idx;
+      saveExamSession();
       renderExamTab();
     };
     window.selectExamTf = (id, idx, val) => {
       if (state.exam.submitted) return;
       if (!state.exam.answers.tf[id]) state.exam.answers.tf[id] = {};
       state.exam.answers.tf[id][idx] = val;
+      saveExamSession();
       renderExamTab();
     };
     window.inputExamSa = (id, val) => {
       if (state.exam.submitted) return;
       state.exam.answers.sa[id] = val;
-      // Update OMR pill without losing input focus
+      saveExamSession();
       const idx = state.exam.sa.findIndex(q => q.id === id);
       if (idx >= 0) {
         const omrBtns = document.querySelectorAll(".exam-sidebar .omr-grid:nth-of-type(3) .omr-btn");
-        if (omrBtns[idx]) {
-          omrBtns[idx].classList.toggle("answered", val.trim().length > 0);
-        }
+        if (omrBtns[idx]) omrBtns[idx].classList.toggle("answered", val.trim().length > 0);
       }
     };
     window.toggleFlag = (aid) => {
       state.exam.flags[aid] = !state.exam.flags[aid];
+      saveExamSession();
       renderExamTab();
     };
     window.jumpTo = (aid) => {
@@ -1577,6 +2392,7 @@
       if (!auto && !confirm("Bạn chắc chắn muốn nộp bài và xem điểm ngay bây giờ?")) return;
       if (state.exam.timerId) clearInterval(state.exam.timerId);
       state.exam.submitted = true;
+      saveExamSession();
       const sc = computeExamScore();
       const scopeLabels = state.exam.selectedTopics
         .filter(id => state.topics[id])
@@ -1591,10 +2407,11 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
     window.exitExam = () => {
-      if (!state.exam.submitted && state.exam.active && !confirm("Thoát bài thi đang làm?")) return;
+      if (!state.exam.submitted && state.exam.active && !confirm("Thoát và hủy bài thi đang làm?")) return;
       if (state.exam.timerId) clearInterval(state.exam.timerId);
       state.exam.active = false;
       state.exam.submitted = false;
+      saveExamSession();
       renderExamTab();
     };
 
@@ -1608,8 +2425,163 @@
       localStorage.setItem(STORAGE_KEY_HISTORY, JSON.stringify(h.slice(0, 20)));
     }
     window.clearHistory = () => {
+      if (!confirm("Xóa toàn bộ lịch sử thi thử?")) return;
       localStorage.removeItem(STORAGE_KEY_HISTORY);
       renderExamTab();
+    };
+
+    // ==================== TAB 5: SỔ TAY DẠNG TOÁN, LÍ THUYẾT & TRICK LỎ ====================
+    function renderGuideTab() {
+      const main = document.getElementById("appMain");
+      const gTopic = state.guide.topic || "all";
+      const gSearch = (state.guide.search || "").trim().toLowerCase();
+
+      const pills = [
+        { id: "all", label: "📚 Tất cả (15 dạng + Bẫy)" },
+        { id: "cd1", label: "CĐ 1: Phân tử & Operon" },
+        { id: "cd2", label: "CĐ 2: Đột biến & NST" },
+        { id: "cd3", label: "CĐ 3: Quy luật & Phả hệ" },
+        { id: "cd4", label: "CĐ 4: Ngoài nhân & Quần thể" },
+        { id: "traps", label: "⚠️ Ma trận Bẫy 6 cột" }
+      ];
+
+      const filteredGuides = gTopic === "traps" ? [] : STUDY_GUIDES.filter(g => {
+        if (gTopic !== "all" && g.topic !== gTopic) return false;
+        if (gSearch) {
+          const text = (g.title + " " + g.theory.join(" ") + " " + g.formulas.join(" ") + " " + g.example + " " + g.tricks.join(" ")).toLowerCase();
+          if (!text.includes(gSearch)) return false;
+        }
+        return true;
+      });
+
+      const showTraps = gTopic === "all" || gTopic === "traps";
+      const filteredTraps = showTraps ? TRAP_MATRIX.filter(t => {
+        if (!gSearch) return true;
+        return Object.values(t).join(" ").toLowerCase().includes(gSearch);
+      }) : [];
+
+      const pillsHtml = `
+        <div class="toolbar" style="flex-direction:column;align-items:stretch;gap:12px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <div>
+              <h2 style="font-size:18px;color:var(--text);">📚 Tổng Hợp Full Dạng Toán, Lí Thuyết & Trick Lỏ Sinh 12 HK1</h2>
+              <p style="font-size:13px;color:var(--muted);">Ôn nhanh lí thuyết đầu dạng, công thức tính thần tốc và các bẫy hay gặp trong 336 câu đề cương.</p>
+            </div>
+            <div class="toolbar-group">
+              <input type="text" id="guideSearchInput" placeholder="Tìm công thức, dạng bài, trick..." value="${(state.guide.search || "").replace(/"/g, "&quot;")}" style="width:230px;" />
+              <button class="btn btn-sm" onclick="toggleAllGuides(false)">Mở hết</button>
+              <button class="btn btn-sm" onclick="toggleAllGuides(true)">Thu gọn</button>
+            </div>
+          </div>
+          <div class="guide-pills" style="margin-bottom:0;">
+            ${pills.map(p => `<button class="pill-btn ${gTopic === p.id ? "active" : ""}" onclick="setGuideTopic('${p.id}')">${p.label}</button>`).join("")}
+          </div>
+        </div>
+      `;
+
+      const guidesHtml = filteredGuides.map(g => {
+        const isCol = !!state.guide.collapsed[g.id];
+        return `
+          <div class="guide-card">
+            <div class="guide-card-head" onclick="toggleGuideCard('${g.id}')">
+              <div class="guide-card-title">
+                <span class="guide-topic-badge">${g.topicLabel}</span>
+                <h3>${g.title}</h3>
+              </div>
+              <span class="guide-chevron">${isCol ? "▼ Mở" : "▲ Thu gọn"}</span>
+            </div>
+            <div class="guide-body ${isCol ? "collapsed" : ""}">
+              <div class="g-block g-theory">
+                <h4>📖 Lí thuyết cốt lõi đầu dạng</h4>
+                <ul>${g.theory.map(x => `<li>${x}</li>`).join("")}</ul>
+              </div>
+              <div class="g-block g-formula">
+                <h4>📐 Công thức & Cách giải chuẩn</h4>
+                <ul>${g.formulas.map(x => `<li>${x}</li>`).join("")}</ul>
+              </div>
+              <div class="g-block g-example">
+                <h4>✏️ Ví dụ nhanh sát đề</h4>
+                <div>${g.example}</div>
+              </div>
+              <div class="g-block g-trick">
+                <h4>🔥 Trick lỏ & Mẹo né bẫy</h4>
+                <ul>${g.tricks.map(x => `<li>${x}</li>`).join("")}</ul>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      let trapsHtml = "";
+      if (filteredTraps.length > 0) {
+        trapsHtml = `
+          <div class="trap-table-wrap">
+            <h3 style="font-size:17px;margin-bottom:6px;color:var(--warning);">⚠️ Ma Trận 8 Bẫy Kinh Điển Đề Thi Sinh 12 HK1 (Chuẩn 6 Cột)</h3>
+            <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">Rà soát nhanh trước khi bấm nộp bài để không mất điểm oan những câu cực dễ dính bẫy.</p>
+            <table class="trap-table">
+              <thead>
+                <tr>
+                  <th>Dấu hiệu câu hỏi</th>
+                  <th>Hiểu sai thường gặp</th>
+                  <th>Nguyên nhân</th>
+                  <th>Quy tắc đúng</th>
+                  <th>Ví dụ đối chiếu</th>
+                  <th>Câu tự kiểm tra</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${filteredTraps.map(t => `
+                  <tr>
+                    <td><strong>${t.sign}</strong></td>
+                    <td style="color:var(--danger);">${t.wrong}</td>
+                    <td>${t.cause}</td>
+                    <td>${t.rule}</td>
+                    <td>${t.example}</td>
+                    <td><em>${t.check}</em></td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      const emptyHtml = (!guidesHtml && !trapsHtml)
+        ? `<div class="empty-state">Không tìm thấy dạng toán hay công thức nào khớp từ khóa "${state.guide.search}".</div>`
+        : "";
+
+      main.innerHTML = pillsHtml + guidesHtml + trapsHtml + emptyHtml;
+
+      const sInput = document.getElementById("guideSearchInput");
+      if (sInput) {
+        sInput.oninput = e => {
+          state.guide.search = e.target.value;
+          saveProgress();
+          const pos = e.target.selectionStart;
+          renderGuideTab();
+          const newInput = document.getElementById("guideSearchInput");
+          if (newInput) {
+            newInput.focus();
+            newInput.setSelectionRange(pos, pos);
+          }
+        };
+      }
+    }
+
+    window.setGuideTopic = (t) => {
+      state.guide.topic = t;
+      saveProgress();
+      renderGuideTab();
+    };
+    window.toggleGuideCard = (id) => {
+      state.guide.collapsed[id] = !state.guide.collapsed[id];
+      saveProgress();
+      renderGuideTab();
+    };
+    window.toggleAllGuides = (collapse) => {
+      STUDY_GUIDES.forEach(g => { state.guide.collapsed[g.id] = collapse; });
+      saveProgress();
+      renderGuideTab();
     };
 
     // ==================== MAIN RENDER & EVENTS ====================
@@ -1618,14 +2590,22 @@
         b.classList.toggle("active", b.dataset.tab === state.activeTab);
       });
       if (state.activeTab === "exam") renderExamTab();
+      else if (state.activeTab === "guide") renderGuideTab();
       else renderPractice(state.activeTab);
     }
 
     document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.onclick = () => {
         state.activeTab = btn.dataset.tab;
+        saveProgress();
         render();
       };
+    });
+
+    // Save exam remaining time right before user leaves/closes tab
+    window.addEventListener("beforeunload", () => {
+      if (state.exam.active) saveExamSession();
+      saveProgress();
     });
 
     // Modal handlers
@@ -1665,17 +2645,34 @@
       if (okCount > 0) {
         saveLocalCache(cache);
         state.sourceMode = state.sourceMode === "server" ? "mixed" : "local";
-        state.practiceOrder = { mc: null, tf: null, sa: null };
+        syncExamQuestionsWithLatestData();
         updateHeaderBadges();
+        updateGlobalProgress();
         render();
       }
       document.getElementById("importMsg").innerHTML = msgs.join("<br/>");
       e.target.value = "";
     };
 
+    document.getElementById("btnResetAllProgress").onclick = () => {
+      if (!confirm("Bạn chắc chắn muốn xóa TOÀN BỘ tiến độ làm bài ở cả 3 phần luyện tập và bài thi đang làm dở?")) return;
+      if (state.exam.timerId) clearInterval(state.exam.timerId);
+      state.practiceAnswers = { mc: {}, tf: {}, sa: {} };
+      state.practiceSubmitted = { mc: false, tf: false, sa: false };
+      state.practiceOrderIds = { mc: null, tf: null, sa: null };
+      state.exam.active = false;
+      state.exam.submitted = false;
+      localStorage.removeItem(STORAGE_KEY_PROGRESS);
+      localStorage.removeItem(STORAGE_KEY_EXAM_SESSION);
+      document.getElementById("importMsg").innerHTML = "🧹 Đã xóa toàn bộ tiến độ làm bài.";
+      updateGlobalProgress();
+      updateExamTabBadge();
+      render();
+    };
+
     document.getElementById("btnClearLocal").onclick = () => {
       localStorage.removeItem(STORAGE_KEY_TOPICS);
-      document.getElementById("importMsg").innerHTML = "🗑️ Đã xóa dữ liệu lưu cục bộ.";
+      document.getElementById("importMsg").innerHTML = "🗑️ Đã xóa cache JSON thủ công và đang tải lại từ máy chủ...";
       loadAllTopics(true);
     };
 
@@ -1691,7 +2688,8 @@
     applyTheme(localStorage.getItem(STORAGE_KEY_THEME) === "dark");
     btnTheme.onclick = () => applyTheme(!document.body.classList.contains("dark"));
 
-    // Init
+    // Init: khôi phục tiến độ trước rồi mới tải đề
+    loadSavedProgress();
     loadAllTopics(false);
   </script>
 </body>

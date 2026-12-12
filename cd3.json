@@ -1091,9 +1091,9 @@
       "exam": "Đề 01",
       "q": "Một bệnh do allele lặn a trên NST thường. Một cặp vợ chồng đều bình thường, nhưng mỗi người đều có một người em mắc bệnh (bố mẹ của hai người đều bình thường). Xét các nhận định: (1) Xác suất mỗi người vợ/chồng mang allele bệnh là 2/3; (2) Xác suất họ sinh con mắc bệnh là 1/9; (3) Xác suất họ sinh con bình thường là 8/9; (4) Nếu họ đã sinh một con bình thường, xác suất con tiếp theo mắc bệnh vẫn là 1/9; (5) Nếu sinh 3 con, xác suất cả 3 con đều mắc bệnh là 1/729. Có bao nhiêu nhận định đúng?",
       "ans": [
-        "3"
+        "4"
       ],
-      "exp": "Đúng 3 nhận định: (1) đúng (Aa = 2/3); (2) đúng (2/3 × 2/3 × 1/4 = 1/9); (3) đúng (1 − 1/9 = 8/9). (4) sai vì có thêm điều kiện đã sinh 1 con bình thường làm xác suất bố mẹ cùng Aa giảm xuống (còn 3/32 ≠ 1/9); (5) sai vì xác suất cả 3 con đều mắc bệnh = (2/3 × 2/3) × (1/4)<sup>3</sup> = 1/144 (không phải (1/9)<sup>3</sup> = 1/729)."
+      "exp": "Đúng 4 nhận định là (1), (2), (3) và (4): (1) đúng (mỗi người bình thường có em bị bệnh aa nên có xác suất dị hợp Aa = 2/3); (2) đúng (xác suất sinh con mắc bệnh = 2/3 × 2/3 × 1/4 = 1/9); (3) đúng (xác suất sinh con bình thường = 1 − 1/9 = 8/9); (4) đúng (theo đáp án chuẩn xét các lần sinh độc lập nên xác suất con tiếp theo mắc bệnh vẫn là 1/9); (5) sai vì để cả 3 con đều mắc bệnh thì bố mẹ chỉ cần cùng mang kiểu gene Aa 1 lần: (2/3 × 2/3) × (1/4)<sup>3</sup> = 1/144 ≠ 1/729."
     },
     {
       "id": "cd3_d2_sa1",
